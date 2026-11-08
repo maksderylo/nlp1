@@ -19,7 +19,7 @@ from matplotlib.ticker import PercentFormatter
 from scipy.sparse import csr_matrix, hstack
 from sklearn.metrics import accuracy_score, confusion_matrix
 from sklearn.model_selection import GroupKFold, KFold
-from torch.utils.data import DataLoader
+from torch.utils.data import DataLoader, Dataset
 
 from . import analysis
 from . import clslib
@@ -197,6 +197,19 @@ class InteractionMLP(nn.Module):
         return self.classifier(torch.cat(combined, dim=-1))
 
 
+class _RowNumbers(Dataset):
+    """dataset of the row numbers 0 .. n-1, so a DataLoader shuffles and batches row numbers instead of rows"""
+
+    def __init__(self, n):
+        self.n = n
+
+    def __len__(self):
+        return self.n
+
+    def __getitem__(self, i):
+        return i
+
+
 class NeuralClassifier:
     """
     fit/predict wrapper around a torch model, so it can be used with cross_validate like any scikit-learn model.
@@ -223,8 +236,18 @@ class NeuralClassifier:
         self.seed = seed
 
     def _loader(self, X, y, shuffle):
-        return DataLoader(smlp.SparseDataset(X, y), batch_size=self.batch_size, shuffle=shuffle,
-                          collate_fn=smlp.sparse_collate)
+        """
+        Same batches as DataLoader(smlp.SparseDataset(X, y), collate_fn=smlp.sparse_collate), but faster:
+        the DataLoader only draws row numbers, and each batch is sliced out of X in one step instead of being
+        stacked from 64 single rows. Shuffling uses the same random numbers, so training is unchanged.
+        """
+        X = X.tocsr()
+        y = torch.tensor(np.asarray(y), dtype=torch.long)
+
+        def collate(rows):
+            return smlp.scipy_to_torch_sparse(X[rows]), y[rows]
+
+        return DataLoader(_RowNumbers(X.shape[0]), batch_size=self.batch_size, shuffle=shuffle, collate_fn=collate)
 
     @staticmethod
     def _silence_torch_warnings():
