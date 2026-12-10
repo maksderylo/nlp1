@@ -1,0 +1,98 @@
+{
+  "tune": {
+    "minimal": 0.8513333333333334,
+    "definitions": 0.858,
+    "guidelines": 0.828,
+    "_seconds_per_1k_pairs": 39.639949003855385
+  },
+  "cv0": {
+    "minimal": 0.8415,
+    "definitions": 0.8465,
+    "guidelines": 0.827,
+    "_seconds_per_1k_pairs": 39.55252289772034
+  },
+  "cv1": {
+    "minimal": 0.8465,
+    "definitions": 0.8425,
+    "guidelines": 0.8375,
+    "_seconds_per_1k_pairs": 39.713417172431946
+  },
+  "cv2": {
+    "minimal": 0.856,
+    "definitions": 0.8605,
+    "guidelines": 0.834,
+    "_seconds_per_1k_pairs": 39.738730669021606
+  },
+  "cv3": {
+    "minimal": 0.8565,
+    "definitions": 0.8615,
+    "guidelines": 0.834,
+    "_seconds_per_1k_pairs": 39.49619948863983
+  },
+  "cv4": {
+    "minimal": 0.8445,
+    "definitions": 0.851,
+    "guidelines": 0.8295,
+    "_seconds_per_1k_pairs": 39.431331157684326
+  },
+  "devtest": {
+    "minimal": 0.8569486918110771,
+    "definitions": 0.8671423717295277,
+    "guidelines": 0.8450560652395515,
+    "_seconds_per_1k_pairs": 39.28914711745143
+  },
+  "test_matched": {
+    "minimal": 0.8690337601862631,
+    "definitions": 0.8745634458672875,
+    "guidelines": 0.8477881257275902,
+    "_seconds_per_1k_pairs": 39.455966011331576
+  },
+  "mismatched": {
+    "minimal": 0.8684906427990235,
+    "definitions": 0.8748982912937348,
+    "guidelines": 0.8512001627339301,
+    "_seconds_per_1k_pairs": 39.98034714779493
+  },
+  "snli": {
+    "minimal": 0.8992263843648208,
+    "definitions": 0.8980048859934854,
+    "guidelines": 0.9026872964169381,
+    "_seconds_per_1k_pairs": 36.59387961855152
+  },
+  "hans": {
+    "minimal": 0.837,
+    "definitions": 0.8381666666666666,
+    "guidelines": 0.847,
+    "_seconds_per_1k_pairs": 35.353427489598594
+  },
+  "devtest_overlap_distractor": {
+    "minimal": 0.8154943934760448,
+    "definitions": 0.8148148148148148,
+    "guidelines": 0.8059802922188243,
+    "_seconds_per_1k_pairs": 39.98410592385388
+  },
+  "devtest_negation_distractor": {
+    "minimal": 0.7934080869860687,
+    "definitions": 0.81855249745158,
+    "guidelines": 0.7573904179408767,
+    "_seconds_per_1k_pairs": 40.12413394317471
+  },
+  "devtest-orders": {
+    "definitions": 0.8678219503907577,
+    "definitions_order-ECN": 0.8671423717295277,
+    "definitions_order-NEC": 0.8671423717295277,
+    "definitions_order-NCE": 0.8678219503907577,
+    "definitions_order-CEN": 0.8668025823989127,
+    "definitions_order-CNE": 0.8685015290519877,
+    "_seconds_per_1k_pairs": 84.95964803057304
+  },
+  "test_matched-orders": {
+    "definitions": 0.8741268917345751,
+    "definitions_order-ECN": 0.8745634458672875,
+    "definitions_order-NEC": 0.8755820721769499,
+    "definitions_order-NCE": 0.8773282887077998,
+    "definitions_order-CEN": 0.8745634458672875,
+    "definitions_order-CNE": 0.8758731082654249,
+    "_seconds_per_1k_pairs": 85.53530489191049
+  }
+}

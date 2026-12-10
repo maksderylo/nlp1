@@ -1,0 +1,32 @@
+{
+  "minimal": {
+    "type": "choice",
+    "instructions": "Decide how the hypothesis relates to the premise.",
+    "criteria": {
+      "entailment": "entailment",
+      "neutral": "neutral",
+      "contradiction": "contradiction"
+    },
+    "option_keys": "hide"
+  },
+  "definitions": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "entailment": "entailment: the hypothesis must be true if the premise is true",
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true",
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "guidelines": {
+    "type": "choice",
+    "instructions": "Read the premise, a short text about a situation or event, and assume it is true. Is the hypothesis definitely true, might it be true, or is it definitely false?",
+    "criteria": {
+      "entailment": "the hypothesis is definitely true",
+      "neutral": "the hypothesis might be true",
+      "contradiction": "the hypothesis is definitely false"
+    },
+    "option_keys": "hide"
+  }
+}

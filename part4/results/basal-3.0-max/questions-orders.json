@@ -1,0 +1,62 @@
+{
+  "definitions": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "entailment": "entailment: the hypothesis must be true if the premise is true",
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true",
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "definitions_order-ECN": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "entailment": "entailment: the hypothesis must be true if the premise is true",
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true",
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "definitions_order-NEC": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true",
+      "entailment": "entailment: the hypothesis must be true if the premise is true",
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "definitions_order-NCE": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true",
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true",
+      "entailment": "entailment: the hypothesis must be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "definitions_order-CEN": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true",
+      "entailment": "entailment: the hypothesis must be true if the premise is true",
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true"
+    },
+    "option_keys": "hide"
+  },
+  "definitions_order-CNE": {
+    "type": "choice",
+    "instructions": "Natural language inference: given the premise and the hypothesis, decide whether the hypothesis is entailed by the premise, contradicts it, or is neutral.",
+    "criteria": {
+      "contradiction": "contradiction: the hypothesis cannot be true if the premise is true",
+      "neutral": "neutral: the hypothesis might or might not be true if the premise is true",
+      "entailment": "entailment: the hypothesis must be true if the premise is true"
+    },
+    "option_keys": "hide"
+  }
+}

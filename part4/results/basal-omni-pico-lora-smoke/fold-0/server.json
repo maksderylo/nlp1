@@ -1,0 +1,97 @@
+{
+  "models": [
+    {
+      "name": "fold-0",
+      "release_date": "2026-12-02",
+      "description": "basal typed-decision model (choice / noul / score / act / multi / tool), Polish and English",
+      "mode": "fast",
+      "early_exit": [],
+      "temperature_per_prim": {
+        "choice": 1.0210121257071931
+      },
+      "temperature_per_bucket": {
+        "choice": {
+          "2-10": 1.0269742439713037
+        }
+      },
+      "prompt_format": 2,
+      "orders": 1,
+      "calibration_warning": "it was fitted on part4/models/basal-omni-pico-lora-smoke/fold-0, and the served model part4/models/basal-omni-pico-lora-smoke/fold-0 holds other model files (weights, tokenizer or configuration)",
+      "context": {
+        "limit": 262144,
+        "overflow": "truncate",
+        "truncate_head": 0.3333333333333333
+      },
+      "model_content": "7c75231285b1827d",
+      "revision": null,
+      "model_files": null,
+      "engine_version": "3.0.3",
+      "model_weights": "7c75231285b1827d",
+      "quant": null,
+      "calibration_sha256": "8e48c81c1fd5315f0e526a24805741d8232fe3de17b649b79c411884a2915481",
+      "prefix_calibration_sha256": null,
+      "soam": true,
+      "dual_reading": null,
+      "orders_auto": null,
+      "early_exit_default": null,
+      "reread": null,
+      "long_lane": null,
+      "think": null,
+      "deterministic": true,
+      "gguf": null,
+      "ollama_model": null,
+      "dtype": "bfloat16",
+      "device": null,
+      "vllm_fast_prefill": null,
+      "eager_forward": null,
+      "eager_attn": null,
+      "mlx_packed": null,
+      "mlx_forward": null,
+      "mlx_compute": null,
+      "attn": "fa2",
+      "gemma_attn": "auto",
+      "global_attn": "flex",
+      "merge": "auto",
+      "lean": "off",
+      "llama_graph": "off",
+      "compile_scope": "model",
+      "tree": "dense",
+      "batches": "auto",
+      "readout_layer": false,
+      "template_prefix": "auto",
+      "prefix_cache": "off",
+      "state_cache_bits": 16,
+      "state_cache_match": null,
+      "fp8_scaling": null,
+      "fp8_bf16_layers": null,
+      "fp8_accum": "fast",
+      "nvfp4_amax": null,
+      "nvfp4_scope": null,
+      "exit_heads": null,
+      "varloop_passes": null,
+      "varloop_exit_tau": null,
+      "adapter": null,
+      "vllm_preset": null,
+      "layout": null,
+      "option_isolation": null,
+      "media": null,
+      "serving_numerics": {
+        "gpu": "NVIDIA A100-SXM4-40GB",
+        "graph_memory_gb": null,
+        "graph_shapes": {
+          "token_budget": 12288,
+          "plain": 8192,
+          "lens": 3072,
+          "compact": null,
+          "graphs": {
+            "p": 169,
+            "x": 235
+          },
+          "hash": "201c4582e484",
+          "one_forward": 1073741824
+        }
+      },
+      "decision_rules": null
+    }
+  ]
+}
