@@ -44,7 +44,9 @@ fi
 
 # 1. train (skipped when the merged model is already there)
 if [ ! -f "$MODEL_DIR/finetune.json" ]; then
-  basal-finetune "$TRAIN" --model "Remek/$BASE" --out "$MODEL_DIR" --holdout 0.1 \
+  # a run that stopped part-way (time limit, crash) leaves files without finetune.json: train again over them
+  FORCE=(); [ -d "$MODEL_DIR" ] && [ -n "$(ls -A "$MODEL_DIR")" ] && FORCE=(--force)
+  basal-finetune "$TRAIN" "${FORCE[@]}" --model "Remek/$BASE" --out "$MODEL_DIR" --holdout 0.1 \
       --epochs 1 --batch 16 --lr 2e-4 --rank 32 --alpha 64 --seed 0 --device cuda "${EXTRA[@]}"
 fi
 # 2. recalibrate on the held-out premises (the shipped calibration no longer applies after training)
