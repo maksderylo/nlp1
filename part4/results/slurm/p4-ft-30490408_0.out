@@ -1,0 +1,72 @@
+job 30490408 task 0 on gcn25.local.snellius.surf.nl at 2026-12-10 20:12:05
+NVIDIA A100-SXM4-40GB, 40960 MiB
+basal-finetune: 546 training decisions, 54 held-out scored, 54 held-out lines; Remek/basal-omni-pico format 2 on cuda bfloat16
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  65%|██████▍   | 207/320 [00:00<00:00, 1992.69it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 2173.56it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+basal-finetune: LoRA rank 32 on the decoder's linear layers, 21.6M parameters
+basal-finetune: step 3/35 loss 0.7416 (90s)
+basal-finetune: step 6/35 loss 0.7046 (101s)
+basal-finetune: step 9/35 loss 0.6810 (112s)
+basal-finetune: step 12/35 loss 0.7214 (122s)
+basal-finetune: step 15/35 loss 0.6166 (133s)
+basal-finetune: step 18/35 loss 0.7140 (144s)
+basal-finetune: step 21/35 loss 0.5350 (155s)
+basal-finetune: step 24/35 loss 0.3793 (166s)
+basal-finetune: step 27/35 loss 0.5335 (177s)
+basal-finetune: step 30/35 loss 0.5099 (188s)
+basal-finetune: step 33/35 loss 0.4256 (199s)
+basal-finetune: step 35/35 loss 0.3364 (206s)
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.07s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.07s/it]
+basal-finetune: held-out top-1 0.704 -> 0.815
+wrote /gpfs/home6/scur0729/nlp1/part4/models/basal-omni-pico-lora-smoke/fold-0 (uncalibrated). Next:
+  basal-calibrate /gpfs/home6/scur0729/nlp1/part4/models/basal-omni-pico-lora-smoke/fold-0/heldout.jsonl --model /gpfs/home6/scur0729/nlp1/part4/models/basal-omni-pico-lora-smoke/fold-0 --mode eager --out /gpfs/home6/scur0729/nlp1/part4/models/basal-omni-pico-lora-smoke/fold-0/CALIBRATION.json
+  basal-serve --model /gpfs/home6/scur0729/nlp1/part4/models/basal-omni-pico-lora-smoke/fold-0 --mode eager
+basal-calibrate: 54 labelled decisions in 54 requests
+warning: choice: max_error 0.01 needs >= 299 accepted FIT decisions without an error (473 with 1 error, 628 with 2); this file gives 36 FIT decisions of 54 (FIT: about 70% of the groups); label about 374 more choice questions. choice will not be certified at max_error 0.01: basal-serve defers the automatic actions of act and tool on choice at this max_error
+warning: choice: max_error 0.05 needs >= 59 accepted FIT decisions without an error (93 with 1 error, 124 with 2); this file gives 36 FIT decisions of 54 (FIT: about 70% of the groups); label about 31 more choice questions. choice will not be certified at max_error 0.05: basal-serve defers the automatic actions of act and tool on choice at this max_error
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 234/320 [00:00<00:00, 2312.84it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 2398.01it/s]
+/home/scur0729/envs/basal/lib/python3.12/site-packages/basal/gdn_graph.py:433: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(o, Autotuner) and str(getattr(o.base_fn, "__module__", "")).startswith("fla."):
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+  5/54 requests
+  10/54 requests
+  15/54 requests
+  20/54 requests
+  25/54 requests
+  30/54 requests
+  35/54 requests
+  40/54 requests
+  45/54 requests
+  50/54 requests
+  54/54 requests
+
+type        n   FIT  CERT  accuracy   temperature shipped -> fitted                       ECE on CERT shipped -> fitted
+choice     54    36    18     0.815   - -> 1.021 (blended)                                0.120 -> 0.119
+  2-10         54          18             - (type) -> 1.027                                   0.120 -> 0.119
+
+max_error on CERT   shipped: threshold  coverage   error   fitted: threshold  coverage   error   bound
+0.01                                 -         -       -   none: a 0.01 bound needs at least 299 accepted FIT decisions without an error; FIT has 36
+0.05                                 -         -       -   none: a 0.05 bound needs at least 59 accepted FIT decisions without an error; FIT has 36
+(one threshold pooled over the types, informational: basal-serve applies each type's own, as in "automated on CERT" below)
+
+LOFO ECE on CERT    families    mean   floor   max (family)                pooled  reference
+choice                    0   none: one family: give "family" on the lines or questions
+
+automated on CERT    per-type thresholds   error   pooled (not applied)
+max_error 0.01                      0.0%       -                   0.0%
+max_error 0.05                      0.0%       -                   0.0%
+  0.01 per type: choice none (defers)
+  0.05 per type: choice none (defers)
+warning: only 54 labelled decisions: the bounds are loose (a few hundred usually certify 5%)
+warning: max_error 0.01: choice has no certified threshold; basal-serve defers every automatic action of act and tool on choice questions with this max_error
+warning: max_error 0.05: choice has no certified threshold; basal-serve defers every automatic action of act and tool on choice questions with this max_error
+warning: choice: no leave-one-family-out ECE, 0 families tested (one family: give "family" on the lines or questions); --strict does not check choice
+
+wrote part4/models/basal-omni-pico-lora-smoke/fold-0/CALIBRATION.json (calibration file 2, engine eager)
+  basal-serve --model part4/models/basal-omni-pico-lora-smoke/fold-0 --mode eager --calibration part4/models/basal-omni-pico-lora-smoke/fold-0/CALIBRATION.json
+basal-calibrate: summary
+  warning: choice: max_error 0.01 needs >= 299 accepted FIT decisions without an error (473 with 1 error, 628 with 2); this file gives 36 FIT decisions of 54 (FIT: about 70% of the groups); label about 374 more choice questions. choice will not be certified at max_error 0.01: basal-serve defers the automatic actions of act and tool on choice at this max_error
+  warning: choice: max_error 0.05 needs >= 59 accepted FIT decisions without an error (93 with 1 error, 124 with 2); this file gives 36 FIT decisions of 54 (FIT: about 70% of the groups); label about 31 more choice questions. choice will not be certified at max_error 0.05: basal-serve defers the automatic actions of act and tool on choice at this max_error
+devtest: 200 pairs, 1 questions each
+  smoke test: 200 pairs in 1 s
+done at 2026-12-10 20:23:03
