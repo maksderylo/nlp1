@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "system"
+  },
+  "prompt_name": "words_guidelines_2shot-seed0-shuffled-system",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.\n\nHere are some examples:\n\nPremise: Daniel had smashed pretty much every control panel to pieces.\nHypothesis: The control panels were in perfect condition.\nAnswer: contradiction\n\nPremise: you know that's the problem that i think we have\nHypothesis: That's just one of the problems I believe we have. \nAnswer: neutral\n\nPremise: and having sat on both uh uh criminal and a civil uh jury  some of what goes through our courts is a total waste of time\nHypothesis: I have never been a juror.\nAnswer: contradiction\n\nPremise: And maybe that's that?\nHypothesis: Perhaps that is the end of the argument.\nAnswer: neutral\n\nPremise: Another game very similar to a lottery, keno is usually played while sitting in a hotel coffee shop.\nHypothesis: Keno is most commonly played while sitting in a coffee shop.\nAnswer: entailment\n\nPremise: George Carey, the archbishop of Canterbury, noted that it hurts to be denied the Lord's Supper by a fellow disciple of Jesus Christ.\nHypothesis: Being denied the Lore's Supper hurts, at least according to the archbishop George Carey.\nAnswer: entailment<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.6913907527923584,
+      -0.07034220546483994,
+      -8.884092330932617
+    ],
+    [
+      -0.05488918721675873,
+      -2.9786322116851807,
+      -5.972587585449219
+    ],
+    [
+      -3.768003225326538,
+      -0.023433063179254532,
+      -9.679581642150879
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.970655918121338,
+    "peak_memory_gb": 2.666547712,
+    "prompts": 1500,
+    "prompt_tokens": 556451,
+    "mean_prompt_tokens": 370.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.5946666666666667
+}

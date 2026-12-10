@@ -1,0 +1,63 @@
+2026-11-19 11:48:21 | MainProcess  | run: systems ['lstm/pair'], seeds [0], premises 4,000, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114821-29457532.log
+2026-11-19 11:48:21 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 11:48:27 | MainProcess  | data: 12,263 training pairs from 4,000 premises
+2026-11-19 11:48:28 | MainProcess  | lstm/pair: device cuda, embeddings glove-840b-300d
+2026-11-19 11:48:28 | MainProcess  | === lstm/pair: 12,263 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 11:48:35 | LokyProcess-4 | lstm/pair fold 0 | start: 9,815 training pairs, 2,448 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:48:36 | LokyProcess-3 | lstm/pair fold 1 | start: 9,821 training pairs, 2,442 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:48:38 | LokyProcess-4 | lstm/pair fold 0 | training on 8,837 pairs, early stopping on 978 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:48:38 | LokyProcess-2 | lstm/pair fold 2 | start: 9,803 training pairs, 2,460 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:48:38 | LokyProcess-3 | lstm/pair fold 1 | training on 8,846 pairs, early stopping on 975 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:48:40 | LokyProcess-4 | lstm/pair fold 0 | epoch  1 | train loss 1.0827 acc 0.3911 | held-out loss 1.0088 acc 0.4888 | 2s
+2026-11-19 11:48:40 | LokyProcess-1 | lstm/pair fold 3 | start: 9,810 training pairs, 2,453 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:48:40 | LokyProcess-2 | lstm/pair fold 2 | training on 8,819 pairs, early stopping on 984 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:48:41 | LokyProcess-3 | lstm/pair fold 1 | epoch  1 | train loss 1.0871 acc 0.3752 | held-out loss 1.0214 acc 0.4892 | 2s
+2026-11-19 11:48:41 | LokyProcess-4 | lstm/pair fold 0 | epoch  2 | train loss 0.9805 acc 0.5279 | held-out loss 0.8927 acc 0.5961 | 2s
+2026-11-19 11:48:42 | LokyProcess-5 | lstm/pair fold 4 | start: 9,803 training pairs, 2,460 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:48:43 | LokyProcess-1 | lstm/pair fold 3 | training on 8,835 pairs, early stopping on 975 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:48:43 | LokyProcess-3 | lstm/pair fold 1 | epoch  2 | train loss 0.9982 acc 0.5050 | held-out loss 0.9074 acc 0.6010 | 2s
+2026-11-19 11:48:43 | LokyProcess-2 | lstm/pair fold 2 | epoch  1 | train loss 1.0826 acc 0.3877 | held-out loss 1.0178 acc 0.5010 | 3s
+2026-11-19 11:48:44 | LokyProcess-4 | lstm/pair fold 0 | epoch  3 | train loss 0.8877 acc 0.5936 | held-out loss 0.8554 acc 0.6074 | 2s
+2026-11-19 11:48:45 | LokyProcess-5 | lstm/pair fold 4 | training on 8,831 pairs, early stopping on 972 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:48:46 | LokyProcess-3 | lstm/pair fold 1 | epoch  3 | train loss 0.9078 acc 0.5789 | held-out loss 0.8595 acc 0.6144 | 3s
+2026-11-19 11:48:47 | LokyProcess-1 | lstm/pair fold 3 | epoch  1 | train loss 1.0715 acc 0.4081 | held-out loss 0.9974 acc 0.5354 | 4s
+2026-11-19 11:48:47 | LokyProcess-2 | lstm/pair fold 2 | epoch  2 | train loss 0.9918 acc 0.5115 | held-out loss 0.9064 acc 0.5783 | 3s
+2026-11-19 11:48:47 | LokyProcess-4 | lstm/pair fold 0 | epoch  4 | train loss 0.8073 acc 0.6461 | held-out loss 0.8987 acc 0.5695 | 3s
+2026-11-19 11:48:49 | LokyProcess-5 | lstm/pair fold 4 | epoch  1 | train loss 1.0763 acc 0.3981 | held-out loss 1.0092 acc 0.4897 | 4s
+2026-11-19 11:48:50 | LokyProcess-3 | lstm/pair fold 1 | epoch  4 | train loss 0.8299 acc 0.6316 | held-out loss 0.8148 acc 0.6287 | 4s
+2026-11-19 11:48:50 | LokyProcess-2 | lstm/pair fold 2 | epoch  3 | train loss 0.9046 acc 0.5814 | held-out loss 0.8649 acc 0.5955 | 4s
+2026-11-19 11:48:50 | LokyProcess-1 | lstm/pair fold 3 | epoch  2 | train loss 0.9735 acc 0.5268 | held-out loss 0.9186 acc 0.5703 | 4s
+2026-11-19 11:48:51 | LokyProcess-4 | lstm/pair fold 0 | epoch  5 | train loss 0.7358 acc 0.6894 | held-out loss 0.8719 acc 0.6053 | 4s
+2026-11-19 11:48:51 | LokyProcess-4 | lstm/pair fold 0 | stopped after 5 epochs, keeping epoch 3 (held-out loss 0.8554)
+2026-11-19 11:48:51 | LokyProcess-4 | lstm/pair fold 0 | done: accuracy 0.5956, best epoch 3, devtest 0.6055, devtest shuffled hypothesis 0.5970, hans 0.5051, 0.3 min
+2026-11-19 11:48:52 | LokyProcess-5 | lstm/pair fold 4 | epoch  2 | train loss 0.9872 acc 0.5239 | held-out loss 0.9266 acc 0.5741 | 3s
+2026-11-19 11:48:54 | LokyProcess-2 | lstm/pair fold 2 | epoch  4 | train loss 0.8310 acc 0.6303 | held-out loss 0.8249 acc 0.6159 | 3s
+2026-11-19 11:48:54 | LokyProcess-3 | lstm/pair fold 1 | epoch  5 | train loss 0.7512 acc 0.6796 | held-out loss 0.8165 acc 0.6338 | 3s
+2026-11-19 11:48:54 | LokyProcess-1 | lstm/pair fold 3 | epoch  3 | train loss 0.8928 acc 0.5958 | held-out loss 0.8809 acc 0.6082 | 3s
+2026-11-19 11:48:55 | LokyProcess-5 | lstm/pair fold 4 | epoch  3 | train loss 0.9115 acc 0.5764 | held-out loss 0.8915 acc 0.5782 | 3s
+2026-11-19 11:48:56 | LokyProcess-2 | lstm/pair fold 2 | epoch  5 | train loss 0.7558 acc 0.6720 | held-out loss 0.8886 acc 0.5955 | 3s
+2026-11-19 11:48:57 | LokyProcess-1 | lstm/pair fold 3 | epoch  4 | train loss 0.8242 acc 0.6278 | held-out loss 0.8488 acc 0.6215 | 3s
+2026-11-19 11:48:57 | LokyProcess-3 | lstm/pair fold 1 | epoch  6 | train loss 0.6667 acc 0.7143 | held-out loss 0.8197 acc 0.6533 | 3s
+2026-11-19 11:48:57 | LokyProcess-3 | lstm/pair fold 1 | stopped after 6 epochs, keeping epoch 4 (held-out loss 0.8148)
+2026-11-19 11:48:57 | LokyProcess-3 | lstm/pair fold 1 | done: accuracy 0.6065, best epoch 4, devtest 0.6024, devtest shuffled hypothesis 0.5902, hans 0.5132, 0.3 min
+2026-11-19 11:48:58 | LokyProcess-5 | lstm/pair fold 4 | epoch  4 | train loss 0.8328 acc 0.6293 | held-out loss 0.8554 acc 0.6019 | 3s
+2026-11-19 11:48:59 | LokyProcess-2 | lstm/pair fold 2 | epoch  6 | train loss 0.6724 acc 0.7241 | held-out loss 0.8410 acc 0.6270 | 2s
+2026-11-19 11:48:59 | LokyProcess-2 | lstm/pair fold 2 | stopped after 6 epochs, keeping epoch 4 (held-out loss 0.8249)
+2026-11-19 11:48:59 | LokyProcess-1 | lstm/pair fold 3 | epoch  5 | train loss 0.7541 acc 0.6740 | held-out loss 0.8716 acc 0.6297 | 2s
+2026-11-19 11:48:59 | LokyProcess-2 | lstm/pair fold 2 | done: accuracy 0.6130, best epoch 4, devtest 0.6106, devtest shuffled hypothesis 0.5861, hans 0.5085, 0.3 min
+2026-11-19 11:49:00 | LokyProcess-5 | lstm/pair fold 4 | epoch  5 | train loss 0.7514 acc 0.6798 | held-out loss 0.8521 acc 0.6132 | 2s
+2026-11-19 11:49:01 | LokyProcess-1 | lstm/pair fold 3 | epoch  6 | train loss 0.6850 acc 0.7177 | held-out loss 0.8793 acc 0.6328 | 2s
+2026-11-19 11:49:01 | LokyProcess-1 | lstm/pair fold 3 | stopped after 6 epochs, keeping epoch 4 (held-out loss 0.8488)
+2026-11-19 11:49:01 | LokyProcess-1 | lstm/pair fold 3 | done: accuracy 0.6070, best epoch 4, devtest 0.6086, devtest shuffled hypothesis 0.5878, hans 0.5104, 0.3 min
+2026-11-19 11:49:01 | LokyProcess-5 | lstm/pair fold 4 | epoch  6 | train loss 0.6805 acc 0.7167 | held-out loss 0.8661 acc 0.6152 | 1s
+2026-11-19 11:49:02 | LokyProcess-5 | lstm/pair fold 4 | epoch  7 | train loss 0.5690 acc 0.7765 | held-out loss 0.9568 acc 0.6101 | 1s
+2026-11-19 11:49:02 | LokyProcess-5 | lstm/pair fold 4 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.8521)
+2026-11-19 11:49:02 | LokyProcess-5 | lstm/pair fold 4 | done: accuracy 0.6305, best epoch 5, devtest 0.6181, devtest shuffled hypothesis 0.6143, hans 0.5094, 0.3 min
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | fold  0 | accuracy 0.5956 | best epoch 3 | 0.3 min | devtest 0.6055, devtest shuffled hypothesis 0.5970, hans 0.5051
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | fold  1 | accuracy 0.6065 | best epoch 4 | 0.3 min | devtest 0.6024, devtest shuffled hypothesis 0.5902, hans 0.5132
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | fold  2 | accuracy 0.6130 | best epoch 4 | 0.3 min | devtest 0.6106, devtest shuffled hypothesis 0.5861, hans 0.5085
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | fold  3 | accuracy 0.6070 | best epoch 4 | 0.3 min | devtest 0.6086, devtest shuffled hypothesis 0.5878, hans 0.5104
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | fold  4 | accuracy 0.6305 | best epoch 5 | 0.3 min | devtest 0.6181, devtest shuffled hypothesis 0.6143, hans 0.5094
+2026-11-19 11:49:02 | MainProcess  | lstm/pair | mean accuracy 0.6105 (std 0.0115) over 5 folds
+2026-11-19 11:49:02 | MainProcess  | lstm/pair: finished in 0.6 min
+2026-11-19 11:49:02 | MainProcess  | run finished in 0.6 min

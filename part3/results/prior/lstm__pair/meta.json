@@ -1,0 +1,11 @@
+{
+  "system": "lstm/pair",
+  "source": "project 2 results",
+  "final_accuracy": {
+    "test matched": 0.7086728754365541,
+    "dev mismatched": 0.7173515052888527,
+    "devtest": 0.7213727488956847,
+    "devtest shuffled hypothesis": 0.6778797145769623,
+    "hans": 0.5048666666666667
+  }
+}

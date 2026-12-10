@@ -1,0 +1,11 @@
+2026-11-19 11:52:06 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 128, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:52:09 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 571,907 trainable parameters, device cuda, seed 0
+2026-11-19 11:52:50 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  1 | train loss 0.8731 acc 0.5979 | held-out loss 0.7704 acc 0.6635 | 41s
+2026-11-19 11:54:22 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  2 | train loss 0.8061 acc 0.6402 | held-out loss 0.7374 acc 0.6809 | 92s
+2026-11-19 11:55:56 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  3 | train loss 0.7768 acc 0.6582 | held-out loss 0.7283 acc 0.6861 | 94s
+2026-11-19 11:57:30 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  4 | train loss 0.7538 acc 0.6714 | held-out loss 0.7129 acc 0.6925 | 94s
+2026-11-19 11:59:03 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  5 | train loss 0.7356 acc 0.6799 | held-out loss 0.7060 acc 0.6986 | 94s
+2026-11-19 12:00:37 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  6 | train loss 0.7187 acc 0.6896 | held-out loss 0.7064 acc 0.6973 | 94s
+2026-11-19 12:02:10 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | epoch  7 | train loss 0.7050 acc 0.6971 | held-out loss 0.7082 acc 0.7005 | 94s
+2026-11-19 12:02:10 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.7060)
+2026-11-19 12:02:14 | LokyProcess-2 | lstm/pair hidden 128 fold 0 | done: accuracy 0.6996, best epoch 5, devtest 0.7023, devtest shuffled hypothesis 0.6758, hans 0.5036, 10.1 min

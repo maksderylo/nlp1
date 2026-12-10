@@ -1,0 +1,12 @@
+2026-11-19 12:05:46 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | start: 314,072 training pairs, 78,630 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 2, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 12:05:46 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | training on 282,681 pairs, early stopping on 31,391 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 2
+2026-11-19 12:07:47 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  1 | train loss 0.8665 acc 0.6014 | held-out loss 0.7536 acc 0.6723 | 121s
+2026-11-19 12:09:52 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  2 | train loss 0.7937 acc 0.6505 | held-out loss 0.7235 acc 0.6873 | 124s
+2026-11-19 12:11:56 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  3 | train loss 0.7601 acc 0.6683 | held-out loss 0.7062 acc 0.6985 | 124s
+2026-11-19 12:14:00 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  4 | train loss 0.7334 acc 0.6826 | held-out loss 0.6984 acc 0.7018 | 124s
+2026-11-19 12:16:04 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  5 | train loss 0.7103 acc 0.6957 | held-out loss 0.6923 acc 0.7076 | 125s
+2026-11-19 12:18:09 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  6 | train loss 0.6887 acc 0.7052 | held-out loss 0.6897 acc 0.7113 | 124s
+2026-11-19 12:19:50 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  7 | train loss 0.6667 acc 0.7167 | held-out loss 0.6985 acc 0.7061 | 101s
+2026-11-19 12:21:02 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | epoch  8 | train loss 0.6466 acc 0.7257 | held-out loss 0.6979 acc 0.7117 | 72s
+2026-11-19 12:21:02 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.6897)
+2026-11-19 12:21:04 | LokyProcess-4 | lstm/pair init seed 2 fold 3 | done: accuracy 0.7103, best epoch 6, devtest 0.7156, devtest shuffled hypothesis 0.6843, hans 0.5065, 15.3 min

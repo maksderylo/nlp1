@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 4,
+    "demo_seed": 1,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_4shot-seed1-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: uh-huh uh-huh i'm kind of at the other extreme i have a nine month old and one that will be born in October\nHypothesis: I have a nine-month old baby and another one on the way.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Women dressed in black chat outside their houses; the men gather in shady squares to discuss the day's news and play p??tanque, or boules.\nHypothesis: The men gather to discuss the news, and the women dress in black to chat.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Then the two men slowed.\nHypothesis: Both men slowed because the enemy was advancing.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: The fourth field work standard for performance audits \nHypothesis: Performance audits have field work standards.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: The answer was short and yet not discourteous.\nHypothesis: The answer was brief and courteous.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: They are our neighbors, our friends, our colleagues.\nHypothesis: Our neighbors are our friends.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: CAGE, AUDIT, and TWEAK were the best tests for alcohol dependence among women.\nHypothesis: All alcohol dependence tests are good for either sex.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: oh yeah they are um-hum um-hum um-hum\nHypothesis: They're good people.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: Many of these programs were small and most operated within Cook County.\nHypothesis: All of the programs were large and operated out of Boone County. \nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: The day would invariably bring exciting things.\nHypothesis: It looked like the day would be boring.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: It was more of an enormous lean-to than a true building, but it was the best protection now available.\nHypothesis: Truly a building, it was a dangerous prospect to even enter.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: To the left, the Tour Saint-Nicolas served as a for?\u00adtress and prison.\nHypothesis: The Tour Saint-Nicolas is not currently open to the public, so we can't enter.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.1310675144195557,
+      -0.13427622616291046,
+      -4.970315933227539
+    ],
+    [
+      -6.003562927246094,
+      -0.005364072509109974,
+      -5.850055694580078
+    ],
+    [
+      -4.264493942260742,
+      -0.01533961296081543,
+      -6.7563018798828125
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 7.992372274398804,
+    "peak_memory_gb": 2.65005824,
+    "prompts": 1500,
+    "prompt_tokens": 1057451,
+    "mean_prompt_tokens": 704.9673333333334,
+    "second_passes": 0
+  },
+  "accuracy": 0.6546666666666666
+}

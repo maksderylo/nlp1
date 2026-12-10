@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "devtest",
+  "prompt": {
+    "framing": "words",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_minimal_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDecide how the hypothesis relates to the premise. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: The new rights are nice enough\nHypothesis: Everyone really likes the newest benefits \nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -0.47558337450027466,
+      -0.9752277731895447,
+      -6.592062950134277
+    ],
+    [
+      -0.009814342483878136,
+      -6.13551139831543,
+      -4.8793745040893555
+    ],
+    [
+      -0.3934764266014099,
+      -1.144094705581665,
+      -4.993682384490967
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.7814993858337402,
+    "peak_memory_gb": 2.605536768,
+    "prompts": 2943,
+    "prompt_tokens": 243332,
+    "mean_prompt_tokens": 82.68161739721373,
+    "second_passes": 0
+  },
+  "accuracy": 0.6143391097519538
+}

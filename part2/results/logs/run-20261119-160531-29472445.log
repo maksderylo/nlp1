@@ -1,0 +1,22 @@
+2026-11-19 16:05:31 | MainProcess  | run: systems ['pool/pair'], seeds [0], premises 128,107, device cuda, n_jobs 5, final True, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-160531-29472445.log
+2026-11-19 16:05:31 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 16:05:31 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 16:05:41 | MainProcess  | pool/pair: device cuda, embeddings glove-840b-300d
+2026-11-19 16:05:44 | MainProcess  | pool/pair final | training on 353,489 pairs, early stopping on 39,213 held-out pairs, 154,115 trainable parameters, device cuda, seed 0
+2026-11-19 16:05:49 | MainProcess  | pool/pair final | epoch  1 | train loss 0.9583 acc 0.5393 | held-out loss 0.9175 acc 0.5689 | 4s
+2026-11-19 16:05:53 | MainProcess  | pool/pair final | epoch  2 | train loss 0.9262 acc 0.5629 | held-out loss 0.9042 acc 0.5814 | 4s
+2026-11-19 16:05:57 | MainProcess  | pool/pair final | epoch  3 | train loss 0.9128 acc 0.5728 | held-out loss 0.8878 acc 0.5939 | 4s
+2026-11-19 16:06:01 | MainProcess  | pool/pair final | epoch  4 | train loss 0.9031 acc 0.5791 | held-out loss 0.8814 acc 0.5967 | 4s
+2026-11-19 16:06:05 | MainProcess  | pool/pair final | epoch  5 | train loss 0.8973 acc 0.5828 | held-out loss 0.8788 acc 0.5987 | 4s
+2026-11-19 16:06:09 | MainProcess  | pool/pair final | epoch  6 | train loss 0.8912 acc 0.5872 | held-out loss 0.8796 acc 0.5972 | 4s
+2026-11-19 16:06:13 | MainProcess  | pool/pair final | epoch  7 | train loss 0.8860 acc 0.5905 | held-out loss 0.8696 acc 0.6055 | 4s
+2026-11-19 16:06:17 | MainProcess  | pool/pair final | epoch  8 | train loss 0.8827 acc 0.5930 | held-out loss 0.8706 acc 0.6044 | 4s
+2026-11-19 16:06:21 | MainProcess  | pool/pair final | epoch  9 | train loss 0.8789 acc 0.5954 | held-out loss 0.8664 acc 0.6057 | 4s
+2026-11-19 16:06:25 | MainProcess  | pool/pair final | epoch 10 | train loss 0.8754 acc 0.5968 | held-out loss 0.8659 acc 0.6059 | 4s
+2026-11-19 16:06:29 | MainProcess  | pool/pair final | epoch 11 | train loss 0.8722 acc 0.5995 | held-out loss 0.8687 acc 0.6037 | 4s
+2026-11-19 16:06:33 | MainProcess  | pool/pair final | epoch 12 | train loss 0.8691 acc 0.6018 | held-out loss 0.8624 acc 0.6062 | 4s
+2026-11-19 16:06:37 | MainProcess  | pool/pair final | epoch 13 | train loss 0.8665 acc 0.6031 | held-out loss 0.8650 acc 0.6046 | 4s
+2026-11-19 16:06:41 | MainProcess  | pool/pair final | epoch 14 | train loss 0.8648 acc 0.6031 | held-out loss 0.8669 acc 0.6046 | 4s
+2026-11-19 16:06:41 | MainProcess  | pool/pair final | stopped after 14 epochs, keeping epoch 12 (held-out loss 0.8624)
+2026-11-19 16:06:41 | MainProcess  | pool/pair final: test matched 0.6014, dev mismatched 0.6028, devtest 0.6031, devtest shuffled hypothesis 0.6031, hans 0.5001
+2026-11-19 16:06:41 | MainProcess  | run finished in 1.2 min

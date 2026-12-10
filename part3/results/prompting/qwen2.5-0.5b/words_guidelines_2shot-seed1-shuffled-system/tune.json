@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 1,
+    "demo_order": "shuffled",
+    "demo_format": "system"
+  },
+  "prompt_name": "words_guidelines_2shot-seed1-shuffled-system",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.\n\nHere are some examples:\n\nPremise: As a practical matter this may be unavoidable.\nHypothesis: As a practical matter this may be unavoidable because they already know.\nAnswer: neutral\n\nPremise: It is home to Hong Kong's first racetrack.\nHypothesis: Hong Kong's first horse race track.\nAnswer: neutral\n\nPremise: A serene statue of the Virgin Mary (13th century) stands in the north arm of the transept.\nHypothesis: There are no statues of any kind within the transept's north arm.\nAnswer: contradiction\n\nPremise: Oh, honey, it's something adults do in bed.\nHypothesis: When adults are in bed, this is what they sometimes do.\nAnswer: entailment\n\nPremise: Perhaps the only person who took the account seriously was the president himself.\nHypothesis: Everyone else, except the president, took the account seriously.\nAnswer: contradiction\n\nPremise: Chairman The Honorable John D. Dingell Ranking Minority Member Committee on Commerce House of Representatives\nHypothesis: John D. Dingell is an honorable chairman.\nAnswer: entailment<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.806295394897461,
+      -0.0625523254275322,
+      -8.4799165725708
+    ],
+    [
+      -0.023380309343338013,
+      -3.816462993621826,
+      -6.809139728546143
+    ],
+    [
+      -4.126425743103027,
+      -0.0163523331284523,
+      -9.448065757751465
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.809237480163574,
+    "peak_memory_gb": 2.666970624,
+    "prompts": 1500,
+    "prompt_tokens": 533951,
+    "mean_prompt_tokens": 355.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.6133333333333333
+}

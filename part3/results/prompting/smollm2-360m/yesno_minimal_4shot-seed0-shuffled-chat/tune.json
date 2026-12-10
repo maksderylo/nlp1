@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 4,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_4shot-seed0-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: Surely one so skilled can also be a secretary, even to the great Dave Hanson?\nHypothesis: I doubt they could handle this secretary job.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: The main attraction is the concert given by the Janissary Band (Mehter Takeme) at 3:00 p.m.\nHypothesis: The concert starts at 10pm.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: However, the only patients who showed a differential effect from the brief intervention were precontemplators in the 13- to 17-year-old group.\nHypothesis: Patients showd an effect when doctors staged an intervention.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: The palace was almost totally destroyed in the air raids of World War II, then rebuilt in ferroconcrete.\nHypothesis: The Imperial Palace was rebuilt after World War II to withstand air raids.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: um-hum um it the are they silver or\nHypothesis: Are they silver?\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: Gore's accuracy can certainly be disputed.\nHypothesis: Gore's data does not always line up with reality.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: a little baby chicken and all that but they say you shouldn't do that any more but um\nHypothesis: It is illegal for you to do it anymore.  \nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: oh if you had a thousand dollars that means there's another hundred dollar deduction i've given you\nHypothesis: If you had $1000, you get a deduction.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: Parc Ast??rix\nHypothesis: Ast\u00e9rix theme park\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: He has been here, then?\nHypothesis: He has never been there.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: Disposition of revenue to other  custodial transfers.\nHypothesis: Disposition of my uncle Jim is unfavorable.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: Both these streets lead to the upper level of the George IV Bridge.\nHypothesis: The upper level of the George IV Bridge can be reached by both roads.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -0.9924824833869934,
+      -3.9886107444763184,
+      -0.4929543137550354
+    ],
+    [
+      -0.17573319375514984,
+      -4.168665409088135,
+      -1.9263057708740234
+    ],
+    [
+      -0.18414175510406494,
+      -3.7421669960021973,
+      -1.9346182346343994
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 8.874693870544434,
+    "peak_memory_gb": 2.877107712,
+    "prompts": 1500,
+    "prompt_tokens": 1005162,
+    "mean_prompt_tokens": 670.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.32866666666666666
+}

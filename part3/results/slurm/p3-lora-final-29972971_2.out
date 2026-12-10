@@ -1,0 +1,40 @@
+job 29973662 task 2 on gcn15.local.snellius.surf.nl at 2026-12-01 23:21:58
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 223/290 [00:00<00:00, 2198.18it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2169.92it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1350.14it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 1966.65it/s]
+qwen2.5-0.5b_r32-attention_lr0.0002_n50000_answer fold 2: 50,000 pairs, 4,325,376 of 498,358,144 parameters trainable, 3125 steps; before training: tune[:500] accuracy 0.6400
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  step 200/3125 loss 0.2860
+  step 400/3125 loss 0.5960
+  step 600/3125 loss 0.3081
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1412.90it/s]
+  step 781: tune[:500] accuracy 0.7880
+  step 800/3125 loss 0.3060
+  step 1000/3125 loss 0.2701
+  step 1200/3125 loss 0.3044
+  step 1400/3125 loss 0.2312
+  step 1562: tune[:500] accuracy 0.8260
+  step 1600/3125 loss 0.2420
+  step 1800/3125 loss 0.2449
+  step 2000/3125 loss 0.2516
+  step 2200/3125 loss 0.2131
+  step 2343: tune[:500] accuracy 0.8380
+  step 2400/3125 loss 0.2423
+  step 2600/3125 loss 0.2073
+  step 2800/3125 loss 0.2309
+  step 3000/3125 loss 0.2405
+qwen2.5-0.5b_r32-attention_lr0.0002_n50000_answer fold 2: trained in 6.8 min, peak memory 19.3 GB, final tune[:500] accuracy 0.8460
+qwen2.5-0.5b | fold-2 | cv2: accuracy 0.8105 | 2s | 1105 prompts/s
+qwen2.5-0.5b | fold-2 | devtest: accuracy 0.8434 | 3s | 1147 prompts/s
+qwen2.5-0.5b | fold-2 | test_matched: accuracy 0.8305 | 6s | 1150 prompts/s
+qwen2.5-0.5b | fold-2 | mismatched: accuracy 0.8461 | 9s | 1150 prompts/s
+qwen2.5-0.5b | fold-2 | snli: accuracy 0.8241 | 8s | 1301 prompts/s
+qwen2.5-0.5b | fold-2 | hans: accuracy 0.5217 | 4s | 1457 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_shuffled: accuracy 0.7091 | 3s | 1136 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_overlap_distractor: accuracy 0.6466 | 3s | 1113 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_negation_distractor: accuracy 0.5657 | 3s | 1106 prompts/s
+fold-2: cv2 0.8105, devtest 0.8434, test_matched 0.8305, mismatched 0.8461, snli 0.8241, hans 0.5217, devtest_shuffled 0.7091, devtest_overlap_distractor 0.6466, devtest_negation_distractor 0.5657

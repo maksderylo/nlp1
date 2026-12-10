@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-1.5b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "tutorial",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_tutorial_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are a bot that predicts the relation between a premise and a hypothesis. The options are: (A) entailment (B) neutral (C) contradiction. Just respond with the letter of the relation (A/B/C).<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -3.4221913814544678,
+      -0.16011349856853485,
+      -2.1601133346557617
+    ],
+    [
+      -1.2391159534454346,
+      -0.7679232358932495,
+      -1.4008631706237793
+    ],
+    [
+      -2.4675817489624023,
+      -0.15000954270362854,
+      -2.909360408782959
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "A",
+      "a",
+      "\u0120a",
+      "\u0120A",
+      "(A"
+    ],
+    [
+      "B",
+      "b",
+      "\u0120b",
+      "\u0120B",
+      "(B"
+    ],
+    [
+      "C",
+      "c",
+      "\u0120c",
+      "\u0120C",
+      "(C"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.1797730922698975,
+    "peak_memory_gb": 6.249058304,
+    "prompts": 1500,
+    "prompt_tokens": 157451,
+    "mean_prompt_tokens": 104.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.5953333333333334
+}

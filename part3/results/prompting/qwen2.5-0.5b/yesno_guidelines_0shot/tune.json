@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_guidelines_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event, and assume it is true. Is the hypothesis definitely true (Yes), definitely false (No), or might it be true (Maybe)? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.610399842262268,
+      -4.610345840454102,
+      -0.23541365563869476
+    ],
+    [
+      -0.9885904788970947,
+      -4.238361358642578,
+      -0.4886273145675659
+    ],
+    [
+      -1.8366003036499023,
+      -3.461482524871826,
+      -0.21163685619831085
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "Yes",
+      "yes",
+      "\u0120yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "no",
+      "\u0120No",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.2535178661346436,
+    "peak_memory_gb": 2.65928448,
+    "prompts": 1500,
+    "prompt_tokens": 160451,
+    "mean_prompt_tokens": 106.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.6013333333333334
+}

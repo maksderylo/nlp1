@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_minimal_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDecide how the hypothesis relates to the premise. Options: (A) entailment (B) neutral (C) contradiction. Answer with the letter only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.545674204826355,
+      -0.8788397312164307,
+      -0.9900248050689697
+    ],
+    [
+      -1.5805610418319702,
+      -0.7635850310325623,
+      -1.1142916679382324
+    ],
+    [
+      -1.4727580547332764,
+      -0.6983997821807861,
+      -1.2970854043960571
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "A",
+      "a",
+      "\u0120a",
+      "\u0120A"
+    ],
+    [
+      "B",
+      "b",
+      "\u0120b",
+      "\u0120B"
+    ],
+    [
+      "C",
+      "c",
+      "\u0120c",
+      "\u0120C"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.2617735862731934,
+    "peak_memory_gb": 2.887711232,
+    "prompts": 1500,
+    "prompt_tokens": 141162,
+    "mean_prompt_tokens": 94.108,
+    "second_passes": 1500
+  },
+  "accuracy": 0.3426666666666667
+}

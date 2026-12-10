@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 2,
+    "demo_order": "grouped",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_2shot-seed2-grouped-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: She looked him up and down.\nHypothesis: She examined him closely.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: This one was tall and broad with a wide-bladed sword on his back.\nHypothesis: This had a wide-bladed sword on his back and was tall and broad.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Ca'daan met them at the mouth of the lowest mine.\nHypothesis: They met at the lowest mine to address the concerns about flooding.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: well that's good though\nHypothesis: That is not half bad.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: For some people it's become a little too gentrified, but the port below still has something of a salty, working atmosphere.\nHypothesis: The working atmosphere is not very comfortable.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: and he'll be over there until July first setting up some kind of computers for them\nHypothesis: They can set up their own computers.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.8136260509490967,
+      -0.06671460717916489,
+      -5.3924560546875
+    ],
+    [
+      -3.9934613704681396,
+      -0.3704030513763428,
+      -1.2340600490570068
+    ],
+    [
+      -4.757372856140137,
+      -0.009261502884328365,
+      -7.368772506713867
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.220996141433716,
+    "peak_memory_gb": 2.66355968,
+    "prompts": 1500,
+    "prompt_tokens": 589451,
+    "mean_prompt_tokens": 392.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.6693333333333333
+}

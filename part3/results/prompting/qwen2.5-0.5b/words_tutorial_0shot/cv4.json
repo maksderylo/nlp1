@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "cv4",
+  "prompt": {
+    "framing": "words",
+    "instruction": "tutorial",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_tutorial_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are a bot that predicts the relation between a premise and a hypothesis. The options are: entailment, neutral, contradiction. Just respond with the name of the relation.<|im_end|>\n<|im_start|>user\nPremise: The famous tenements (or lands ) began to be built.\nHypothesis: The land remained deserted.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.5019831657409668,
+      -0.2521854043006897,
+      -8.46219253540039
+    ],
+    [
+      -0.0007124984404072165,
+      -7.5033040046691895,
+      -8.73413372039795
+    ],
+    [
+      -0.14462624490261078,
+      -2.019487142562866,
+      -6.249809741973877
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.4171957969665527,
+    "peak_memory_gb": 2.629712384,
+    "prompts": 2000,
+    "prompt_tokens": 187669,
+    "mean_prompt_tokens": 93.8345,
+    "second_passes": 0
+  },
+  "accuracy": 0.5015
+}

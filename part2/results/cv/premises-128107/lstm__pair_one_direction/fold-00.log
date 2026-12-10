@@ -1,0 +1,11 @@
+2026-11-19 11:52:05 | LokyProcess-1 | lstm/pair one direction fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "last", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": false, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:52:08 | LokyProcess-1 | lstm/pair one direction fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 702,979 trainable parameters, device cuda, seed 0
+2026-11-19 11:52:21 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  1 | train loss 0.9179 acc 0.5608 | held-out loss 0.8245 acc 0.6286 | 13s
+2026-11-19 11:52:42 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  2 | train loss 0.8312 acc 0.6251 | held-out loss 0.7696 acc 0.6627 | 21s
+2026-11-19 11:53:22 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  3 | train loss 0.7897 acc 0.6494 | held-out loss 0.7480 acc 0.6744 | 40s
+2026-11-19 11:54:06 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  4 | train loss 0.7565 acc 0.6679 | held-out loss 0.7434 acc 0.6805 | 44s
+2026-11-19 11:54:51 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  5 | train loss 0.7282 acc 0.6829 | held-out loss 0.7367 acc 0.6803 | 44s
+2026-11-19 11:55:35 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  6 | train loss 0.7018 acc 0.6971 | held-out loss 0.7439 acc 0.6838 | 44s
+2026-11-19 11:56:19 | LokyProcess-1 | lstm/pair one direction fold 0 | epoch  7 | train loss 0.6773 acc 0.7102 | held-out loss 0.7534 acc 0.6798 | 44s
+2026-11-19 11:56:19 | LokyProcess-1 | lstm/pair one direction fold 0 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.7367)
+2026-11-19 11:56:21 | LokyProcess-1 | lstm/pair one direction fold 0 | done: accuracy 0.6854, best epoch 5, devtest 0.6840, devtest shuffled hypothesis 0.6174, hans 0.4978, 4.3 min

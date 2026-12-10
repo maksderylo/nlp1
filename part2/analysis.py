@@ -112,6 +112,7 @@ def fit_bda_model(
     num_warmup=1000,
     num_samples=1000,
     num_chains=4,
+    progress_bar=True,
 ):
     """
     Fit the BDA model above: draw posterior samples via MCMC.
@@ -156,6 +157,7 @@ def fit_bda_model(
         num_samples=num_samples,
         num_chains=num_chains,
         chain_method="sequential",  # Works with a single device.
+        progress_bar=progress_bar,
     )
     mcmc.run(
         random.PRNGKey(seed),

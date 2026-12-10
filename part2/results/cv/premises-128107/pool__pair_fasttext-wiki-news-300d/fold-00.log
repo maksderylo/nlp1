@@ -1,0 +1,19 @@
+2026-11-19 14:42:45 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "fasttext-wiki-news-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 14:42:46 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 154,115 trainable parameters, device mps, seed 0
+2026-11-19 14:42:55 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  1 | train loss 0.9646 acc 0.5359 | held-out loss 0.9335 acc 0.5598 | 9s
+2026-11-19 14:43:06 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  2 | train loss 0.9300 acc 0.5598 | held-out loss 0.9137 acc 0.5727 | 11s
+2026-11-19 14:43:24 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  3 | train loss 0.9192 acc 0.5673 | held-out loss 0.8989 acc 0.5834 | 18s
+2026-11-19 14:44:24 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  4 | train loss 0.9088 acc 0.5754 | held-out loss 0.8915 acc 0.5908 | 59s
+2026-11-19 14:45:55 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  5 | train loss 0.8993 acc 0.5821 | held-out loss 0.8903 acc 0.5929 | 91s
+2026-11-19 14:47:56 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  6 | train loss 0.8925 acc 0.5856 | held-out loss 0.8801 acc 0.5977 | 121s
+2026-11-19 14:49:31 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  7 | train loss 0.8859 acc 0.5901 | held-out loss 0.8829 acc 0.5959 | 95s
+2026-11-19 14:51:27 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  8 | train loss 0.8798 acc 0.5942 | held-out loss 0.8758 acc 0.5992 | 116s
+2026-11-19 14:53:27 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch  9 | train loss 0.8755 acc 0.5979 | held-out loss 0.8727 acc 0.6029 | 120s
+2026-11-19 14:55:17 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 10 | train loss 0.8706 acc 0.6003 | held-out loss 0.8679 acc 0.6053 | 110s
+2026-11-19 14:57:37 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 11 | train loss 0.8665 acc 0.6024 | held-out loss 0.8640 acc 0.6066 | 139s
+2026-11-19 14:58:49 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 12 | train loss 0.8630 acc 0.6042 | held-out loss 0.8628 acc 0.6087 | 72s
+2026-11-19 15:03:55 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 13 | train loss 0.8607 acc 0.6071 | held-out loss 0.8610 acc 0.6097 | 306s
+2026-11-19 15:06:34 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 14 | train loss 0.8568 acc 0.6094 | held-out loss 0.8657 acc 0.6067 | 159s
+2026-11-19 15:06:59 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | epoch 15 | train loss 0.8532 acc 0.6121 | held-out loss 0.8631 acc 0.6071 | 25s
+2026-11-19 15:07:00 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | stopped after 15 epochs, keeping epoch 13 (held-out loss 0.8610)
+2026-11-19 15:07:07 | LokyProcess-4 | pool/pair fasttext-wiki-news-300d fold 0 | done: accuracy 0.6099, best epoch 13, devtest 0.6041, devtest shuffled hypothesis 0.6041, hans 0.5015, 24.4 min

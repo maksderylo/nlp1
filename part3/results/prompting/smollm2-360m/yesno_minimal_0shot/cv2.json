@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "cv2",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: Races are held between April and December at the Veliefendi Hippodrome near Bakerky, 15 km (9 miles) west of Istanbul.\nHypothesis: There are races from April to December at Veliefendi Hippodrome.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.7124706506729126,
+      -1.3320972919464111,
+      -0.5876034498214722
+    ],
+    [
+      -0.5655390620231628,
+      -2.0551908016204834,
+      -1.1911296844482422
+    ],
+    [
+      -0.960715115070343,
+      -0.9539329409599304,
+      -1.4603378772735596
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.384953498840332,
+    "peak_memory_gb": 2.853024768,
+    "prompts": 2000,
+    "prompt_tokens": 155800,
+    "mean_prompt_tokens": 77.9,
+    "second_passes": 0
+  },
+  "accuracy": 0.395
+}

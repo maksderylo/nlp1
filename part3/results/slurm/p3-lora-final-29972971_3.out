@@ -1,0 +1,42 @@
+job 29973663 task 3 on gcn15.local.snellius.surf.nl at 2026-12-01 23:21:53
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 222/290 [00:00<00:00, 2214.79it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2191.46it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1593.41it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 2017.55it/s]
+qwen2.5-0.5b_r32-attention_lr0.0002_n50000_answer fold 3: 50,000 pairs, 4,325,376 of 498,358,144 parameters trainable, 3125 steps; before training: tune[:500] accuracy 0.6400
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  step 200/3125 loss 0.3159
+  step 400/3125 loss 0.2844
+  step 600/3125 loss 0.2429
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1612.40it/s]
+  step 781: tune[:500] accuracy 0.8280
+  step 800/3125 loss 0.2412
+  step 1000/3125 loss 0.2380
+  step 1200/3125 loss 0.2476
+  step 1400/3125 loss 0.2267
+  step 1562: tune[:500] accuracy 0.8520
+  step 1600/3125 loss 0.2221
+  step 1800/3125 loss 0.2200
+  step 2000/3125 loss 0.2071
+  step 2200/3125 loss 0.2235
+  step 2343: tune[:500] accuracy 0.8500
+  step 2400/3125 loss 0.2277
+  step 2600/3125 loss 0.2284
+  step 2800/3125 loss 0.1906
+  step 3000/3125 loss 0.1998
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+qwen2.5-0.5b_r32-attention_lr0.0002_n50000_answer fold 3: trained in 6.7 min, peak memory 19.9 GB, final tune[:500] accuracy 0.8620
+qwen2.5-0.5b | fold-3 | cv3: accuracy 0.8440 | 2s | 1083 prompts/s
+qwen2.5-0.5b | fold-3 | devtest: accuracy 0.8529 | 3s | 1148 prompts/s
+qwen2.5-0.5b | fold-3 | test_matched: accuracy 0.8427 | 6s | 1151 prompts/s
+qwen2.5-0.5b | fold-3 | mismatched: accuracy 0.8565 | 9s | 1151 prompts/s
+qwen2.5-0.5b | fold-3 | snli: accuracy 0.8461 | 8s | 1298 prompts/s
+qwen2.5-0.5b | fold-3 | hans: accuracy 0.5728 | 4s | 1456 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_shuffled: accuracy 0.7129 | 3s | 1135 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_overlap_distractor: accuracy 0.7856 | 3s | 1114 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_negation_distractor: accuracy 0.6626 | 3s | 1106 prompts/s
+fold-3: cv3 0.8440, devtest 0.8529, test_matched 0.8427, mismatched 0.8565, snli 0.8461, hans 0.5728, devtest_shuffled 0.7129, devtest_overlap_distractor 0.7856, devtest_negation_distractor 0.6626

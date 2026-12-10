@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-1.5b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_minimal_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDecide how the hypothesis relates to the premise. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -4.621987819671631,
+      -0.009978057816624641,
+      -9.258938789367676
+    ],
+    [
+      -0.4409029185771942,
+      -1.054730772972107,
+      -4.796487808227539
+    ],
+    [
+      -0.02974139153957367,
+      -3.5305373668670654,
+      -11.1554594039917
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 2.6717751026153564,
+    "peak_memory_gb": 6.192546816,
+    "prompts": 1500,
+    "prompt_tokens": 125951,
+    "mean_prompt_tokens": 83.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.672
+}

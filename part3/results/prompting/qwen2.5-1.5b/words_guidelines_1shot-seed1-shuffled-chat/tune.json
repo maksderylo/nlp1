@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-1.5b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 1,
+    "demo_seed": 1,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_1shot-seed1-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: Although the stress is on swimming and sailing, you may well prefer to do nothing more strenuous than lie in the sun and be a spectator.\nHypothesis: Swimming is compulsory and no-one is allowed to spectate.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: The Diaspora Museum and Museum of Art in Tel Aviv and the Israel Museum in Jerusalem all have youth sections with exhibits and activities.\nHypothesis: The Diaspora Museum has exhibits and activities set up specifically for young people.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Slobs--is as false and anachronistic as the small town in a Capra movie.\nHypothesis: Slobs is the name of a movie.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.028057336807251,
+      -0.15360751748085022,
+      -4.52816104888916
+    ],
+    [
+      -1.632596731185913,
+      -0.2663612961769104,
+      -3.25927472114563
+    ],
+    [
+      -0.19687925279140472,
+      -1.822302222251892,
+      -4.0711894035339355
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 8.181326150894165,
+    "peak_memory_gb": 6.2885888,
+    "prompts": 1500,
+    "prompt_tokens": 446951,
+    "mean_prompt_tokens": 297.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.7893333333333333
+}

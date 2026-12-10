@@ -1,0 +1,67 @@
+2026-11-19 11:45:38 | MainProcess  | run: systems ['p1/hypothesis only'], seeds [0, 1, 2], premises 128,107, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114538-29457473.log
+2026-11-19 11:45:38 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 11:45:51 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:46:24 | MainProcess  | === p1/hypothesis only: 392,702 pairs, folds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (0 already done), n_jobs 6
+2026-11-19 11:46:31 | LokyProcess-1 | p1/hypothesis only fold 5 | start: 314,240 training pairs, 78,462 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-3 | p1/hypothesis only fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-4 | p1/hypothesis only fold 2 | start: 314,231 training pairs, 78,471 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-6 | p1/hypothesis only fold 1 | start: 314,221 training pairs, 78,481 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-2 | p1/hypothesis only fold 4 | start: 314,120 training pairs, 78,582 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-5 | p1/hypothesis only fold 3 | start: 314,072 training pairs, 78,630 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:31 | LokyProcess-1 | p1/hypothesis only fold 5 | training LogisticRegression (project 1 code) on 314,240 pairs x 10,000 sparse features
+2026-11-19 11:46:31 | LokyProcess-3 | p1/hypothesis only fold 0 | training LogisticRegression (project 1 code) on 314,164 pairs x 10,000 sparse features
+2026-11-19 11:46:31 | LokyProcess-4 | p1/hypothesis only fold 2 | training LogisticRegression (project 1 code) on 314,231 pairs x 10,000 sparse features
+2026-11-19 11:46:31 | LokyProcess-6 | p1/hypothesis only fold 1 | training LogisticRegression (project 1 code) on 314,221 pairs x 10,000 sparse features
+2026-11-19 11:46:31 | LokyProcess-5 | p1/hypothesis only fold 3 | training LogisticRegression (project 1 code) on 314,072 pairs x 10,000 sparse features
+2026-11-19 11:46:31 | LokyProcess-2 | p1/hypothesis only fold 4 | training LogisticRegression (project 1 code) on 314,120 pairs x 10,000 sparse features
+2026-11-19 11:46:52 | LokyProcess-2 | p1/hypothesis only fold 4 | done: accuracy 0.5300, best epoch None, devtest 0.5267, devtest shuffled hypothesis 0.5267, hans 0.5132, 0.3 min
+2026-11-19 11:46:52 | LokyProcess-2 | p1/hypothesis only fold 6 | start: 314,083 training pairs, 78,619 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:52 | LokyProcess-2 | p1/hypothesis only fold 6 | training LogisticRegression (project 1 code) on 314,083 pairs x 10,000 sparse features
+2026-11-19 11:46:53 | LokyProcess-4 | p1/hypothesis only fold 2 | done: accuracy 0.5306, best epoch None, devtest 0.5311, devtest shuffled hypothesis 0.5311, hans 0.5115, 0.4 min
+2026-11-19 11:46:53 | LokyProcess-6 | p1/hypothesis only fold 1 | done: accuracy 0.5328, best epoch None, devtest 0.5291, devtest shuffled hypothesis 0.5291, hans 0.5120, 0.4 min
+2026-11-19 11:46:53 | LokyProcess-5 | p1/hypothesis only fold 3 | done: accuracy 0.5305, best epoch None, devtest 0.5287, devtest shuffled hypothesis 0.5287, hans 0.5103, 0.4 min
+2026-11-19 11:46:53 | LokyProcess-4 | p1/hypothesis only fold 7 | start: 314,103 training pairs, 78,599 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:53 | LokyProcess-4 | p1/hypothesis only fold 7 | training LogisticRegression (project 1 code) on 314,103 pairs x 10,000 sparse features
+2026-11-19 11:46:53 | LokyProcess-6 | p1/hypothesis only fold 8 | start: 314,167 training pairs, 78,535 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:53 | LokyProcess-6 | p1/hypothesis only fold 8 | training LogisticRegression (project 1 code) on 314,167 pairs x 10,000 sparse features
+2026-11-19 11:46:54 | LokyProcess-5 | p1/hypothesis only fold 9 | start: 314,215 training pairs, 78,487 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:54 | LokyProcess-5 | p1/hypothesis only fold 9 | training LogisticRegression (project 1 code) on 314,215 pairs x 10,000 sparse features
+2026-11-19 11:46:54 | LokyProcess-3 | p1/hypothesis only fold 0 | done: accuracy 0.5269, best epoch None, devtest 0.5216, devtest shuffled hypothesis 0.5216, hans 0.5164, 0.4 min
+2026-11-19 11:46:55 | LokyProcess-3 | p1/hypothesis only fold 10 | start: 314,233 training pairs, 78,469 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:55 | LokyProcess-1 | p1/hypothesis only fold 5 | done: accuracy 0.5288, best epoch None, devtest 0.5223, devtest shuffled hypothesis 0.5223, hans 0.5161, 0.4 min
+2026-11-19 11:46:55 | LokyProcess-3 | p1/hypothesis only fold 10 | training LogisticRegression (project 1 code) on 314,233 pairs x 10,000 sparse features
+2026-11-19 11:46:55 | LokyProcess-1 | p1/hypothesis only fold 11 | start: 314,149 training pairs, 78,553 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:55 | LokyProcess-1 | p1/hypothesis only fold 11 | training LogisticRegression (project 1 code) on 314,149 pairs x 10,000 sparse features
+2026-11-19 11:47:16 | LokyProcess-2 | p1/hypothesis only fold 6 | done: accuracy 0.5303, best epoch None, devtest 0.5348, devtest shuffled hypothesis 0.5348, hans 0.5132, 0.4 min
+2026-11-19 11:47:16 | LokyProcess-2 | p1/hypothesis only fold 12 | start: 314,097 training pairs, 78,605 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:47:16 | LokyProcess-2 | p1/hypothesis only fold 12 | training LogisticRegression (project 1 code) on 314,097 pairs x 10,000 sparse features
+2026-11-19 11:47:16 | LokyProcess-4 | p1/hypothesis only fold 7 | done: accuracy 0.5298, best epoch None, devtest 0.5358, devtest shuffled hypothesis 0.5358, hans 0.5154, 0.4 min
+2026-11-19 11:47:16 | LokyProcess-4 | p1/hypothesis only fold 13 | start: 314,053 training pairs, 78,649 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:47:16 | LokyProcess-4 | p1/hypothesis only fold 13 | training LogisticRegression (project 1 code) on 314,053 pairs x 10,000 sparse features
+2026-11-19 11:47:16 | LokyProcess-3 | p1/hypothesis only fold 10 | done: accuracy 0.5290, best epoch None, devtest 0.5297, devtest shuffled hypothesis 0.5297, hans 0.5108, 0.4 min
+2026-11-19 11:47:17 | LokyProcess-3 | p1/hypothesis only fold 14 | start: 314,276 training pairs, 78,426 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:47:17 | LokyProcess-3 | p1/hypothesis only fold 14 | training LogisticRegression (project 1 code) on 314,276 pairs x 10,000 sparse features
+2026-11-19 11:47:17 | LokyProcess-6 | p1/hypothesis only fold 8 | done: accuracy 0.5333, best epoch None, devtest 0.5321, devtest shuffled hypothesis 0.5321, hans 0.5097, 0.4 min
+2026-11-19 11:47:17 | LokyProcess-5 | p1/hypothesis only fold 9 | done: accuracy 0.5287, best epoch None, devtest 0.5294, devtest shuffled hypothesis 0.5294, hans 0.5084, 0.4 min
+2026-11-19 11:47:19 | LokyProcess-1 | p1/hypothesis only fold 11 | done: accuracy 0.5286, best epoch None, devtest 0.5274, devtest shuffled hypothesis 0.5274, hans 0.5142, 0.4 min
+2026-11-19 11:47:34 | LokyProcess-2 | p1/hypothesis only fold 12 | done: accuracy 0.5310, best epoch None, devtest 0.5287, devtest shuffled hypothesis 0.5287, hans 0.5147, 0.3 min
+2026-11-19 11:47:37 | LokyProcess-3 | p1/hypothesis only fold 14 | done: accuracy 0.5326, best epoch None, devtest 0.5331, devtest shuffled hypothesis 0.5331, hans 0.5114, 0.3 min
+2026-11-19 11:47:39 | LokyProcess-4 | p1/hypothesis only fold 13 | done: accuracy 0.5308, best epoch None, devtest 0.5294, devtest shuffled hypothesis 0.5294, hans 0.5154, 0.4 min
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  0 | accuracy 0.5269 | best epoch None | 0.4 min | devtest 0.5216, devtest shuffled hypothesis 0.5216, hans 0.5164
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  1 | accuracy 0.5328 | best epoch None | 0.4 min | devtest 0.5291, devtest shuffled hypothesis 0.5291, hans 0.5120
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  2 | accuracy 0.5306 | best epoch None | 0.4 min | devtest 0.5311, devtest shuffled hypothesis 0.5311, hans 0.5115
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  3 | accuracy 0.5305 | best epoch None | 0.4 min | devtest 0.5287, devtest shuffled hypothesis 0.5287, hans 0.5103
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  4 | accuracy 0.5300 | best epoch None | 0.3 min | devtest 0.5267, devtest shuffled hypothesis 0.5267, hans 0.5132
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  5 | accuracy 0.5288 | best epoch None | 0.4 min | devtest 0.5223, devtest shuffled hypothesis 0.5223, hans 0.5161
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  6 | accuracy 0.5303 | best epoch None | 0.4 min | devtest 0.5348, devtest shuffled hypothesis 0.5348, hans 0.5132
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  7 | accuracy 0.5298 | best epoch None | 0.4 min | devtest 0.5358, devtest shuffled hypothesis 0.5358, hans 0.5154
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  8 | accuracy 0.5333 | best epoch None | 0.4 min | devtest 0.5321, devtest shuffled hypothesis 0.5321, hans 0.5097
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold  9 | accuracy 0.5287 | best epoch None | 0.4 min | devtest 0.5294, devtest shuffled hypothesis 0.5294, hans 0.5084
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold 10 | accuracy 0.5290 | best epoch None | 0.4 min | devtest 0.5297, devtest shuffled hypothesis 0.5297, hans 0.5108
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold 11 | accuracy 0.5286 | best epoch None | 0.4 min | devtest 0.5274, devtest shuffled hypothesis 0.5274, hans 0.5142
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold 12 | accuracy 0.5310 | best epoch None | 0.3 min | devtest 0.5287, devtest shuffled hypothesis 0.5287, hans 0.5147
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold 13 | accuracy 0.5308 | best epoch None | 0.4 min | devtest 0.5294, devtest shuffled hypothesis 0.5294, hans 0.5154
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | fold 14 | accuracy 0.5326 | best epoch None | 0.3 min | devtest 0.5331, devtest shuffled hypothesis 0.5331, hans 0.5114
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only | mean accuracy 0.5302 (std 0.0017) over 15 folds
+2026-11-19 11:47:39 | MainProcess  | p1/hypothesis only: finished in 1.8 min
+2026-11-19 11:47:39 | MainProcess  | run finished in 1.8 min

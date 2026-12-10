@@ -1,0 +1,3 @@
+2026-11-19 11:49:23 | LokyProcess-1 | p1/log-linear overlap fold 13 | start: 314,053 training pairs, 78,649 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "overlap"}
+2026-11-19 11:49:23 | LokyProcess-1 | p1/log-linear overlap fold 13 | training LogisticRegression (project 1 code) on 314,053 pairs x 20,007 sparse features
+2026-11-19 11:50:47 | LokyProcess-1 | p1/log-linear overlap fold 13 | done: accuracy 0.6358, best epoch None, devtest 0.6432, devtest shuffled hypothesis 0.6432, hans 0.4999, 1.4 min

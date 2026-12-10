@@ -1,0 +1,18 @@
+2026-11-19 16:04:11 | LokyProcess-5 | pool/pair fold 0 | start: 122,494 training pairs, 30,649 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 16:04:11 | LokyProcess-5 | pool/pair fold 0 | training on 110,240 pairs, early stopping on 12,254 held-out pairs, 154,115 trainable parameters, device cuda, seed 0
+2026-11-19 16:04:12 | LokyProcess-5 | pool/pair fold 0 | epoch  1 | train loss 0.9865 acc 0.5164 | held-out loss 0.9517 acc 0.5474 | 1s
+2026-11-19 16:04:14 | LokyProcess-5 | pool/pair fold 0 | epoch  2 | train loss 0.9477 acc 0.5472 | held-out loss 0.9451 acc 0.5495 | 1s
+2026-11-19 16:04:15 | LokyProcess-5 | pool/pair fold 0 | epoch  3 | train loss 0.9324 acc 0.5566 | held-out loss 0.9234 acc 0.5664 | 1s
+2026-11-19 16:04:16 | LokyProcess-5 | pool/pair fold 0 | epoch  4 | train loss 0.9240 acc 0.5632 | held-out loss 0.9200 acc 0.5663 | 1s
+2026-11-19 16:04:18 | LokyProcess-5 | pool/pair fold 0 | epoch  5 | train loss 0.9161 acc 0.5696 | held-out loss 0.9193 acc 0.5666 | 1s
+2026-11-19 16:04:19 | LokyProcess-5 | pool/pair fold 0 | epoch  6 | train loss 0.9072 acc 0.5741 | held-out loss 0.9097 acc 0.5820 | 1s
+2026-11-19 16:04:20 | LokyProcess-5 | pool/pair fold 0 | epoch  7 | train loss 0.9010 acc 0.5793 | held-out loss 0.9069 acc 0.5768 | 1s
+2026-11-19 16:04:22 | LokyProcess-5 | pool/pair fold 0 | epoch  8 | train loss 0.8939 acc 0.5834 | held-out loss 0.8985 acc 0.5867 | 1s
+2026-11-19 16:04:23 | LokyProcess-5 | pool/pair fold 0 | epoch  9 | train loss 0.8863 acc 0.5894 | held-out loss 0.9068 acc 0.5799 | 1s
+2026-11-19 16:04:24 | LokyProcess-5 | pool/pair fold 0 | epoch 10 | train loss 0.8823 acc 0.5911 | held-out loss 0.8975 acc 0.5881 | 1s
+2026-11-19 16:04:26 | LokyProcess-5 | pool/pair fold 0 | epoch 11 | train loss 0.8744 acc 0.5968 | held-out loss 0.8964 acc 0.5850 | 1s
+2026-11-19 16:04:27 | LokyProcess-5 | pool/pair fold 0 | epoch 12 | train loss 0.8693 acc 0.6000 | held-out loss 0.8912 acc 0.5894 | 1s
+2026-11-19 16:04:29 | LokyProcess-5 | pool/pair fold 0 | epoch 13 | train loss 0.8637 acc 0.6044 | held-out loss 0.8953 acc 0.5892 | 1s
+2026-11-19 16:04:30 | LokyProcess-5 | pool/pair fold 0 | epoch 14 | train loss 0.8582 acc 0.6076 | held-out loss 0.8972 acc 0.5868 | 2s
+2026-11-19 16:04:30 | LokyProcess-5 | pool/pair fold 0 | stopped after 14 epochs, keeping epoch 12 (held-out loss 0.8912)
+2026-11-19 16:04:30 | LokyProcess-5 | pool/pair fold 0 | done: accuracy 0.5898, best epoch 12, devtest 0.5868, devtest shuffled hypothesis 0.5868, hans 0.5009, 0.3 min

@@ -1,0 +1,12 @@
+2026-11-19 13:52:35 | LokyProcess-2 | pool/pair max fold 1 | start: 314,221 training pairs, 78,481 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 13:52:35 | LokyProcess-2 | pool/pair max fold 1 | training on 282,826 pairs, early stopping on 31,395 held-out pairs, 154,115 trainable parameters, device mps, seed 0
+2026-11-19 13:52:49 | LokyProcess-2 | pool/pair max fold 1 | epoch  1 | train loss 1.0176 acc 0.4830 | held-out loss 0.9889 acc 0.5219 | 14s
+2026-11-19 13:53:37 | LokyProcess-2 | pool/pair max fold 1 | epoch  2 | train loss 0.9937 acc 0.5063 | held-out loss 0.9871 acc 0.5052 | 48s
+2026-11-19 13:55:45 | LokyProcess-2 | pool/pair max fold 1 | epoch  3 | train loss 0.9879 acc 0.5117 | held-out loss 0.9694 acc 0.5359 | 127s
+2026-11-19 13:57:27 | LokyProcess-2 | pool/pair max fold 1 | epoch  4 | train loss 0.9864 acc 0.5110 | held-out loss 0.9665 acc 0.5299 | 102s
+2026-11-19 13:59:06 | LokyProcess-2 | pool/pair max fold 1 | epoch  5 | train loss 0.9830 acc 0.5147 | held-out loss 0.9582 acc 0.5436 | 99s
+2026-11-19 14:01:04 | LokyProcess-2 | pool/pair max fold 1 | epoch  6 | train loss 0.9815 acc 0.5153 | held-out loss 0.9560 acc 0.5422 | 118s
+2026-11-19 14:01:49 | LokyProcess-2 | pool/pair max fold 1 | epoch  7 | train loss 0.9802 acc 0.5166 | held-out loss 0.9566 acc 0.5399 | 45s
+2026-11-19 14:03:11 | LokyProcess-2 | pool/pair max fold 1 | epoch  8 | train loss 0.9796 acc 0.5173 | held-out loss 0.9631 acc 0.5383 | 81s
+2026-11-19 14:03:12 | LokyProcess-2 | pool/pair max fold 1 | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.9560)
+2026-11-19 14:03:32 | LokyProcess-2 | pool/pair max fold 1 | done: accuracy 0.5389, best epoch 6, devtest 0.5287, devtest shuffled hypothesis 0.5287, hans 0.5009, 10.9 min

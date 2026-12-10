@@ -1,0 +1,25 @@
+job 29972648 task 4 on gcn25.local.snellius.surf.nl at 2026-12-01 22:50:01
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+warning: sweep run qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r1-attention_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r32-attention_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r8-all_lr0.0002_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r8-attention_lr0.001_n20000_answer has no tuning result, it is not a candidate
+warning: sweep run qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence has no tuning result, it is not a candidate
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/gpfs/home5/scur0071/nlp_3/part3/finetune.py", line 336, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/finetune.py", line 323, in main
+    final = (LoraRun(**json.loads(selected.read_text())["final"]) if selected.exists() else select_final())
+                                                                                            ~~~~~~~~~~~~^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/finetune.py", line 297, in select_final
+    raise FileNotFoundError("no sweep run has a tuning result: run the sweep first")
+FileNotFoundError: no sweep run has a tuning result: run the sweep first

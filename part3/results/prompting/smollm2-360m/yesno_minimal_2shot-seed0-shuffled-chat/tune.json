@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_2shot-seed0-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: Daniel had smashed pretty much every control panel to pieces.\nHypothesis: The control panels were in perfect condition.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: you know that's the problem that i think we have\nHypothesis: That's just one of the problems I believe we have. \nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: and having sat on both uh uh criminal and a civil uh jury  some of what goes through our courts is a total waste of time\nHypothesis: I have never been a juror.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: And maybe that's that?\nHypothesis: Perhaps that is the end of the argument.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: Another game very similar to a lottery, keno is usually played while sitting in a hotel coffee shop.\nHypothesis: Keno is most commonly played while sitting in a coffee shop.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: George Carey, the archbishop of Canterbury, noted that it hurts to be denied the Lord's Supper by a fellow disciple of Jesus Christ.\nHypothesis: Being denied the Lore's Supper hurts, at least according to the archbishop George Carey.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.2830604314804077,
+      -2.842057943344116,
+      -0.40871021151542664
+    ],
+    [
+      -0.13786137104034424,
+      -3.695035457611084,
+      -2.2639994621276855
+    ],
+    [
+      -0.17960898578166962,
+      -2.7385506629943848,
+      -2.305197238922119
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.860987901687622,
+    "peak_memory_gb": 2.876402176,
+    "prompts": 1500,
+    "prompt_tokens": 586662,
+    "mean_prompt_tokens": 391.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.338
+}

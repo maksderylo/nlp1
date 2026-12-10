@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-1.5b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 4,
+    "demo_seed": 2,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_4shot-seed2-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: A thwarted Mongol invasion in 1274 weakened the Kamakura regime.\nHypothesis: The Kamakura regime suffered an invasion of Mongols in 1274.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Pays d'Auge\nHypothesis: This does not pay d'Auge\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: Social Security is financed mainly on a pay-as-you-go basis, which means that payroll taxes of current workers are used to pay retirement, disability, and survivor benefits for current beneficiaries.\nHypothesis: You only get social security equal to the amount you paid into it.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: Participants felt that if stakeholders were serious about improving the financial reporting model, a group would be established and funded specifically for this purpose.\nHypothesis: Participants do not think that stakeholders are sufficiently committed to improving the financial reporting model.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: ... Con Conquest of Mexico .\nHypothesis: The conquest of Mexico lasted a long time.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: oh it really was i didn't see it the first one my husband said it was um about the same lines\nHypothesis: I did not witness the first one, but my husband said it was roughly similar.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Inevitably, devastating bombing reprisals flattened the city.\nHypothesis: Bombing campaigns decades ago were detrimental to the city.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: We do seem to end up with a lot of lawyers.\nHypothesis: We don't end up with a lot of lawyers.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: But the goal is to have fewer persons become addicted to nicotine at an age when information about the health hazards is likely to be ignored.\nHypothesis: Having fewer people being addicted to nicotine is the aim.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: On March 8, 1996, a notice of proposed rulemaking was published concerning the air portions of the rule.\nHypothesis: A notice of Rulemaking was published  on March 8 1996.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: The ground rumbled around him and trails of dust fell.\nHypothesis: Dust fell as the ground around him rumbled. \nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: so that's really not roughing it so much but\nHypothesis: That is definitely what one would call roughing it.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -0.28170493245124817,
+      -1.4072494506835938,
+      -7.281815528869629
+    ],
+    [
+      -5.372997283935547,
+      -0.0049133989959955215,
+      -8.250630378723145
+    ],
+    [
+      -2.1300106048583984,
+      -0.13011431694030762,
+      -5.75437068939209
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 21.12464189529419,
+    "peak_memory_gb": 6.25999872,
+    "prompts": 1500,
+    "prompt_tokens": 1127951,
+    "mean_prompt_tokens": 751.9673333333334,
+    "second_passes": 0
+  },
+  "accuracy": 0.7066666666666667
+}

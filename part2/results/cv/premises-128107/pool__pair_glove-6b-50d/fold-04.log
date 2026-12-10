@@ -1,0 +1,9 @@
+2026-11-19 14:11:52 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | start: 314,120 training pairs, 78,582 validation pairs, config {"kind": "neural", "embeddings": "glove-6b-50d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 14:11:55 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | training on 282,742 pairs, early stopping on 31,378 held-out pairs, 26,115 trainable parameters, device mps, seed 0
+2026-11-19 14:14:52 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | epoch  1 | train loss 1.0384 acc 0.4622 | held-out loss 1.0223 acc 0.4772 | 177s
+2026-11-19 14:16:15 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | epoch  2 | train loss 1.0248 acc 0.4764 | held-out loss 1.0138 acc 0.4870 | 83s
+2026-11-19 14:16:23 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | epoch  3 | train loss 1.0193 acc 0.4817 | held-out loss 1.0104 acc 0.4903 | 8s
+2026-11-19 14:16:27 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | epoch  4 | train loss 1.0162 acc 0.4857 | held-out loss 1.0137 acc 0.4816 | 4s
+2026-11-19 14:16:31 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | epoch  5 | train loss 1.0141 acc 0.4877 | held-out loss 1.0133 acc 0.4837 | 4s
+2026-11-19 14:16:31 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | stopped after 5 epochs, keeping epoch 3 (held-out loss 1.0104)
+2026-11-19 14:16:33 | LokyProcess-2 | pool/pair glove-6b-50d fold 4 | done: accuracy 0.4924, best epoch 3, devtest 0.4944, devtest shuffled hypothesis 0.4944, hans 0.4993, 4.7 min

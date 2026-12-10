@@ -1,0 +1,18 @@
+job 29972662 task 1 on gcn21.local.snellius.surf.nl at 2026-12-01 22:49:27
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/gpfs/home5/scur0071/nlp_3/part3/run_prompting.py", line 243, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/run_prompting.py", line 213, in main
+    r = Runner(args.model, args.device)
+  File "/gpfs/home5/scur0071/nlp_3/part3/run_prompting.py", line 68, in __init__
+    self.tokenizer, self.model = llm.load_model(model_name, self.device, adapter=adapter)
+                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/llm.py", line 51, in load_model
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+ModuleNotFoundError: No module named 'transformers'

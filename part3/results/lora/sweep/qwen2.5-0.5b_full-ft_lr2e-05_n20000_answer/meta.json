@@ -1,0 +1,48 @@
+{
+  "run": {
+    "model": "qwen2.5-0.5b",
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "targets": "attention",
+    "learning_rate": 2e-05,
+    "num_train": 20000,
+    "epochs": 1,
+    "batch_size": 16,
+    "loss": "answer",
+    "full_finetune": true,
+    "seed": 0,
+    "warmup_share": 0.05,
+    "max_len": 384
+  },
+  "name": "qwen2.5-0.5b_full-ft_lr2e-05_n20000_answer",
+  "fold": 0,
+  "num_train": 20000,
+  "total_parameters": 494032768,
+  "trainable_parameters": 494032768,
+  "steps": 1250,
+  "train_seconds": 186.52608394622803,
+  "train_peak_memory_gb": 27.495903744,
+  "train_tokens": 2922684,
+  "pairs_per_second": 107.22360957176168,
+  "prompt": {
+    "framing": "mc",
+    "instruction": "definitions",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  }
+}

@@ -1,0 +1,140 @@
+2026-11-19 11:45:35 | MainProcess  | run: systems ['p1/log-linear overlap'], seeds [0, 1, 2], premises 128,107, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114535-29457477.log
+2026-11-19 11:45:35 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:45:41 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:46:13 | MainProcess  | === p1/log-linear overlap: 392,702 pairs, folds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (0 already done), n_jobs 6
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  0 | accuracy 0.6338 | best epoch None | 1.5 min | devtest 0.6446, devtest shuffled hypothesis 0.6446, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  1 | accuracy 0.6375 | best epoch None | 1.5 min | devtest 0.6422, devtest shuffled hypothesis 0.6422, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  2 | accuracy 0.6360 | best epoch None | 1.5 min | devtest 0.6449, devtest shuffled hypothesis 0.6449, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  3 | accuracy 0.6391 | best epoch None | 1.5 min | devtest 0.6449, devtest shuffled hypothesis 0.6449, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  4 | accuracy 0.6391 | best epoch None | 1.5 min | devtest 0.6398, devtest shuffled hypothesis 0.6398, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  5 | accuracy 0.6394 | best epoch None | 1.6 min | devtest 0.6402, devtest shuffled hypothesis 0.6402, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  6 | accuracy 0.6355 | best epoch None | 1.5 min | devtest 0.6429, devtest shuffled hypothesis 0.6429, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  7 | accuracy 0.6376 | best epoch None | 1.5 min | devtest 0.6408, devtest shuffled hypothesis 0.6408, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  8 | accuracy 0.6382 | best epoch None | 1.6 min | devtest 0.6473, devtest shuffled hypothesis 0.6473, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold  9 | accuracy 0.6360 | best epoch None | 1.6 min | devtest 0.6391, devtest shuffled hypothesis 0.6391, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold 10 | accuracy 0.6365 | best epoch None | 1.5 min | devtest 0.6422, devtest shuffled hypothesis 0.6422, hans 0.5000
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold 11 | accuracy 0.6361 | best epoch None | 1.5 min | devtest 0.6388, devtest shuffled hypothesis 0.6388, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold 12 | accuracy 0.6359 | best epoch None | 1.4 min | devtest 0.6422, devtest shuffled hypothesis 0.6422, hans 0.5001
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold 13 | accuracy 0.6358 | best epoch None | 1.4 min | devtest 0.6432, devtest shuffled hypothesis 0.6432, hans 0.4999
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | fold 14 | accuracy 0.6404 | best epoch None | 1.4 min | devtest 0.6419, devtest shuffled hypothesis 0.6419, hans 0.4999
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap | mean accuracy 0.6371 (std 0.0017) over 15 folds
+2026-11-19 11:50:47 | MainProcess  | p1/log-linear overlap: finished in 5.1 min
+2026-11-19 11:50:47 | MainProcess  | run finished in 5.1 min

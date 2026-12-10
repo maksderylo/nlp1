@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:51:20 | MainProcess  | run: systems ['gru/pair'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-115120-29457647.log
+2026-11-19 11:51:20 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:51:34 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:51:44 | MainProcess  | gru/pair: device cuda, embeddings glove-840b-300d
+2026-11-19 11:51:44 | MainProcess  | === gru/pair: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 12:08:48 | MainProcess  | gru/pair | fold  0 | accuracy 0.6982 | best epoch 5 | 14.0 min | devtest 0.7064, devtest shuffled hypothesis 0.6599, hans 0.5047
+2026-11-19 12:08:48 | MainProcess  | gru/pair | fold  1 | accuracy 0.7017 | best epoch 6 | 15.5 min | devtest 0.7061, devtest shuffled hypothesis 0.6575, hans 0.5085
+2026-11-19 12:08:48 | MainProcess  | gru/pair | fold  2 | accuracy 0.6990 | best epoch 6 | 15.6 min | devtest 0.7108, devtest shuffled hypothesis 0.6612, hans 0.5051
+2026-11-19 12:08:48 | MainProcess  | gru/pair | fold  3 | accuracy 0.6972 | best epoch 4 | 12.9 min | devtest 0.6898, devtest shuffled hypothesis 0.6622, hans 0.5025
+2026-11-19 12:08:48 | MainProcess  | gru/pair | fold  4 | accuracy 0.7067 | best epoch 7 | 15.9 min | devtest 0.7071, devtest shuffled hypothesis 0.6531, hans 0.5050
+2026-11-19 12:08:48 | MainProcess  | gru/pair | mean accuracy 0.7006 (std 0.0034) over 5 folds
+2026-11-19 12:08:48 | MainProcess  | gru/pair: finished in 17.2 min
+2026-11-19 12:08:48 | MainProcess  | run finished in 17.2 min

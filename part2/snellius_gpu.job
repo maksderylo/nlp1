@@ -1,0 +1,22 @@
+#!/bin/bash
+# The recurrent encoders (BiLSTM / GRU) of project.ipynb on Snellius A100s: one task of part2.run_cv.TASKS["gpu"] per
+# array index, the folds of a task trained at the same time on one GPU (--n-jobs). Submit from the repository root:
+#     python -m part2.run_cv --list-tasks              # what each index trains
+#     sbatch --array=0 part2/snellius_gpu.job          # first lstm/pair alone: its fold times tell what the rest costs
+#     sbatch --array=1-15 part2/snellius_gpu.job       # then the other recurrent tasks
+#     sbatch --array=16-17 part2/snellius_gpu.job      # embed-and-pool (frozen vectors on the GPU, minutes per system)
+#
+# Cost: Slurm bills the time a job actually runs (1 A100 = 128 SBU per hour), not the --time limit. The limit only
+# caps a job that hangs. A task that hits it keeps its finished folds: resubmit the same index and it continues.
+# Progress: part2/results/logs/run-*.log (every epoch), part2/results/slurm-gpu-*.out
+#SBATCH --job-name=nli-gpu
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=04:00:00
+#SBATCH --output=part2/results/slurm-gpu-%A_%a.out
+
+set -euo pipefail
+source "${VENV:-$HOME/envs/nlp1-2026}/bin/activate"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
+python -m part2.run_cv --task gpu "$SLURM_ARRAY_TASK_ID" --device cuda --n-jobs "${N_JOBS:-5}"

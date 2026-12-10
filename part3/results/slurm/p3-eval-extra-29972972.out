@@ -1,0 +1,96 @@
+job 29972972 task none on gcn6.local.snellius.surf.nl at 2026-12-01 23:31:01
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12715.86it/s]
+qwen2.5-0.5b | words_guidelines_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.6514 | 3s | 1027 prompts/s
+qwen2.5-0.5b | words_guidelines_0shot | devtest_para_backtranslation_premise: accuracy 0.6619 | 2s | 1199 prompts/s
+qwen2.5-0.5b | words_guidelines_0shot | devtest_para_llm_hypothesis: accuracy 0.6497 | 2s | 1181 prompts/s
+qwen2.5-0.5b | words_guidelines_0shot | devtest_para_llm_premise: accuracy 0.6680 | 2s | 1193 prompts/s
+qwen2.5-0.5b | words_guidelines_1shot-seed1-grouped-chat | devtest_para_backtranslation_hypothesis: accuracy 0.6143 | 6s | 489 prompts/s
+qwen2.5-0.5b | words_guidelines_1shot-seed1-grouped-chat | devtest_para_backtranslation_premise: accuracy 0.6096 | 6s | 490 prompts/s
+qwen2.5-0.5b | words_guidelines_1shot-seed1-grouped-chat | devtest_para_llm_hypothesis: accuracy 0.6130 | 6s | 486 prompts/s
+qwen2.5-0.5b | words_guidelines_1shot-seed1-grouped-chat | devtest_para_llm_premise: accuracy 0.6116 | 6s | 487 prompts/s
+qwen2.5-0.5b | words_minimal_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.6011 | 2s | 1656 prompts/s
+qwen2.5-0.5b | words_minimal_0shot | devtest_para_backtranslation_premise: accuracy 0.6014 | 2s | 1662 prompts/s
+qwen2.5-0.5b | words_minimal_0shot | devtest_para_llm_hypothesis: accuracy 0.5678 | 2s | 1636 prompts/s
+qwen2.5-0.5b | words_minimal_0shot | devtest_para_llm_premise: accuracy 0.6109 | 2s | 1668 prompts/s
+qwen2.5-0.5b | words_definitions_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.5950 | 3s | 1069 prompts/s
+qwen2.5-0.5b | words_definitions_0shot | devtest_para_backtranslation_premise: accuracy 0.5997 | 3s | 1075 prompts/s
+qwen2.5-0.5b | words_definitions_0shot | devtest_para_llm_hypothesis: accuracy 0.5793 | 3s | 1060 prompts/s
+qwen2.5-0.5b | words_definitions_0shot | devtest_para_llm_premise: accuracy 0.5997 | 3s | 1070 prompts/s
+qwen2.5-0.5b | words_tutorial_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.4971 | 2s | 1508 prompts/s
+qwen2.5-0.5b | words_tutorial_0shot | devtest_para_backtranslation_premise: accuracy 0.4988 | 2s | 1511 prompts/s
+qwen2.5-0.5b | words_tutorial_0shot | devtest_para_llm_hypothesis: accuracy 0.4679 | 2s | 1490 prompts/s
+qwen2.5-0.5b | words_tutorial_0shot | devtest_para_llm_premise: accuracy 0.4961 | 2s | 1515 prompts/s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 3023.88it/s]
+smollm2-360m | yesno_minimal_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.4128 | 2s | 1295 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_para_backtranslation_premise: accuracy 0.4108 | 2s | 1586 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_para_llm_hypothesis: accuracy 0.4060 | 2s | 1552 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_para_llm_premise: accuracy 0.4190 | 2s | 1549 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_para_backtranslation_hypothesis: accuracy 0.4098 | 5s | 536 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_para_backtranslation_premise: accuracy 0.4057 | 5s | 537 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_para_llm_hypothesis: accuracy 0.3955 | 6s | 533 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_para_llm_premise: accuracy 0.4091 | 6s | 534 prompts/s
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  65%|██████▌   | 221/338 [00:00<00:00, 2154.14it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 2055.21it/s]
+qwen2.5-1.5b | words_guidelines_0shot | devtest_para_backtranslation_hypothesis: accuracy 0.7805 | 7s | 434 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_para_backtranslation_premise: accuracy 0.7836 | 6s | 461 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_para_llm_hypothesis: accuracy 0.7632 | 6s | 455 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_para_llm_premise: accuracy 0.7944 | 6s | 460 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_para_backtranslation_hypothesis: accuracy 0.7937 | 15s | 201 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_para_backtranslation_premise: accuracy 0.7883 | 15s | 202 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_para_llm_hypothesis: accuracy 0.7642 | 15s | 200 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_para_llm_premise: accuracy 0.7927 | 15s | 201 prompts/s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12576.75it/s]
+qwen2.5-0.5b | fold-0 | devtest_para_backtranslation_hypothesis: accuracy 0.8179 | 4s | 824 prompts/s
+qwen2.5-0.5b | fold-0 | devtest_para_backtranslation_premise: accuracy 0.8206 | 3s | 926 prompts/s
+qwen2.5-0.5b | fold-0 | devtest_para_llm_hypothesis: accuracy 0.8094 | 3s | 911 prompts/s
+qwen2.5-0.5b | fold-0 | devtest_para_llm_premise: accuracy 0.8192 | 3s | 924 prompts/s
+fold-0: devtest_para_backtranslation_hypothesis 0.8179, devtest_para_backtranslation_premise 0.8206, devtest_para_llm_hypothesis 0.8094, devtest_para_llm_premise 0.8192
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11285.47it/s]
+qwen2.5-0.5b | fold-1 | devtest_para_backtranslation_hypothesis: accuracy 0.8298 | 3s | 925 prompts/s
+qwen2.5-0.5b | fold-1 | devtest_para_backtranslation_premise: accuracy 0.8250 | 3s | 926 prompts/s
+qwen2.5-0.5b | fold-1 | devtest_para_llm_hypothesis: accuracy 0.8084 | 3s | 912 prompts/s
+qwen2.5-0.5b | fold-1 | devtest_para_llm_premise: accuracy 0.8236 | 3s | 924 prompts/s
+fold-1: devtest_para_backtranslation_hypothesis 0.8298, devtest_para_backtranslation_premise 0.8250, devtest_para_llm_hypothesis 0.8084, devtest_para_llm_premise 0.8236
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11452.40it/s]
+qwen2.5-0.5b | fold-2 | devtest_para_backtranslation_hypothesis: accuracy 0.8148 | 3s | 924 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_para_backtranslation_premise: accuracy 0.8135 | 3s | 926 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_para_llm_hypothesis: accuracy 0.8016 | 3s | 912 prompts/s
+qwen2.5-0.5b | fold-2 | devtest_para_llm_premise: accuracy 0.8203 | 3s | 924 prompts/s
+fold-2: devtest_para_backtranslation_hypothesis 0.8148, devtest_para_backtranslation_premise 0.8135, devtest_para_llm_hypothesis 0.8016, devtest_para_llm_premise 0.8203
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11233.77it/s]
+qwen2.5-0.5b | fold-3 | devtest_para_backtranslation_hypothesis: accuracy 0.8294 | 3s | 925 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_para_backtranslation_premise: accuracy 0.8213 | 3s | 925 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_para_llm_hypothesis: accuracy 0.8162 | 3s | 911 prompts/s
+qwen2.5-0.5b | fold-3 | devtest_para_llm_premise: accuracy 0.8281 | 3s | 923 prompts/s
+fold-3: devtest_para_backtranslation_hypothesis 0.8294, devtest_para_backtranslation_premise 0.8213, devtest_para_llm_hypothesis 0.8162, devtest_para_llm_premise 0.8281
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11549.18it/s]
+qwen2.5-0.5b | fold-4 | devtest_para_backtranslation_hypothesis: accuracy 0.8260 | 3s | 923 prompts/s
+qwen2.5-0.5b | fold-4 | devtest_para_backtranslation_premise: accuracy 0.8175 | 3s | 925 prompts/s
+qwen2.5-0.5b | fold-4 | devtest_para_llm_hypothesis: accuracy 0.8094 | 3s | 911 prompts/s
+qwen2.5-0.5b | fold-4 | devtest_para_llm_premise: accuracy 0.8209 | 3s | 924 prompts/s
+fold-4: devtest_para_backtranslation_hypothesis 0.8260, devtest_para_backtranslation_premise 0.8175, devtest_para_llm_hypothesis 0.8094, devtest_para_llm_premise 0.8209
+/gpfs/home5/scur0071/nlp_project2/part1/smlp.py:68: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:249.)
+  indices = torch.tensor([x.row, x.col], dtype=torch.long)
+/gpfs/home5/scur0071/nlp_project2/part1/smlp.py:71: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(indices, values, size=x.shape).coalesce()
+p1/mlp overlap | devtest_negation_distractor: accuracy 0.4516
+p1/mlp overlap | devtest_para_backtranslation_hypothesis: accuracy 0.6143
+p1/mlp overlap | devtest_para_backtranslation_premise: accuracy 0.6201
+p1/mlp overlap | devtest_para_llm_hypothesis: accuracy 0.5637
+p1/mlp overlap | devtest_para_llm_premise: accuracy 0.6055
+pool/pair | snli: accuracy 0.5208
+pool/pair | devtest_overlap_distractor: accuracy 0.5008
+pool/pair | devtest_negation_distractor: accuracy 0.3996
+pool/pair | devtest_para_backtranslation_hypothesis: accuracy 0.5800
+pool/pair | devtest_para_backtranslation_premise: accuracy 0.5960
+pool/pair | devtest_para_llm_hypothesis: accuracy 0.5610
+pool/pair | devtest_para_llm_premise: accuracy 0.5831
+lstm/pair | snli: accuracy 0.6258
+lstm/pair | devtest_overlap_distractor: accuracy 0.6191
+lstm/pair | devtest_negation_distractor: accuracy 0.5212
+lstm/pair | devtest_para_backtranslation_hypothesis: accuracy 0.6959
+lstm/pair | devtest_para_backtranslation_premise: accuracy 0.6989
+lstm/pair | devtest_para_llm_hypothesis: accuracy 0.6480
+lstm/pair | devtest_para_llm_premise: accuracy 0.6833

@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "cv3",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 1,
+    "demo_seed": 1,
+    "demo_order": "grouped",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_1shot-seed1-grouped-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: The Diaspora Museum and Museum of Art in Tel Aviv and the Israel Museum in Jerusalem all have youth sections with exhibits and activities.\nHypothesis: The Diaspora Museum has exhibits and activities set up specifically for young people.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Slobs--is as false and anachronistic as the small town in a Capra movie.\nHypothesis: Slobs is the name of a movie.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: Although the stress is on swimming and sailing, you may well prefer to do nothing more strenuous than lie in the sun and be a spectator.\nHypothesis: Swimming is compulsory and no-one is allowed to spectate.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: my walkman broke so i'm upset now i just have to turn the stereo up real loud\nHypothesis: I'm upset that my walkman broke and now I have to turn the stereo up really loud.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.692016124725342,
+      -0.07318384945392609,
+      -5.868949890136719
+    ],
+    [
+      -3.0074245929718018,
+      -0.8847141861915588,
+      -0.6203632354736328
+    ],
+    [
+      -4.017117977142334,
+      -0.01910417154431343,
+      -6.993307590484619
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.186465740203857,
+    "peak_memory_gb": 2.67895808,
+    "prompts": 2000,
+    "prompt_tokens": 595986,
+    "mean_prompt_tokens": 297.993,
+    "second_passes": 0
+  },
+  "accuracy": 0.653
+}

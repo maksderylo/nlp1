@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:49:18 | MainProcess  | run: systems ['lstm/pair last state'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114918-29457547.log
+2026-11-19 11:49:18 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:49:24 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:49:35 | MainProcess  | lstm/pair last state: device cuda, embeddings glove-840b-300d
+2026-11-19 11:49:35 | MainProcess  | === lstm/pair last state: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | fold  0 | accuracy 0.6898 | best epoch 5 | 6.3 min | devtest 0.6830, devtest shuffled hypothesis 0.6283, hans 0.5011
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | fold  1 | accuracy 0.6831 | best epoch 4 | 5.7 min | devtest 0.6932, devtest shuffled hypothesis 0.6385, hans 0.5106
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | fold  2 | accuracy 0.6843 | best epoch 4 | 6.0 min | devtest 0.6843, devtest shuffled hypothesis 0.6252, hans 0.5095
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | fold  3 | accuracy 0.6859 | best epoch 4 | 5.9 min | devtest 0.6840, devtest shuffled hypothesis 0.6256, hans 0.5074
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | fold  4 | accuracy 0.6883 | best epoch 5 | 6.1 min | devtest 0.6925, devtest shuffled hypothesis 0.6239, hans 0.5067
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state | mean accuracy 0.6863 (std 0.0025) over 5 folds
+2026-11-19 11:56:56 | MainProcess  | lstm/pair last state: finished in 7.5 min
+2026-11-19 11:56:56 | MainProcess  | run finished in 7.5 min

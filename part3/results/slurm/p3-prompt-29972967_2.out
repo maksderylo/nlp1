@@ -1,0 +1,55 @@
+job 29972967 task 2 on gcn24.local.snellius.surf.nl at 2026-12-01 22:58:05
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  46%|████▋     | 157/338 [00:00<00:00, 1504.53it/s]Loading weights:  91%|█████████ | 308/338 [00:00<00:00, 1336.86it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 1338.62it/s]
+qwen2.5-1.5b | mc_minimal_0shot | tune: accuracy 0.7073 | 3s | 433 prompts/s
+qwen2.5-1.5b | mc_definitions_0shot | tune: accuracy 0.7500 | 4s | 359 prompts/s
+qwen2.5-1.5b | mc_guidelines_0shot | tune: accuracy 0.7420 | 3s | 477 prompts/s
+qwen2.5-1.5b | mc_tutorial_0shot | tune: accuracy 0.5953 | 3s | 472 prompts/s
+qwen2.5-1.5b | words_minimal_0shot | tune: accuracy 0.6720 | 3s | 561 prompts/s
+qwen2.5-1.5b | words_definitions_0shot | tune: accuracy 0.7707 | 4s | 377 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | tune: accuracy 0.7780 | 4s | 416 prompts/s
+qwen2.5-1.5b | words_tutorial_0shot | tune: accuracy 0.6587 | 3s | 517 prompts/s
+qwen2.5-1.5b | yesno_minimal_0shot | tune: accuracy 0.7507 | 2s | 616 prompts/s
+qwen2.5-1.5b | yesno_definitions_0shot | tune: accuracy 0.6673 | 4s | 428 prompts/s
+qwen2.5-1.5b | yesno_guidelines_0shot | tune: accuracy 0.7660 | 3s | 463 prompts/s
+qwen2.5-1.5b | yesno_tutorial_0shot | tune: accuracy 0.7060 | 3s | 530 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | tune: accuracy 0.8013 | 8s | 195 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed1-shuffled-chat | tune: accuracy 0.7893 | 8s | 183 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed2-shuffled-chat | tune: accuracy 0.7960 | 8s | 179 prompts/s
+qwen2.5-1.5b | words_guidelines_2shot-seed0-shuffled-chat | tune: accuracy 0.7880 | 12s | 128 prompts/s
+qwen2.5-1.5b | words_guidelines_2shot-seed1-shuffled-chat | tune: accuracy 0.7673 | 11s | 132 prompts/s
+qwen2.5-1.5b | words_guidelines_2shot-seed2-shuffled-chat | tune: accuracy 0.7847 | 11s | 139 prompts/s
+qwen2.5-1.5b | words_guidelines_4shot-seed0-shuffled-chat | tune: accuracy 0.7713 | 20s | 77 prompts/s
+qwen2.5-1.5b | words_guidelines_4shot-seed1-shuffled-chat | tune: accuracy 0.7987 | 20s | 76 prompts/s
+qwen2.5-1.5b | words_guidelines_4shot-seed2-shuffled-chat | tune: accuracy 0.7067 | 21s | 71 prompts/s
+selected: 0-shot words_guidelines_0shot, few-shot words_guidelines_1shot-seed0-shuffled-chat
+qwen2.5-1.5b | mc_guidelines_0shot__cot-greedy | tune: accuracy 0.6100 | 34s | 15 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | cv0: accuracy 0.7860 | 5s | 433 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | cv1: accuracy 0.8030 | 5s | 431 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | cv2: accuracy 0.7805 | 5s | 437 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | cv3: accuracy 0.7900 | 5s | 430 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | cv4: accuracy 0.7900 | 5s | 437 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest: accuracy 0.8046 | 6s | 457 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | test_matched: accuracy 0.8084 | 15s | 462 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | mismatched: accuracy 0.8046 | 21s | 461 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | snli: accuracy 0.8626 | 19s | 529 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | hans: accuracy 0.6725 | 10s | 586 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_shuffled: accuracy 0.6266 | 6s | 453 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_overlap_distractor: accuracy 0.7662 | 7s | 444 prompts/s
+qwen2.5-1.5b | words_guidelines_0shot | devtest_negation_distractor: accuracy 0.6269 | 7s | 441 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | cv0: accuracy 0.8140 | 10s | 197 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | cv1: accuracy 0.8185 | 10s | 196 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | cv2: accuracy 0.8000 | 10s | 197 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | cv3: accuracy 0.8115 | 10s | 196 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | cv4: accuracy 0.8155 | 10s | 198 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest: accuracy 0.8236 | 15s | 201 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | test_matched: accuracy 0.8257 | 34s | 201 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | mismatched: accuracy 0.8281 | 49s | 203 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | snli: accuracy 0.8618 | 45s | 216 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | hans: accuracy 0.6697 | 26s | 227 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_shuffled: accuracy 0.5610 | 15s | 200 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_overlap_distractor: accuracy 0.7662 | 15s | 198 prompts/s
+qwen2.5-1.5b | words_guidelines_1shot-seed0-shuffled-chat | devtest_negation_distractor: accuracy 0.6599 | 15s | 197 prompts/s

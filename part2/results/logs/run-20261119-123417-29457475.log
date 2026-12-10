@@ -1,0 +1,88 @@
+2026-11-19 12:34:17 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0], premises 4,000, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-123417-29457475.log
+2026-11-19 12:34:17 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 12:34:23 | MainProcess  | data: 12,263 training pairs from 4,000 premises
+2026-11-19 12:34:26 | MainProcess  | === p1/mlp overlap: 12,263 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 6
+2026-11-19 12:34:26 | LokyProcess-5 | p1/mlp overlap fold 0 | start: 9,815 training pairs, 2,448 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:34:26 | LokyProcess-5 | p1/mlp overlap fold 0 | training NeuralClassifier (project 1 code) on 9,815 pairs x 20,007 sparse features
+2026-11-19 12:34:26 | LokyProcess-2 | p1/mlp overlap fold 1 | start: 9,821 training pairs, 2,442 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:34:26 | LokyProcess-2 | p1/mlp overlap fold 1 | training NeuralClassifier (project 1 code) on 9,821 pairs x 20,007 sparse features
+2026-11-19 12:34:26 | LokyProcess-6 | p1/mlp overlap fold 2 | start: 9,803 training pairs, 2,460 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:34:26 | LokyProcess-6 | p1/mlp overlap fold 2 | training NeuralClassifier (project 1 code) on 9,803 pairs x 20,007 sparse features
+2026-11-19 12:34:35 | LokyProcess-8 | p1/mlp overlap fold 4 | start: 9,803 training pairs, 2,460 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:34:36 | LokyProcess-8 | p1/mlp overlap fold 4 | training NeuralClassifier (project 1 code) on 9,803 pairs x 20,007 sparse features
+2026-11-19 12:34:36 | LokyProcess-9 | p1/mlp overlap fold 3 | start: 9,810 training pairs, 2,453 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:34:36 | LokyProcess-9 | p1/mlp overlap fold 3 | training NeuralClassifier (project 1 code) on 9,810 pairs x 20,007 sparse features
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  1 | train {"loss": 1.0886301299734353, "accuracy": 0.44404209573384634} | held out {"loss": 1.072683723426304, "accuracy": 0.5429447852760736}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  2 | train {"loss": 1.0480337018703354, "accuracy": 0.5702161366979744} | held out {"loss": 1.0271510312406076, "accuracy": 0.5807770961145194}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  3 | train {"loss": 0.9896921012430449, "accuracy": 0.5962430689147901} | held out {"loss": 0.9799480940422886, "accuracy": 0.5920245398773006}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  4 | train {"loss": 0.9277144372024808, "accuracy": 0.6201199502093471} | held out {"loss": 0.940337774212375, "accuracy": 0.5920245398773006}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  5 | train {"loss": 0.8738180760939601, "accuracy": 0.6390177662102523} | held out {"loss": 0.9149974016567924, "accuracy": 0.5930470347648262}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  6 | train {"loss": 0.8254483367531524, "accuracy": 0.6584813850854362} | held out {"loss": 0.898630581994242, "accuracy": 0.6053169734151329}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  7 | train {"loss": 0.7827977898353714, "accuracy": 0.6847346384519634} | held out {"loss": 0.8882907477868359, "accuracy": 0.6083844580777096}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  8 | train {"loss": 0.7451689198260746, "accuracy": 0.7063483082494059} | held out {"loss": 0.8828952019931349, "accuracy": 0.614519427402863}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch  9 | train {"loss": 0.7080821140705224, "accuracy": 0.7281882991965599} | held out {"loss": 0.8807550939314205, "accuracy": 0.6175869120654397}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch 10 | train {"loss": 0.6740517975235331, "accuracy": 0.7488966843951568} | held out {"loss": 0.8809740272767704, "accuracy": 0.614519427402863}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | epoch 11 | train {"loss": 0.6420609776866076, "accuracy": 0.7694919090188979} | held out {"loss": 0.8817748421296507, "accuracy": 0.6165644171779141}
+2026-11-19 12:35:10 | LokyProcess-5 | p1/mlp overlap fold 0 | done: accuracy 0.5935, best epoch 9, devtest 0.5756, devtest shuffled hypothesis 0.5756, hans 0.5001, 0.7 min
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  1 | train {"loss": 1.0888740037216904, "accuracy": 0.42878137011078454} | held out {"loss": 1.0717104038825402, "accuracy": 0.5579487179487179}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  2 | train {"loss": 1.0472555635688587, "accuracy": 0.5654533122315171} | held out {"loss": 1.026006997304085, "accuracy": 0.5702564102564103}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  3 | train {"loss": 0.9885048529639816, "accuracy": 0.600723490843319} | held out {"loss": 0.977237746165349, "accuracy": 0.5805128205128205}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  4 | train {"loss": 0.9276063768351048, "accuracy": 0.6190368528148316} | held out {"loss": 0.9380910843457931, "accuracy": 0.5815384615384616}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  5 | train {"loss": 0.8730965266663269, "accuracy": 0.6410807144472078} | held out {"loss": 0.9106639583905538, "accuracy": 0.5887179487179487}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  6 | train {"loss": 0.8263691054623833, "accuracy": 0.6668550757404477} | held out {"loss": 0.8922144124446771, "accuracy": 0.5938461538461538}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  7 | train {"loss": 0.7851899556517467, "accuracy": 0.6841510287135428} | held out {"loss": 0.8789246954062047, "accuracy": 0.597948717948718}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  8 | train {"loss": 0.7457563097919513, "accuracy": 0.7113949807822745} | held out {"loss": 0.8701610565185547, "accuracy": 0.601025641025641}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch  9 | train {"loss": 0.7102055291824418, "accuracy": 0.727221342979878} | held out {"loss": 0.8646138800107516, "accuracy": 0.601025641025641}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch 10 | train {"loss": 0.6770411791128728, "accuracy": 0.7491521591679855} | held out {"loss": 0.8617375307816726, "accuracy": 0.6}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch 11 | train {"loss": 0.6440826808600412, "accuracy": 0.7674655211394981} | held out {"loss": 0.8618560864986518, "accuracy": 0.6102564102564103}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | epoch 12 | train {"loss": 0.613246125331864, "accuracy": 0.786796292109428} | held out {"loss": 0.8638077858166817, "accuracy": 0.6133333333333333}
+2026-11-19 12:35:17 | LokyProcess-2 | p1/mlp overlap fold 1 | done: accuracy 0.5909, best epoch 10, devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5000, 0.9 min
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  1 | train {"loss": 1.088585023802145, "accuracy": 0.4317949880938882} | held out {"loss": 1.0720322073959723, "accuracy": 0.551829268292683}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  2 | train {"loss": 1.0478489997773799, "accuracy": 0.5615149109876403} | held out {"loss": 1.0257184990053254, "accuracy": 0.568089430894309}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  3 | train {"loss": 0.9906904775413179, "accuracy": 0.6001814264655857} | held out {"loss": 0.9758988933834604, "accuracy": 0.5802845528455285}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  4 | train {"loss": 0.9312972001497377, "accuracy": 0.6111804059417167} | held out {"loss": 0.9340646514078466, "accuracy": 0.5934959349593496}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  5 | train {"loss": 0.877769313758565, "accuracy": 0.6327247987300147} | held out {"loss": 0.9037977297131609, "accuracy": 0.6067073170731707}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  6 | train {"loss": 0.8331488560340696, "accuracy": 0.6512076199115546} | held out {"loss": 0.8833501571562232, "accuracy": 0.6148373983739838}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  7 | train {"loss": 0.7914357865623153, "accuracy": 0.6789885474543599} | held out {"loss": 0.8696481653345309, "accuracy": 0.6148373983739838}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  8 | train {"loss": 0.7534952891604243, "accuracy": 0.7023472048985145} | held out {"loss": 0.8579735518471012, "accuracy": 0.6148373983739838}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch  9 | train {"loss": 0.7165452385924681, "accuracy": 0.7264996031296065} | held out {"loss": 0.8514824267325363, "accuracy": 0.6178861788617886}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch 10 | train {"loss": 0.6847478498108385, "accuracy": 0.7443020750652002} | held out {"loss": 0.8458024210076991, "accuracy": 0.6189024390243902}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch 11 | train {"loss": 0.6527521893515557, "accuracy": 0.7633518539516952} | held out {"loss": 0.844032504209658, "accuracy": 0.6199186991869918}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch 12 | train {"loss": 0.6220203708704806, "accuracy": 0.7811543258872888} | held out {"loss": 0.8416277121722213, "accuracy": 0.6189024390243902}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch 13 | train {"loss": 0.5929807900693063, "accuracy": 0.7939675700192765} | held out {"loss": 0.8441905970495891, "accuracy": 0.6290650406504065}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | epoch 14 | train {"loss": 0.5652390951566353, "accuracy": 0.811543258872888} | held out {"loss": 0.8454881824128996, "accuracy": 0.6290650406504065}
+2026-11-19 12:35:18 | LokyProcess-6 | p1/mlp overlap fold 2 | done: accuracy 0.6163, best epoch 12, devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5001, 0.9 min
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  1 | train {"loss": 1.0891305146515944, "accuracy": 0.43381270524289434} | held out {"loss": 1.072046238699077, "accuracy": 0.5380658436213992}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  2 | train {"loss": 1.048627668876311, "accuracy": 0.5687917563129883} | held out {"loss": 1.0262674770237488, "accuracy": 0.5679012345679012}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  3 | train {"loss": 0.9907767496823373, "accuracy": 0.5989129203940664} | held out {"loss": 0.976173181102109, "accuracy": 0.581275720164609}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  4 | train {"loss": 0.9293337290398519, "accuracy": 0.618729475710565} | held out {"loss": 0.9364760189389987, "accuracy": 0.5792181069958847}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  5 | train {"loss": 0.8743335875659226, "accuracy": 0.6399048805344808} | held out {"loss": 0.9104406585909212, "accuracy": 0.5905349794238683}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  6 | train {"loss": 0.8286057751481928, "accuracy": 0.6572302117540483} | held out {"loss": 0.8934660490157673, "accuracy": 0.5895061728395061}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  7 | train {"loss": 0.7860713486438726, "accuracy": 0.6838410146076322} | held out {"loss": 0.8835668779694985, "accuracy": 0.588477366255144}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  8 | train {"loss": 0.7478657967843686, "accuracy": 0.7051296568904993} | held out {"loss": 0.8782420904057506, "accuracy": 0.6039094650205762}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch  9 | train {"loss": 0.7113434537838546, "accuracy": 0.7255123995017552} | held out {"loss": 0.8761622719313382, "accuracy": 0.6039094650205762}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch 10 | train {"loss": 0.6774973285898808, "accuracy": 0.7491790284226022} | held out {"loss": 0.8773468970761868, "accuracy": 0.6059670781893004}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | epoch 11 | train {"loss": 0.6456095205672451, "accuracy": 0.768202921526441} | held out {"loss": 0.8788485426471067, "accuracy": 0.6069958847736625}
+2026-11-19 12:35:24 | LokyProcess-8 | p1/mlp overlap fold 4 | done: accuracy 0.6045, best epoch 9, devtest 0.5865, devtest shuffled hypothesis 0.5865, hans 0.5001, 0.8 min
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  1 | train {"loss": 1.0883451252787817, "accuracy": 0.4406338426711941} | held out {"loss": 1.0738027831835624, "accuracy": 0.5230769230769231}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  2 | train {"loss": 1.0472693342776642, "accuracy": 0.5721561969439728} | held out {"loss": 1.0331465521836891, "accuracy": 0.56}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  3 | train {"loss": 0.9880451893833443, "accuracy": 0.6029428409734012} | held out {"loss": 0.9873526212496635, "accuracy": 0.5712820512820512}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  4 | train {"loss": 0.9250822641516244, "accuracy": 0.6202603282399547} | held out {"loss": 0.9511689230111929, "accuracy": 0.5774358974358974}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  5 | train {"loss": 0.8696203257582859, "accuracy": 0.6399547255234861} | held out {"loss": 0.9260419687246665, "accuracy": 0.5815384615384616}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  6 | train {"loss": 0.8235528126434883, "accuracy": 0.6610073571024335} | held out {"loss": 0.9096669681866963, "accuracy": 0.5917948717948718}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  7 | train {"loss": 0.7830683985333964, "accuracy": 0.6839841539332201} | held out {"loss": 0.8983618974685669, "accuracy": 0.5846153846153846}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  8 | train {"loss": 0.7445485811113434, "accuracy": 0.7086587436332767} | held out {"loss": 0.8909125683857845, "accuracy": 0.5948717948717949}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch  9 | train {"loss": 0.7099902476775963, "accuracy": 0.7258630447085456} | held out {"loss": 0.8855568202336629, "accuracy": 0.5958974358974359}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch 10 | train {"loss": 0.6764707605381368, "accuracy": 0.7494057724957556} | held out {"loss": 0.8815911060724503, "accuracy": 0.6082051282051282}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch 11 | train {"loss": 0.644425011187134, "accuracy": 0.7679683078664403} | held out {"loss": 0.8802116650801438, "accuracy": 0.6143589743589744}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch 12 | train {"loss": 0.6133742285098609, "accuracy": 0.7847198641765705} | held out {"loss": 0.8812921576622205, "accuracy": 0.6102564102564103}
+2026-11-19 12:35:31 | LokyProcess-9 | p1/mlp overlap fold 3 | epoch 13 | train {"loss": 0.5848719847155076, "accuracy": 0.7994340690435767} | held out {"loss": 0.8836365351921472, "accuracy": 0.6133333333333333}
+2026-11-19 12:35:32 | LokyProcess-9 | p1/mlp overlap fold 3 | done: accuracy 0.5883, best epoch 11, devtest 0.5824, devtest shuffled hypothesis 0.5824, hans 0.5002, 0.9 min
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  0 | accuracy 0.5935 | best epoch 9 | 0.7 min | devtest 0.5756, devtest shuffled hypothesis 0.5756, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  1 | accuracy 0.5909 | best epoch 10 | 0.9 min | devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5000
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  2 | accuracy 0.6163 | best epoch 12 | 0.9 min | devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  3 | accuracy 0.5883 | best epoch 11 | 0.9 min | devtest 0.5824, devtest shuffled hypothesis 0.5824, hans 0.5002
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  4 | accuracy 0.6045 | best epoch 9 | 0.8 min | devtest 0.5865, devtest shuffled hypothesis 0.5865, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | mean accuracy 0.5987 (std 0.0104) over 5 folds
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap: finished in 1.1 min
+2026-11-19 12:35:32 | MainProcess  | run finished in 1.2 min

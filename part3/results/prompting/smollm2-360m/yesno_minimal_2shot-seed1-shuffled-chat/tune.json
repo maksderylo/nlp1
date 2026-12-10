@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 1,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_2shot-seed1-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: As a practical matter this may be unavoidable.\nHypothesis: As a practical matter this may be unavoidable because they already know.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: It is home to Hong Kong's first racetrack.\nHypothesis: Hong Kong's first horse race track.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: A serene statue of the Virgin Mary (13th century) stands in the north arm of the transept.\nHypothesis: There are no statues of any kind within the transept's north arm.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: Oh, honey, it's something adults do in bed.\nHypothesis: When adults are in bed, this is what they sometimes do.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: Perhaps the only person who took the account seriously was the president himself.\nHypothesis: Everyone else, except the president, took the account seriously.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: Chairman The Honorable John D. Dingell Ranking Minority Member Committee on Commerce House of Representatives\nHypothesis: John D. Dingell is an honorable chairman.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.4298874139785767,
+      -3.737285852432251,
+      -0.3053770363330841
+    ],
+    [
+      -0.19886994361877441,
+      -3.0662524700164795,
+      -2.0117979049682617
+    ],
+    [
+      -0.3288968801498413,
+      -2.445516586303711,
+      -1.641953468322754
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.68663477897644,
+    "peak_memory_gb": 2.877143552,
+    "prompts": 1500,
+    "prompt_tokens": 568662,
+    "mean_prompt_tokens": 379.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.38066666666666665
+}

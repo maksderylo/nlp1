@@ -1,0 +1,13 @@
+2026-11-19 13:20:10 | LokyProcess-1 | pool/pair fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 13:20:11 | LokyProcess-1 | pool/pair fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 154,115 trainable parameters, device mps, seed 0
+2026-11-19 13:20:24 | LokyProcess-1 | pool/pair fold 0 | epoch  1 | train loss 0.9611 acc 0.5373 | held-out loss 0.9275 acc 0.5655 | 13s
+2026-11-19 13:20:41 | LokyProcess-1 | pool/pair fold 0 | epoch  2 | train loss 0.9280 acc 0.5615 | held-out loss 0.9085 acc 0.5790 | 18s
+2026-11-19 13:22:15 | LokyProcess-1 | pool/pair fold 0 | epoch  3 | train loss 0.9150 acc 0.5708 | held-out loss 0.8955 acc 0.5897 | 94s
+2026-11-19 13:24:41 | LokyProcess-1 | pool/pair fold 0 | epoch  4 | train loss 0.9063 acc 0.5773 | held-out loss 0.8901 acc 0.5916 | 146s
+2026-11-19 13:26:44 | LokyProcess-1 | pool/pair fold 0 | epoch  5 | train loss 0.8974 acc 0.5828 | held-out loss 0.8875 acc 0.5934 | 123s
+2026-11-19 13:28:12 | LokyProcess-1 | pool/pair fold 0 | epoch  6 | train loss 0.8912 acc 0.5874 | held-out loss 0.8822 acc 0.5978 | 88s
+2026-11-19 13:29:23 | LokyProcess-1 | pool/pair fold 0 | epoch  7 | train loss 0.8842 acc 0.5913 | held-out loss 0.8807 acc 0.5982 | 71s
+2026-11-19 13:32:00 | LokyProcess-1 | pool/pair fold 0 | epoch  8 | train loss 0.8793 acc 0.5950 | held-out loss 0.8811 acc 0.5966 | 156s
+2026-11-19 13:33:28 | LokyProcess-1 | pool/pair fold 0 | epoch  9 | train loss 0.8760 acc 0.5968 | held-out loss 0.8815 acc 0.5958 | 88s
+2026-11-19 13:33:28 | LokyProcess-1 | pool/pair fold 0 | stopped after 9 epochs, keeping epoch 7 (held-out loss 0.8807)
+2026-11-19 13:33:37 | LokyProcess-1 | pool/pair fold 0 | done: accuracy 0.5964, best epoch 7, devtest 0.6004, devtest shuffled hypothesis 0.6004, hans 0.5002, 13.5 min

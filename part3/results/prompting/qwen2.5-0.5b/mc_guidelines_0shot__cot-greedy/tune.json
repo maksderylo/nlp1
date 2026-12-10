@@ -1,0 +1,44 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_guidelines_0shot",
+  "decoding": {
+    "mode": "generate",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": true,
+    "max_new_tokens": 200
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Is the hypothesis (A) definitely true (B) might be true (C) definitely false? Assume the premise is true. Answer with the letter only. First explain your reasoning step by step in at most three sentences, then finish with a line 'Answer: X' where X is your answer.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "stats": {
+    "seconds": 27.93511152267456,
+    "peak_memory_gb": 2.047230464,
+    "prompts": 500,
+    "prompt_tokens": 66969,
+    "generated_tokens": 43556
+  },
+  "accuracy": 0.428
+}

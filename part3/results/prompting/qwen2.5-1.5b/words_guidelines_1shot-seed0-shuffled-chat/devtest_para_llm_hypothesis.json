@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-1.5b",
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "set": "devtest_para_llm_hypothesis",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 1,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_1shot-seed0-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: Either random public gunplay or regular bathing.\nHypothesis: Public gun play is not allowed in some neighborhoods. \nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: I cannot hope to settle this large issue here.\nHypothesis: I can solve this larger issue now with a simple solution.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: There are several clearly defined paths, with the highest point being Bukit Takum 740 m (2,428 ft) on the western side of the river in the park's northern corner.\nHypothesis: There are a number of easily identified paths.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: The new rights are nice enough\nHypothesis: The newest benefits are truly appreciated by everyone.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.934238910675049,
+      -0.05987284332513809,
+      -5.3094635009765625
+    ],
+    [
+      -5.222630500793457,
+      -0.006347495596855879,
+      -6.9757914543151855
+    ],
+    [
+      -1.1432223320007324,
+      -0.39364948868751526,
+      -5.017756938934326
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 14.710766077041626,
+    "peak_memory_gb": 6.294150144,
+    "prompts": 2943,
+    "prompt_tokens": 823675,
+    "mean_prompt_tokens": 279.8759768943255,
+    "second_passes": 0
+  },
+  "accuracy": 0.764186204553177
+}

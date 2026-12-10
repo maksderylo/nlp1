@@ -1,0 +1,11 @@
+2026-11-19 11:54:39 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.25}
+2026-11-19 11:54:42 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:55:42 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  1 | train loss 0.9238 acc 0.5611 | held-out loss 0.7952 acc 0.6493 | 60s
+2026-11-19 11:57:46 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  2 | train loss 0.8716 acc 0.5973 | held-out loss 0.7757 acc 0.6586 | 123s
+2026-11-19 11:59:49 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  3 | train loss 0.8496 acc 0.6125 | held-out loss 0.7484 acc 0.6746 | 124s
+2026-11-19 12:01:53 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  4 | train loss 0.8323 acc 0.6225 | held-out loss 0.7246 acc 0.6863 | 123s
+2026-11-19 12:03:56 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  5 | train loss 0.8198 acc 0.6300 | held-out loss 0.7177 acc 0.6914 | 123s
+2026-11-19 12:05:59 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  6 | train loss 0.8046 acc 0.6395 | held-out loss 0.7251 acc 0.6909 | 123s
+2026-11-19 12:08:03 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | epoch  7 | train loss 0.7946 acc 0.6440 | held-out loss 0.7189 acc 0.6921 | 123s
+2026-11-19 12:08:03 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.7177)
+2026-11-19 12:08:07 | LokyProcess-3 | lstm/pair word dropout 0.25 fold 0 | done: accuracy 0.6930, best epoch 5, devtest 0.6986, devtest shuffled hypothesis 0.6697, hans 0.5060, 13.5 min

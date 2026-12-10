@@ -1,0 +1,11 @@
+{
+  "system": "p1/mlp overlap",
+  "source": "project 2 results",
+  "final_accuracy": {
+    "test matched": 0.6424621653084982,
+    "dev mismatched": 0.6477827502034175,
+    "devtest": 0.6455997281685355,
+    "devtest shuffled hypothesis": 0.6455997281685355,
+    "hans": 0.5002666666666666
+  }
+}

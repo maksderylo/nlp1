@@ -1,0 +1,16 @@
+#!/bin/bash
+# Optional: project 1's systems on a Snellius CPU node, if the laptop cannot run them (project.ipynb with
+# RUN_EXPERIMENTS trains them for free). One task of part2.run_cv.TASKS["cpu"] per array index, 6 folds at a time
+# (each on one core, ~3 GB of memory). From the repository root:
+#     sbatch --array=0-3 part2/snellius_cpu.job
+# Cost: 1 SBU per core per hour of actual run time (16 cores: 16 SBU per hour); --time only caps a hanging job.
+#SBATCH --job-name=nli-cpu
+#SBATCH --partition=rome
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=16
+#SBATCH --time=06:00:00
+#SBATCH --output=part2/results/slurm-cpu-%A_%a.out
+
+set -euo pipefail
+source "${VENV:-$HOME/envs/nlp1-2026}/bin/activate"
+python -m part2.run_cv --task cpu "$SLURM_ARRAY_TASK_ID" --device cpu --n-jobs "${N_JOBS:-6}"

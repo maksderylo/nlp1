@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:53:27 | MainProcess  | run: systems ['lstm/pair no word dropout'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-115327-29457709.log
+2026-11-19 11:53:27 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:53:32 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:53:43 | MainProcess  | lstm/pair no word dropout: device cuda, embeddings glove-840b-300d
+2026-11-19 11:53:43 | MainProcess  | === lstm/pair no word dropout: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | fold  0 | accuracy 0.7106 | best epoch 3 | 9.4 min | devtest 0.7159, devtest shuffled hypothesis 0.6830, hans 0.5034
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | fold  1 | accuracy 0.7077 | best epoch 4 | 10.9 min | devtest 0.7071, devtest shuffled hypothesis 0.6701, hans 0.5095
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | fold  2 | accuracy 0.7042 | best epoch 3 | 9.9 min | devtest 0.7078, devtest shuffled hypothesis 0.6789, hans 0.5050
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | fold  3 | accuracy 0.7143 | best epoch 4 | 10.9 min | devtest 0.7153, devtest shuffled hypothesis 0.6765, hans 0.5076
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | fold  4 | accuracy 0.7164 | best epoch 5 | 11.3 min | devtest 0.7200, devtest shuffled hypothesis 0.6701, hans 0.5052
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout | mean accuracy 0.7107 (std 0.0044) over 5 folds
+2026-11-19 12:06:12 | MainProcess  | lstm/pair no word dropout: finished in 12.7 min
+2026-11-19 12:06:13 | MainProcess  | run finished in 12.7 min

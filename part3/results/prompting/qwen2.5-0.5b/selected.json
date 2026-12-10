@@ -1,0 +1,40 @@
+{
+  "model": "qwen2.5-0.5b",
+  "selected on": "tune",
+  "configs": {
+    "zero_shot": {
+      "framing": "words",
+      "instruction": "guidelines",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "k": 0,
+      "demo_seed": 0,
+      "demo_order": "shuffled",
+      "demo_format": "chat"
+    },
+    "few_shot": {
+      "framing": "words",
+      "instruction": "guidelines",
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "k": 1,
+      "demo_seed": 1,
+      "demo_order": "grouped",
+      "demo_format": "chat"
+    }
+  },
+  "names": {
+    "zero_shot": "words_guidelines_0shot",
+    "few_shot": "words_guidelines_1shot-seed1-grouped-chat"
+  },
+  "tune accuracy": {
+    "zero_shot": 0.696,
+    "few_shot": 0.6866666666666666
+  }
+}

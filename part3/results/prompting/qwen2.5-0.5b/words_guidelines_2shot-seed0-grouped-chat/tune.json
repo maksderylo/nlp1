@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 0,
+    "demo_order": "grouped",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_2shot-seed0-grouped-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: George Carey, the archbishop of Canterbury, noted that it hurts to be denied the Lord's Supper by a fellow disciple of Jesus Christ.\nHypothesis: Being denied the Lore's Supper hurts, at least according to the archbishop George Carey.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: Another game very similar to a lottery, keno is usually played while sitting in a hotel coffee shop.\nHypothesis: Keno is most commonly played while sitting in a coffee shop.\nAnswer:<|im_end|>\n<|im_start|>assistant\nentailment<|im_end|>\n<|im_start|>user\nPremise: you know that's the problem that i think we have\nHypothesis: That's just one of the problems I believe we have. \nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: And maybe that's that?\nHypothesis: Perhaps that is the end of the argument.\nAnswer:<|im_end|>\n<|im_start|>assistant\nneutral<|im_end|>\n<|im_start|>user\nPremise: and having sat on both uh uh criminal and a civil uh jury  some of what goes through our courts is a total waste of time\nHypothesis: I have never been a juror.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: Daniel had smashed pretty much every control panel to pieces.\nHypothesis: The control panels were in perfect condition.\nAnswer:<|im_end|>\n<|im_start|>assistant\ncontradiction<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.026866912841797,
+      -0.15416352450847626,
+      -4.49896240234375
+    ],
+    [
+      -2.908329486846924,
+      -1.0345432758331299,
+      -0.5275573134422302
+    ],
+    [
+      -3.529160737991333,
+      -0.0304886382073164,
+      -7.26576042175293
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.617602109909058,
+    "peak_memory_gb": 2.660347392,
+    "prompts": 1500,
+    "prompt_tokens": 640451,
+    "mean_prompt_tokens": 426.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.6593333333333333
+}

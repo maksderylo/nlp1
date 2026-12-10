@@ -1,0 +1,123 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 15:51:21 | MainProcess  | run: systems ['pool/hypothesis only', 'pool/concat', 'pool/pair', 'pool/pair sum', 'pool/pair max', 'pool/pair glove-6b-50d', 'pool/pair glove-6b-100d', 'pool/pair glove-6b-300d', 'pool/pair fasttext-wiki-news-300d', 'pool/pair fasttext-crawl-300d', 'pool/pair fine-tuned', 'pool/pair random init', 'pool/pair + statistics', 'pool/pair 2x256 hidden', 'pool/pair dropout 0.3', 'pool/pair lr 3e-4', 'pool/pair batch 64', 'pool/pair init seed 1', 'pool/pair init seed 2', 'pool/pair init seed 3', 'pool/pair init seed 4'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-155121-29472471.log
+2026-11-19 15:51:22 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 15:51:28 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 15:51:28 | MainProcess  | pool/hypothesis only: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/concat: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair sum: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair max: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair glove-6b-50d: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair glove-6b-100d: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair glove-6b-300d: all 5 folds done
+2026-11-19 15:51:28 | MainProcess  | pool/pair fasttext-wiki-news-300d: all 5 folds done
+2026-11-19 15:51:38 | MainProcess  | pool/pair fasttext-crawl-300d: device cuda, embeddings fasttext-crawl-300d
+2026-11-19 15:51:38 | MainProcess  | === pool/pair fasttext-crawl-300d: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | fold  0 | accuracy 0.6100 | best epoch 14 | 1.1 min | devtest 0.6140, devtest shuffled hypothesis 0.6140, hans 0.5047
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | fold  1 | accuracy 0.6111 | best epoch 8 | 0.7 min | devtest 0.6147, devtest shuffled hypothesis 0.6147, hans 0.5074
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | fold  2 | accuracy 0.6115 | best epoch 9 | 0.8 min | devtest 0.6256, devtest shuffled hypothesis 0.6256, hans 0.5085
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | fold  3 | accuracy 0.6149 | best epoch 13 | 1.0 min | devtest 0.6062, devtest shuffled hypothesis 0.6062, hans 0.5063
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | fold  4 | accuracy 0.6116 | best epoch 10 | 0.8 min | devtest 0.6035, devtest shuffled hypothesis 0.6035, hans 0.5070
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d | mean accuracy 0.6118 (std 0.0016) over 5 folds
+2026-11-19 15:53:37 | MainProcess  | pool/pair fasttext-crawl-300d: finished in 2.2 min
+2026-11-19 15:53:47 | MainProcess  | pool/pair fine-tuned: device cuda, embeddings glove-840b-300d
+2026-11-19 15:53:47 | MainProcess  | === pool/pair fine-tuned: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | fold  0 | accuracy 0.6428 | best epoch 2 | 0.4 min | devtest 0.6490, devtest shuffled hypothesis 0.6490, hans 0.5043
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | fold  1 | accuracy 0.6453 | best epoch 2 | 0.5 min | devtest 0.6442, devtest shuffled hypothesis 0.6442, hans 0.5120
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | fold  2 | accuracy 0.6439 | best epoch 2 | 0.6 min | devtest 0.6446, devtest shuffled hypothesis 0.6446, hans 0.5148
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | fold  3 | accuracy 0.6488 | best epoch 2 | 0.6 min | devtest 0.6510, devtest shuffled hypothesis 0.6510, hans 0.5090
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | fold  4 | accuracy 0.6403 | best epoch 2 | 0.5 min | devtest 0.6334, devtest shuffled hypothesis 0.6334, hans 0.5134
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned | mean accuracy 0.6442 (std 0.0028) over 5 folds
+2026-11-19 15:55:26 | MainProcess  | pool/pair fine-tuned: finished in 1.8 min
+2026-11-19 15:55:27 | MainProcess  | pool/pair random init: device cuda, embeddings glove-840b-300d
+2026-11-19 15:55:27 | MainProcess  | === pool/pair random init: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | fold  0 | accuracy 0.6196 | best epoch 2 | 0.4 min | devtest 0.6205, devtest shuffled hypothesis 0.6205, hans 0.5034
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | fold  1 | accuracy 0.6263 | best epoch 2 | 0.5 min | devtest 0.6228, devtest shuffled hypothesis 0.6228, hans 0.5043
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | fold  2 | accuracy 0.6238 | best epoch 2 | 0.6 min | devtest 0.6208, devtest shuffled hypothesis 0.6208, hans 0.5008
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | fold  3 | accuracy 0.6251 | best epoch 2 | 0.6 min | devtest 0.6256, devtest shuffled hypothesis 0.6256, hans 0.5028
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | fold  4 | accuracy 0.6243 | best epoch 2 | 0.5 min | devtest 0.6191, devtest shuffled hypothesis 0.6191, hans 0.5030
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init | mean accuracy 0.6238 (std 0.0023) over 5 folds
+2026-11-19 15:57:05 | MainProcess  | pool/pair random init: finished in 1.7 min
+2026-11-19 15:57:06 | MainProcess  | pool/pair + statistics: device cuda, embeddings glove-840b-300d
+2026-11-19 15:57:06 | MainProcess  | === pool/pair + statistics: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | fold  0 | accuracy 0.6315 | best epoch 11 | 0.8 min | devtest 0.6235, devtest shuffled hypothesis 0.6235, hans 0.5036
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | fold  1 | accuracy 0.6307 | best epoch 7 | 0.6 min | devtest 0.6157, devtest shuffled hypothesis 0.6157, hans 0.4998
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | fold  2 | accuracy 0.6309 | best epoch 10 | 0.7 min | devtest 0.6225, devtest shuffled hypothesis 0.6225, hans 0.5023
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | fold  3 | accuracy 0.6342 | best epoch 13 | 0.9 min | devtest 0.6235, devtest shuffled hypothesis 0.6235, hans 0.5009
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | fold  4 | accuracy 0.6347 | best epoch 12 | 0.8 min | devtest 0.6300, devtest shuffled hypothesis 0.6300, hans 0.5023
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics | mean accuracy 0.6324 (std 0.0017) over 5 folds
+2026-11-19 15:59:02 | MainProcess  | pool/pair + statistics: finished in 1.9 min
+2026-11-19 15:59:03 | MainProcess  | pool/pair 2x256 hidden: device cuda, embeddings glove-840b-300d
+2026-11-19 15:59:03 | MainProcess  | === pool/pair 2x256 hidden: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | fold  0 | accuracy 0.6054 | best epoch 12 | 1.0 min | devtest 0.5990, devtest shuffled hypothesis 0.5990, hans 0.5070
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | fold  1 | accuracy 0.6034 | best epoch 8 | 0.7 min | devtest 0.6058, devtest shuffled hypothesis 0.6058, hans 0.5008
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | fold  2 | accuracy 0.6049 | best epoch 9 | 0.8 min | devtest 0.6167, devtest shuffled hypothesis 0.6167, hans 0.5007
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | fold  3 | accuracy 0.6043 | best epoch 8 | 0.7 min | devtest 0.5933, devtest shuffled hypothesis 0.5933, hans 0.5040
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | fold  4 | accuracy 0.6063 | best epoch 12 | 0.9 min | devtest 0.6011, devtest shuffled hypothesis 0.6011, hans 0.5093
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden | mean accuracy 0.6049 (std 0.0010) over 5 folds
+2026-11-19 16:01:07 | MainProcess  | pool/pair 2x256 hidden: finished in 2.1 min
+2026-11-19 16:01:07 | MainProcess  | pool/pair dropout 0.3: device cuda, embeddings glove-840b-300d
+2026-11-19 16:01:07 | MainProcess  | === pool/pair dropout 0.3: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | fold  0 | accuracy 0.5880 | best epoch 13 | 1.0 min | devtest 0.5831, devtest shuffled hypothesis 0.5831, hans 0.5023
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | fold  1 | accuracy 0.5839 | best epoch 10 | 0.8 min | devtest 0.5712, devtest shuffled hypothesis 0.5712, hans 0.5025
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | fold  2 | accuracy 0.5836 | best epoch 6 | 0.5 min | devtest 0.5742, devtest shuffled hypothesis 0.5742, hans 0.5014
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | fold  3 | accuracy 0.5937 | best epoch 14 | 1.0 min | devtest 0.5872, devtest shuffled hypothesis 0.5872, hans 0.5042
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | fold  4 | accuracy 0.5924 | best epoch 16 | 1.1 min | devtest 0.5926, devtest shuffled hypothesis 0.5926, hans 0.5009
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3 | mean accuracy 0.5883 (std 0.0042) over 5 folds
+2026-11-19 16:03:18 | MainProcess  | pool/pair dropout 0.3: finished in 2.2 min
+2026-11-19 16:03:18 | MainProcess  | pool/pair lr 3e-4: device cuda, embeddings glove-840b-300d
+2026-11-19 16:03:18 | MainProcess  | === pool/pair lr 3e-4: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | fold  0 | accuracy 0.6095 | best epoch 20 | 1.4 min | devtest 0.6082, devtest shuffled hypothesis 0.6082, hans 0.5032
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | fold  1 | accuracy 0.6102 | best epoch 20 | 1.4 min | devtest 0.6171, devtest shuffled hypothesis 0.6171, hans 0.5017
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | fold  2 | accuracy 0.6048 | best epoch 15 | 1.2 min | devtest 0.6140, devtest shuffled hypothesis 0.6140, hans 0.5027
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | fold  3 | accuracy 0.6129 | best epoch 19 | 1.4 min | devtest 0.6058, devtest shuffled hypothesis 0.6058, hans 0.5017
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | fold  4 | accuracy 0.6114 | best epoch 19 | 1.4 min | devtest 0.6072, devtest shuffled hypothesis 0.6072, hans 0.5024
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4 | mean accuracy 0.6098 (std 0.0027) over 5 folds
+2026-11-19 16:05:48 | MainProcess  | pool/pair lr 3e-4: finished in 2.5 min
+2026-11-19 16:05:49 | MainProcess  | pool/pair batch 64: device cuda, embeddings glove-840b-300d
+2026-11-19 16:05:49 | MainProcess  | === pool/pair batch 64: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | fold  0 | accuracy 0.5819 | best epoch 2 | 0.7 min | devtest 0.5773, devtest shuffled hypothesis 0.5773, hans 0.5023
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | fold  1 | accuracy 0.6020 | best epoch 10 | 2.5 min | devtest 0.6116, devtest shuffled hypothesis 0.6116, hans 0.5064
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | fold  2 | accuracy 0.5984 | best epoch 7 | 2.0 min | devtest 0.6058, devtest shuffled hypothesis 0.6058, hans 0.5002
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | fold  3 | accuracy 0.6062 | best epoch 10 | 2.5 min | devtest 0.5984, devtest shuffled hypothesis 0.5984, hans 0.5012
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | fold  4 | accuracy 0.6058 | best epoch 12 | 2.8 min | devtest 0.5967, devtest shuffled hypothesis 0.5967, hans 0.5084
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64 | mean accuracy 0.5989 (std 0.0089) over 5 folds
+2026-11-19 16:09:43 | MainProcess  | pool/pair batch 64: finished in 3.9 min
+2026-11-19 16:09:44 | MainProcess  | pool/pair init seed 1: device cuda, embeddings glove-840b-300d
+2026-11-19 16:09:44 | MainProcess  | === pool/pair init seed 1: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | fold  0 | accuracy 0.6057 | best epoch 14 | 1.0 min | devtest 0.6113, devtest shuffled hypothesis 0.6113, hans 0.5021
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | fold  1 | accuracy 0.6061 | best epoch 10 | 0.8 min | devtest 0.5926, devtest shuffled hypothesis 0.5926, hans 0.5002
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | fold  2 | accuracy 0.6029 | best epoch 13 | 1.0 min | devtest 0.5990, devtest shuffled hypothesis 0.5990, hans 0.5016
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | fold  3 | accuracy 0.6065 | best epoch 12 | 0.9 min | devtest 0.5946, devtest shuffled hypothesis 0.5946, hans 0.4996
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | fold  4 | accuracy 0.6056 | best epoch 13 | 0.9 min | devtest 0.5957, devtest shuffled hypothesis 0.5957, hans 0.5005
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1 | mean accuracy 0.6054 (std 0.0013) over 5 folds
+2026-11-19 16:11:47 | MainProcess  | pool/pair init seed 1: finished in 2.1 min
+2026-11-19 16:11:48 | MainProcess  | pool/pair init seed 2: device cuda, embeddings glove-840b-300d
+2026-11-19 16:11:48 | MainProcess  | === pool/pair init seed 2: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | fold  0 | accuracy 0.6057 | best epoch 13 | 1.0 min | devtest 0.6099, devtest shuffled hypothesis 0.6099, hans 0.5030
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | fold  1 | accuracy 0.6054 | best epoch 11 | 0.9 min | devtest 0.5967, devtest shuffled hypothesis 0.5967, hans 0.5042
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | fold  2 | accuracy 0.5961 | best epoch 7 | 0.6 min | devtest 0.5977, devtest shuffled hypothesis 0.5977, hans 0.4961
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | fold  3 | accuracy 0.6080 | best epoch 12 | 0.9 min | devtest 0.6035, devtest shuffled hypothesis 0.6035, hans 0.4999
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | fold  4 | accuracy 0.6029 | best epoch 13 | 0.9 min | devtest 0.5990, devtest shuffled hypothesis 0.5990, hans 0.5006
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2 | mean accuracy 0.6036 (std 0.0041) over 5 folds
+2026-11-19 16:13:50 | MainProcess  | pool/pair init seed 2: finished in 2.0 min
+2026-11-19 16:13:51 | MainProcess  | pool/pair init seed 3: device cuda, embeddings glove-840b-300d
+2026-11-19 16:13:51 | MainProcess  | === pool/pair init seed 3: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | fold  0 | accuracy 0.5977 | best epoch 7 | 0.5 min | devtest 0.5980, devtest shuffled hypothesis 0.5980, hans 0.5024
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | fold  1 | accuracy 0.6041 | best epoch 13 | 0.9 min | devtest 0.6116, devtest shuffled hypothesis 0.6116, hans 0.5021
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | fold  2 | accuracy 0.6012 | best epoch 12 | 0.9 min | devtest 0.6092, devtest shuffled hypothesis 0.6092, hans 0.4984
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | fold  3 | accuracy 0.6041 | best epoch 9 | 0.7 min | devtest 0.5970, devtest shuffled hypothesis 0.5970, hans 0.4979
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | fold  4 | accuracy 0.6016 | best epoch 9 | 0.7 min | devtest 0.5960, devtest shuffled hypothesis 0.5960, hans 0.5034
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3 | mean accuracy 0.6017 (std 0.0024) over 5 folds
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 3: finished in 1.8 min
+2026-11-19 16:15:40 | MainProcess  | pool/pair init seed 4: device cuda, embeddings glove-840b-300d
+2026-11-19 16:15:40 | MainProcess  | === pool/pair init seed 4: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | fold  0 | accuracy 0.6025 | best epoch 10 | 0.8 min | devtest 0.5987, devtest shuffled hypothesis 0.5987, hans 0.5027
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | fold  1 | accuracy 0.6083 | best epoch 12 | 1.0 min | devtest 0.6035, devtest shuffled hypothesis 0.6035, hans 0.5006
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | fold  2 | accuracy 0.6007 | best epoch 11 | 0.9 min | devtest 0.6004, devtest shuffled hypothesis 0.6004, hans 0.5043
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | fold  3 | accuracy 0.6031 | best epoch 7 | 0.6 min | devtest 0.5957, devtest shuffled hypothesis 0.5957, hans 0.5051
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | fold  4 | accuracy 0.6045 | best epoch 10 | 0.7 min | devtest 0.6018, devtest shuffled hypothesis 0.6018, hans 0.5093
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4 | mean accuracy 0.6038 (std 0.0025) over 5 folds
+2026-11-19 16:17:33 | MainProcess  | pool/pair init seed 4: finished in 1.9 min
+2026-11-19 16:17:33 | MainProcess  | run finished in 26.1 min

@@ -1,0 +1,13 @@
+2026-11-19 16:00:00 | LokyProcess-5 | pool/pair + statistics fold 5 | start: 314,240 training pairs, 78,462 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": true, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 16:00:00 | LokyProcess-5 | pool/pair + statistics fold 5 | training on 282,868 pairs, early stopping on 31,372 held-out pairs, 155,011 trainable parameters, device cuda, seed 0
+2026-11-19 16:00:03 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  1 | train loss 0.9211 acc 0.5675 | held-out loss 0.8734 acc 0.6043 | 3s
+2026-11-19 16:00:07 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  2 | train loss 0.8902 acc 0.5877 | held-out loss 0.8520 acc 0.6156 | 3s
+2026-11-19 16:00:10 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  3 | train loss 0.8761 acc 0.5973 | held-out loss 0.8477 acc 0.6192 | 3s
+2026-11-19 16:00:14 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  4 | train loss 0.8644 acc 0.6053 | held-out loss 0.8402 acc 0.6249 | 3s
+2026-11-19 16:00:17 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  5 | train loss 0.8558 acc 0.6112 | held-out loss 0.8403 acc 0.6227 | 3s
+2026-11-19 16:00:21 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  6 | train loss 0.8496 acc 0.6154 | held-out loss 0.8350 acc 0.6306 | 3s
+2026-11-19 16:00:24 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  7 | train loss 0.8446 acc 0.6178 | held-out loss 0.8261 acc 0.6354 | 3s
+2026-11-19 16:00:28 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  8 | train loss 0.8380 acc 0.6218 | held-out loss 0.8272 acc 0.6303 | 3s
+2026-11-19 16:00:31 | LokyProcess-5 | pool/pair + statistics fold 5 | epoch  9 | train loss 0.8356 acc 0.6229 | held-out loss 0.8297 acc 0.6328 | 3s
+2026-11-19 16:00:31 | LokyProcess-5 | pool/pair + statistics fold 5 | stopped after 9 epochs, keeping epoch 7 (held-out loss 0.8261)
+2026-11-19 16:00:32 | LokyProcess-5 | pool/pair + statistics fold 5 | done: accuracy 0.6338, best epoch 7, devtest 0.6164, devtest shuffled hypothesis 0.6164, hans 0.5016, 0.5 min

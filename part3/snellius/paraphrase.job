@@ -1,0 +1,12 @@
+#!/bin/bash
+# Paraphrases of devtest premises and hypotheses: back-translation (MarianMT en-de-en) and Qwen2.5-7B-Instruct,
+# checked by an independent NLI cross-encoder (part3/paraphrase.py). Writes part3/results/paraphrases/ and the
+# evaluation sets part3/data/eval/devtest_para_*.parquet.
+#SBATCH --job-name=p3-para
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=01:00:00
+#SBATCH --output=part3/results/slurm/%x-%A.out
+source part3/snellius/common.sh
+python -m part3.paraphrase --device cuda

@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:54:25 | MainProcess  | run: systems ['lstm/pair random init'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-115425-29457722.log
+2026-11-19 11:54:26 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:54:31 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:54:42 | MainProcess  | lstm/pair random init: device cuda, embeddings glove-840b-300d
+2026-11-19 11:54:42 | MainProcess  | === lstm/pair random init: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | fold  0 | accuracy 0.6630 | best epoch 3 | 11.0 min | devtest 0.6602, devtest shuffled hypothesis 0.6361, hans 0.4995
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | fold  1 | accuracy 0.6661 | best epoch 3 | 11.3 min | devtest 0.6690, devtest shuffled hypothesis 0.6385, hans 0.5053
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | fold  2 | accuracy 0.6665 | best epoch 3 | 11.4 min | devtest 0.6680, devtest shuffled hypothesis 0.6408, hans 0.4984
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | fold  3 | accuracy 0.6670 | best epoch 3 | 11.4 min | devtest 0.6701, devtest shuffled hypothesis 0.6395, hans 0.5025
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | fold  4 | accuracy 0.6636 | best epoch 3 | 11.3 min | devtest 0.6599, devtest shuffled hypothesis 0.6290, hans 0.5022
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init | mean accuracy 0.6652 (std 0.0016) over 5 folds
+2026-11-19 12:07:12 | MainProcess  | lstm/pair random init: finished in 12.7 min
+2026-11-19 12:07:12 | MainProcess  | run finished in 12.7 min

@@ -1,0 +1,12 @@
+2026-11-19 15:57:49 | LokyProcess-2 | pool/pair max fold 7 | start: 314,103 training pairs, 78,599 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 15:57:50 | LokyProcess-2 | pool/pair max fold 7 | training on 282,704 pairs, early stopping on 31,399 held-out pairs, 154,115 trainable parameters, device cuda, seed 0
+2026-11-19 15:57:53 | LokyProcess-2 | pool/pair max fold 7 | epoch  1 | train loss 1.0178 acc 0.4808 | held-out loss 0.9848 acc 0.5105 | 3s
+2026-11-19 15:57:57 | LokyProcess-2 | pool/pair max fold 7 | epoch  2 | train loss 0.9922 acc 0.5068 | held-out loss 0.9675 acc 0.5282 | 3s
+2026-11-19 15:58:00 | LokyProcess-2 | pool/pair max fold 7 | epoch  3 | train loss 0.9844 acc 0.5133 | held-out loss 0.9623 acc 0.5385 | 3s
+2026-11-19 15:58:04 | LokyProcess-2 | pool/pair max fold 7 | epoch  4 | train loss 0.9827 acc 0.5153 | held-out loss 0.9740 acc 0.5221 | 3s
+2026-11-19 15:58:07 | LokyProcess-2 | pool/pair max fold 7 | epoch  5 | train loss 0.9788 acc 0.5181 | held-out loss 0.9596 acc 0.5370 | 3s
+2026-11-19 15:58:10 | LokyProcess-2 | pool/pair max fold 7 | epoch  6 | train loss 0.9770 acc 0.5181 | held-out loss 0.9501 acc 0.5437 | 3s
+2026-11-19 15:58:14 | LokyProcess-2 | pool/pair max fold 7 | epoch  7 | train loss 0.9759 acc 0.5201 | held-out loss 0.9656 acc 0.5359 | 3s
+2026-11-19 15:58:18 | LokyProcess-2 | pool/pair max fold 7 | epoch  8 | train loss 0.9725 acc 0.5230 | held-out loss 0.9564 acc 0.5378 | 4s
+2026-11-19 15:58:18 | LokyProcess-2 | pool/pair max fold 7 | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.9501)
+2026-11-19 15:58:19 | LokyProcess-2 | pool/pair max fold 7 | done: accuracy 0.5462, best epoch 6, devtest 0.5341, devtest shuffled hypothesis 0.5341, hans 0.5002, 0.5 min

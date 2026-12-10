@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_guidelines_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Is the hypothesis (A) definitely true (B) might be true (C) definitely false? Assume the premise is true. Answer with the letter only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.5328342914581299,
+      -1.5894746780395508,
+      -0.5446507930755615
+    ],
+    [
+      -1.2773939371109009,
+      -1.1515623331069946,
+      -0.9036343097686768
+    ],
+    [
+      -1.2787907123565674,
+      -1.149559736251831,
+      -0.9042385220527649
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "A",
+      "a",
+      "\u0120a",
+      "\u0120A"
+    ],
+    [
+      "B",
+      "b",
+      "\u0120b",
+      "\u0120B"
+    ],
+    [
+      "C",
+      "c",
+      "\u0120c",
+      "\u0120C"
+    ]
+  ],
+  "stats": {
+    "seconds": 2.885585308074951,
+    "peak_memory_gb": 2.91432192,
+    "prompts": 1500,
+    "prompt_tokens": 160662,
+    "mean_prompt_tokens": 107.108,
+    "second_passes": 1500
+  },
+  "accuracy": 0.3566666666666667
+}

@@ -1,0 +1,46 @@
+{
+  "selected": {
+    "model": "qwen2.5-0.5b",
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "targets": "attention",
+    "learning_rate": 0.0002,
+    "num_train": 20000,
+    "epochs": 1,
+    "batch_size": 16,
+    "loss": "answer",
+    "full_finetune": false,
+    "seed": 0,
+    "warmup_share": 0.05,
+    "max_len": 384
+  },
+  "final": {
+    "model": "qwen2.5-0.5b",
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "targets": "attention",
+    "learning_rate": 0.0002,
+    "num_train": 50000,
+    "epochs": 1,
+    "batch_size": 16,
+    "loss": "answer",
+    "full_finetune": false,
+    "seed": 0,
+    "warmup_share": 0.05,
+    "max_len": 384
+  },
+  "name": "qwen2.5-0.5b_r32-attention_lr0.0002_n50000_answer",
+  "tune accuracy": {
+    "qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer": 0.8353333333333334,
+    "qwen2.5-0.5b_r1-attention_lr0.0002_n20000_answer": 0.8153333333333334,
+    "qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer": 0.822,
+    "qwen2.5-0.5b_r32-attention_lr0.0002_n20000_answer": 0.8413333333333334,
+    "qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer": 0.8246666666666667,
+    "qwen2.5-0.5b_r8-all_lr0.0002_n20000_answer": 0.84,
+    "qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer": 0.814,
+    "qwen2.5-0.5b_r8-attention_lr0.001_n20000_answer": 0.802,
+    "qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence": 0.8193333333333334
+  }
+}

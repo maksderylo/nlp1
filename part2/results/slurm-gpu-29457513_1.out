@@ -1,0 +1,20 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:47:19 | MainProcess  | run: systems ['lstm/pair'], seeds [1, 2], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114719-29457518.log
+2026-11-19 11:47:19 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:47:25 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:47:35 | MainProcess  | lstm/pair: device cuda, embeddings glove-840b-300d
+2026-11-19 11:47:35 | MainProcess  | === lstm/pair: 392,702 pairs, folds [5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (0 already done), n_jobs 5
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold  5 | accuracy 0.7056 | best epoch 5 | 13.6 min | devtest 0.7017, devtest shuffled hypothesis 0.6714, hans 0.5057
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold  6 | accuracy 0.7105 | best epoch 6 | 15.9 min | devtest 0.7183, devtest shuffled hypothesis 0.6745, hans 0.5041
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold  7 | accuracy 0.7111 | best epoch 7 | 18.3 min | devtest 0.7085, devtest shuffled hypothesis 0.6609, hans 0.5043
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold  8 | accuracy 0.7097 | best epoch 5 | 14.4 min | devtest 0.7095, devtest shuffled hypothesis 0.6721, hans 0.5046
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold  9 | accuracy 0.7109 | best epoch 7 | 18.8 min | devtest 0.7013, devtest shuffled hypothesis 0.6500, hans 0.5123
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold 10 | accuracy 0.7098 | best epoch 6 | 16.6 min | devtest 0.7102, devtest shuffled hypothesis 0.6823, hans 0.5073
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold 11 | accuracy 0.7110 | best epoch 6 | 16.1 min | devtest 0.7068, devtest shuffled hypothesis 0.6687, hans 0.5025
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold 12 | accuracy 0.7086 | best epoch 7 | 16.8 min | devtest 0.7159, devtest shuffled hypothesis 0.6690, hans 0.5076
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold 13 | accuracy 0.7127 | best epoch 7 | 14.9 min | devtest 0.7146, devtest shuffled hypothesis 0.6724, hans 0.5041
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | fold 14 | accuracy 0.7138 | best epoch 5 | 13.2 min | devtest 0.7081, devtest shuffled hypothesis 0.6738, hans 0.5060
+2026-11-19 12:21:43 | MainProcess  | lstm/pair | mean accuracy 0.7104 (std 0.0021) over 10 folds
+2026-11-19 12:21:43 | MainProcess  | lstm/pair: finished in 34.3 min
+2026-11-19 12:21:44 | MainProcess  | run finished in 34.3 min

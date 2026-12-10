@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 4,
+    "demo_seed": 2,
+    "demo_order": "shuffled",
+    "demo_format": "system"
+  },
+  "prompt_name": "words_guidelines_4shot-seed2-shuffled-system",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.\n\nHere are some examples:\n\nPremise: A thwarted Mongol invasion in 1274 weakened the Kamakura regime.\nHypothesis: The Kamakura regime suffered an invasion of Mongols in 1274.\nAnswer: entailment\n\nPremise: Pays d'Auge\nHypothesis: This does not pay d'Auge\nAnswer: contradiction\n\nPremise: Social Security is financed mainly on a pay-as-you-go basis, which means that payroll taxes of current workers are used to pay retirement, disability, and survivor benefits for current beneficiaries.\nHypothesis: You only get social security equal to the amount you paid into it.\nAnswer: contradiction\n\nPremise: Participants felt that if stakeholders were serious about improving the financial reporting model, a group would be established and funded specifically for this purpose.\nHypothesis: Participants do not think that stakeholders are sufficiently committed to improving the financial reporting model.\nAnswer: neutral\n\nPremise: ... Con Conquest of Mexico .\nHypothesis: The conquest of Mexico lasted a long time.\nAnswer: neutral\n\nPremise: oh it really was i didn't see it the first one my husband said it was um about the same lines\nHypothesis: I did not witness the first one, but my husband said it was roughly similar.\nAnswer: entailment\n\nPremise: Inevitably, devastating bombing reprisals flattened the city.\nHypothesis: Bombing campaigns decades ago were detrimental to the city.\nAnswer: neutral\n\nPremise: We do seem to end up with a lot of lawyers.\nHypothesis: We don't end up with a lot of lawyers.\nAnswer: contradiction\n\nPremise: But the goal is to have fewer persons become addicted to nicotine at an age when information about the health hazards is likely to be ignored.\nHypothesis: Having fewer people being addicted to nicotine is the aim.\nAnswer: neutral\n\nPremise: On March 8, 1996, a notice of proposed rulemaking was published concerning the air portions of the rule.\nHypothesis: A notice of Rulemaking was published  on March 8 1996.\nAnswer: entailment\n\nPremise: The ground rumbled around him and trails of dust fell.\nHypothesis: Dust fell as the ground around him rumbled. \nAnswer: entailment\n\nPremise: so that's really not roughing it so much but\nHypothesis: That is definitely what one would call roughing it.\nAnswer: contradiction<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -3.64371919631958,
+      -0.02685416117310524,
+      -7.981113433837891
+    ],
+    [
+      -2.801408052444458,
+      -0.2062424272298813,
+      -2.0743370056152344
+    ],
+    [
+      -4.131453037261963,
+      -0.01724100485444069,
+      -6.874584197998047
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 7.105134725570679,
+    "peak_memory_gb": 2.651791872,
+    "prompts": 1500,
+    "prompt_tokens": 953951,
+    "mean_prompt_tokens": 635.9673333333334,
+    "second_passes": 0
+  },
+  "accuracy": 0.5766666666666667
+}

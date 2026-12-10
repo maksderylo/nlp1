@@ -1,0 +1,10 @@
+2026-11-19 12:02:20 | LokyProcess-2 | p1/mlp overlap fold 7 | start: 314,103 training pairs, 78,599 validation pairs, config {"kind": "project1", "model": "mlp", "representation": "overlap"}
+2026-11-19 12:02:21 | LokyProcess-2 | p1/mlp overlap fold 7 | training NeuralClassifier (project 1 code) on 314,103 pairs x 20,007 sparse features
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  1 | train {"loss": 0.8863560848591235, "accuracy": 0.6000056596298602} | held out {"loss": 0.8237769678351324, "accuracy": 0.6362941494952069}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  2 | train {"loss": 0.8024111978131581, "accuracy": 0.647528864112287} | held out {"loss": 0.8083103083873988, "accuracy": 0.6428230198413962}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  3 | train {"loss": 0.772954185001986, "accuracy": 0.6625339577791612} | held out {"loss": 0.8034266463593809, "accuracy": 0.6462944679766871}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  4 | train {"loss": 0.7511748502389287, "accuracy": 0.6739628728281171} | held out {"loss": 0.8016524486790197, "accuracy": 0.6450842383515398}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  5 | train {"loss": 0.7308519811654267, "accuracy": 0.6831774576942667} | held out {"loss": 0.8013552633465967, "accuracy": 0.6447339087232078}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  6 | train {"loss": 0.710412111824252, "accuracy": 0.694001499801913} | held out {"loss": 0.8018753410824591, "accuracy": 0.6477276346380458}
+2026-11-19 12:17:56 | LokyProcess-2 | p1/mlp overlap fold 7 | epoch  7 | train {"loss": 0.6890125849722089, "accuracy": 0.7063996264644292} | held out {"loss": 0.8063209101312376, "accuracy": 0.6475683938978949}
+2026-11-19 12:17:57 | LokyProcess-2 | p1/mlp overlap fold 7 | done: accuracy 0.6466, best epoch 5, devtest 0.6412, devtest shuffled hypothesis 0.6412, hans 0.5002, 15.6 min

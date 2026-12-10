@@ -1,0 +1,12 @@
+2026-11-19 13:09:13 | LokyProcess-1 | pool/hypothesis only fold 2 | start: 314,231 training pairs, 78,471 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "hypothesis", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 13:09:16 | LokyProcess-1 | pool/hypothesis only fold 2 | training on 282,795 pairs, early stopping on 31,436 held-out pairs, 38,915 trainable parameters, device mps, seed 0
+2026-11-19 13:09:27 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  1 | train loss 1.0278 acc 0.4723 | held-out loss 1.0113 acc 0.4929 | 11s
+2026-11-19 13:09:34 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  2 | train loss 1.0123 acc 0.4879 | held-out loss 1.0016 acc 0.4993 | 7s
+2026-11-19 13:09:41 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  3 | train loss 1.0066 acc 0.4930 | held-out loss 1.0013 acc 0.4999 | 6s
+2026-11-19 13:09:46 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  4 | train loss 1.0022 acc 0.4972 | held-out loss 0.9973 acc 0.4979 | 6s
+2026-11-19 13:09:52 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  5 | train loss 0.9983 acc 0.5007 | held-out loss 0.9942 acc 0.5022 | 6s
+2026-11-19 13:09:58 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  6 | train loss 0.9949 acc 0.5038 | held-out loss 0.9900 acc 0.5095 | 6s
+2026-11-19 13:10:04 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  7 | train loss 0.9924 acc 0.5056 | held-out loss 0.9948 acc 0.5044 | 6s
+2026-11-19 13:10:10 | LokyProcess-1 | pool/hypothesis only fold 2 | epoch  8 | train loss 0.9899 acc 0.5089 | held-out loss 0.9902 acc 0.5097 | 6s
+2026-11-19 13:10:10 | LokyProcess-1 | pool/hypothesis only fold 2 | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.9900)
+2026-11-19 13:10:11 | LokyProcess-1 | pool/hypothesis only fold 2 | done: accuracy 0.5079, best epoch 6, devtest 0.5104, devtest shuffled hypothesis 0.5104, hans 0.5239, 1.0 min

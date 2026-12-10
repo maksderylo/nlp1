@@ -1,0 +1,8 @@
+2026-11-19 16:03:43 | LokyProcess-7 | pool/pair random init fold 2 | start: 41,665 training pairs, 10,423 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": false, "random_init": true, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 16:03:43 | LokyProcess-7 | pool/pair random init fold 2 | training on 37,519 pairs, early stopping on 4,146 held-out pairs, 22,160,915 trainable parameters, device cuda, seed 0
+2026-11-19 16:03:43 | LokyProcess-7 | pool/pair random init fold 2 | epoch  1 | train loss 1.0195 acc 0.4867 | held-out loss 0.9568 acc 0.5502 | 1s
+2026-11-19 16:03:44 | LokyProcess-7 | pool/pair random init fold 2 | epoch  2 | train loss 0.8941 acc 0.5935 | held-out loss 0.9232 acc 0.5654 | 1s
+2026-11-19 16:03:45 | LokyProcess-7 | pool/pair random init fold 2 | epoch  3 | train loss 0.7341 acc 0.6860 | held-out loss 0.9760 acc 0.5552 | 1s
+2026-11-19 16:03:45 | LokyProcess-7 | pool/pair random init fold 2 | epoch  4 | train loss 0.5060 acc 0.8016 | held-out loss 1.1190 acc 0.5584 | 1s
+2026-11-19 16:03:45 | LokyProcess-7 | pool/pair random init fold 2 | stopped after 4 epochs, keeping epoch 2 (held-out loss 0.9232)
+2026-11-19 16:03:45 | LokyProcess-7 | pool/pair random init fold 2 | done: accuracy 0.5656, best epoch 2, devtest 0.5484, devtest shuffled hypothesis 0.5484, hans 0.5004, 0.0 min

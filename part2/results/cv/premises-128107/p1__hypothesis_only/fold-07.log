@@ -1,0 +1,3 @@
+2026-11-19 11:46:53 | LokyProcess-4 | p1/hypothesis only fold 7 | start: 314,103 training pairs, 78,599 validation pairs, config {"kind": "project1", "model": "logistic", "representation": "hypothesis"}
+2026-11-19 11:46:53 | LokyProcess-4 | p1/hypothesis only fold 7 | training LogisticRegression (project 1 code) on 314,103 pairs x 10,000 sparse features
+2026-11-19 11:47:16 | LokyProcess-4 | p1/hypothesis only fold 7 | done: accuracy 0.5298, best epoch None, devtest 0.5358, devtest shuffled hypothesis 0.5358, hans 0.5154, 0.4 min

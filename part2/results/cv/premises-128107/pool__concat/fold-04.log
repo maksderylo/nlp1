@@ -1,0 +1,12 @@
+2026-11-19 13:18:30 | LokyProcess-4 | pool/concat fold 4 | start: 314,120 training pairs, 78,582 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "concat", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 13:18:41 | LokyProcess-4 | pool/concat fold 4 | training on 282,742 pairs, early stopping on 31,378 held-out pairs, 38,915 trainable parameters, device mps, seed 0
+2026-11-19 13:19:00 | LokyProcess-4 | pool/concat fold 4 | epoch  1 | train loss 1.0807 acc 0.3993 | held-out loss 1.0684 acc 0.4268 | 19s
+2026-11-19 13:19:12 | LokyProcess-4 | pool/concat fold 4 | epoch  2 | train loss 1.0709 acc 0.4183 | held-out loss 1.0639 acc 0.4304 | 11s
+2026-11-19 13:19:23 | LokyProcess-4 | pool/concat fold 4 | epoch  3 | train loss 1.0675 acc 0.4219 | held-out loss 1.0591 acc 0.4367 | 11s
+2026-11-19 13:19:30 | LokyProcess-4 | pool/concat fold 4 | epoch  4 | train loss 1.0640 acc 0.4271 | held-out loss 1.0567 acc 0.4392 | 7s
+2026-11-19 13:19:37 | LokyProcess-4 | pool/concat fold 4 | epoch  5 | train loss 1.0619 acc 0.4310 | held-out loss 1.0544 acc 0.4416 | 7s
+2026-11-19 13:19:44 | LokyProcess-4 | pool/concat fold 4 | epoch  6 | train loss 1.0600 acc 0.4331 | held-out loss 1.0513 acc 0.4476 | 6s
+2026-11-19 13:19:49 | LokyProcess-4 | pool/concat fold 4 | epoch  7 | train loss 1.0581 acc 0.4356 | held-out loss 1.0514 acc 0.4448 | 5s
+2026-11-19 13:19:54 | LokyProcess-4 | pool/concat fold 4 | epoch  8 | train loss 1.0568 acc 0.4380 | held-out loss 1.0523 acc 0.4438 | 5s
+2026-11-19 13:19:54 | LokyProcess-4 | pool/concat fold 4 | stopped after 8 epochs, keeping epoch 6 (held-out loss 1.0513)
+2026-11-19 13:19:56 | LokyProcess-4 | pool/concat fold 4 | done: accuracy 0.4509, best epoch 6, devtest 0.4635, devtest shuffled hypothesis 0.4635, hans 0.5227, 1.4 min

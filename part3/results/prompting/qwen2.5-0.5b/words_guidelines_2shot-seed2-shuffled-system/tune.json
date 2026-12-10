@@ -1,0 +1,82 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 2,
+    "demo_order": "shuffled",
+    "demo_format": "system"
+  },
+  "prompt_name": "words_guidelines_2shot-seed2-shuffled-system",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.\n\nHere are some examples:\n\nPremise: Ca'daan met them at the mouth of the lowest mine.\nHypothesis: They met at the lowest mine to address the concerns about flooding.\nAnswer: neutral\n\nPremise: She looked him up and down.\nHypothesis: She examined him closely.\nAnswer: entailment\n\nPremise: For some people it's become a little too gentrified, but the port below still has something of a salty, working atmosphere.\nHypothesis: The working atmosphere is not very comfortable.\nAnswer: contradiction\n\nPremise: well that's good though\nHypothesis: That is not half bad.\nAnswer: neutral\n\nPremise: This one was tall and broad with a wide-bladed sword on his back.\nHypothesis: This had a wide-bladed sword on his back and was tall and broad.\nAnswer: entailment\n\nPremise: and he'll be over there until July first setting up some kind of computers for them\nHypothesis: They can set up their own computers.\nAnswer: contradiction<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -3.769563674926758,
+      -0.023502113297581673,
+      -8.703775405883789
+    ],
+    [
+      -3.4384281635284424,
+      -1.944822072982788,
+      -0.1925269067287445
+    ],
+    [
+      -4.631216526031494,
+      -0.010287472978234291,
+      -7.617464542388916
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "Ent",
+      "\u0120Ent",
+      "\u0120entail"
+    ],
+    [
+      "\u0120neutral",
+      "\u0120Neutral",
+      "neutral",
+      "Neutral"
+    ],
+    [
+      "contr",
+      "\u0120Contr",
+      "Contr",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.6081600189208984,
+    "peak_memory_gb": 2.671599104,
+    "prompts": 1500,
+    "prompt_tokens": 505451,
+    "mean_prompt_tokens": 336.96733333333333,
+    "second_passes": 0
+  },
+  "accuracy": 0.5953333333333334
+}

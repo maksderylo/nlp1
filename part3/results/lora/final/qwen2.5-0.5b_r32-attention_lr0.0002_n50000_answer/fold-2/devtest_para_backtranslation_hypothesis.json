@@ -1,0 +1,85 @@
+{
+  "model": "qwen2.5-0.5b",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "set": "devtest_para_backtranslation_hypothesis",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "definitions",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_definitions_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are an expert in natural language inference. Given a premise and a hypothesis, decide whether the hypothesis is entailed by the premise (it must be true if the premise is true), contradicts it (it cannot be true if the premise is true), or is neutral (it might or might not be true). Options: (A) entailment (B) neutral (C) contradiction. Answer with the letter only.<|im_end|>\n<|im_start|>user\nPremise: The new rights are nice enough\nHypothesis: Everyone likes the latest benefits\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -0.16368579864501953,
+      -2.4136784076690674,
+      -2.7886245250701904
+    ],
+    [
+      -0.9885371327400208,
+      -0.9885397553443909,
+      -1.3635170459747314
+    ],
+    [
+      -0.08306995779275894,
+      -2.958057165145874,
+      -3.5829522609710693
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "A",
+      "a",
+      "\u0120a",
+      "\u0120A",
+      "(A"
+    ],
+    [
+      "B",
+      "b",
+      "\u0120b",
+      "\u0120B",
+      "(B"
+    ],
+    [
+      "C",
+      "c",
+      "\u0120c",
+      "\u0120C",
+      "(C"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.1837339401245117,
+    "peak_memory_gb": 2.755514368,
+    "prompts": 2943,
+    "prompt_tokens": 418921,
+    "mean_prompt_tokens": 142.34488617057426,
+    "second_passes": 0
+  },
+  "accuracy": 0.8148148148148148
+}

@@ -1,0 +1,12 @@
+#!/bin/bash
+# The selected LoRA configuration (best sweep run on the tuning set, then FINAL_NUM_TRAIN pairs) on one fold per
+# array task, scored on every evaluation set. Submit after the sweep has finished (submit_all.sh does this).
+#SBATCH --job-name=p3-lora-final
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=01:15:00
+#SBATCH --array=0-4
+#SBATCH --output=part3/results/slurm/%x-%A_%a.out
+source part3/snellius/common.sh
+python -m part3.finetune --final --fold "$SLURM_ARRAY_TASK_ID" --device cuda

@@ -1,0 +1,65 @@
+job 29972988 task 2 on gcn33.local.snellius.surf.nl at 2026-12-01 22:58:06
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  80%|███████▉  | 231/290 [00:00<00:00, 2307.72it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2276.92it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00, 17.35it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  7.33it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  7.71it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:   5%|▍         | 1/21 [00:00<00:02,  9.41it/s]Fetching 21 files:  48%|████▊     | 10/21 [00:00<00:00, 51.54it/s]Fetching 21 files:  86%|████████▌ | 18/21 [00:00<00:00, 62.99it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 55.47it/s]
+qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer fold 0: 20,000 pairs, 540,672 of 494,573,440 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.6400
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  step 200/1250 loss 0.2719
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 654.79it/s]
+  step 312: tune[:500] accuracy 0.8120
+  step 400/1250 loss 0.2683
+  step 600/1250 loss 0.2404
+  step 625: tune[:500] accuracy 0.8260
+  step 800/1250 loss 0.2472
+  step 937: tune[:500] accuracy 0.8440
+  step 1000/1250 loss 0.2184
+  step 1200/1250 loss 0.2204
+qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer fold 0: trained in 2.8 min, peak memory 19.8 GB, final tune[:500] accuracy 0.8380
+qwen2.5-0.5b | qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer | tune: accuracy 0.8220 | 1s | 1048 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer | cv0: accuracy 0.8050 | 2s | 1086 prompts/s
+qwen2.5-0.5b_r4-attention_lr0.0002_n20000_answer: tune 0.8220, cv0 0.8050
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11146.99it/s]
+qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer fold 0: 20,000 pairs, 1,081,344 of 495,114,112 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.6400
+  step 200/1250 loss 0.2795
+  step 312: tune[:500] accuracy 0.7980
+  step 400/1250 loss 0.2713
+  step 600/1250 loss 0.2506
+  step 625: tune[:500] accuracy 0.8280
+  step 800/1250 loss 0.2515
+  step 937: tune[:500] accuracy 0.8280
+  step 1000/1250 loss 0.2229
+  step 1200/1250 loss 0.2293
+qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer fold 0: trained in 2.8 min, peak memory 19.8 GB, final tune[:500] accuracy 0.8300
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer | tune: accuracy 0.8140 | 1s | 1052 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer | cv0: accuracy 0.8000 | 2s | 1088 prompts/s
+qwen2.5-0.5b_r8-attention_lr5e-05_n20000_answer: tune 0.8140, cv0 0.8000
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10931.89it/s]
+qwen2.5-0.5b_r8-attention_lr0.0002_n5000_answer fold 0: 5,000 pairs, 1,081,344 of 495,114,112 parameters trainable, 313 steps; before training: tune[:500] accuracy 0.6400
+  step 78: tune[:500] accuracy 0.7840
+  step 156: tune[:500] accuracy 0.8260
+  step 200/313 loss 0.2716
+  step 234: tune[:500] accuracy 0.8000
+qwen2.5-0.5b_r8-attention_lr0.0002_n5000_answer fold 0: trained in 0.7 min, peak memory 13.6 GB, final tune[:500] accuracy 0.8160
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n5000_answer | tune: accuracy 0.8080 | 1s | 1052 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n5000_answer | cv0: accuracy 0.7965 | 2s | 1091 prompts/s
+qwen2.5-0.5b_r8-attention_lr0.0002_n5000_answer: tune 0.8080, cv0 0.7965
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 215/290 [00:00<00:00, 2109.40it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2028.66it/s]
+smollm2-360m_r8-attention_lr0.0002_n20000_answer fold 0: 20,000 pairs, 1,638,400 of 363,459,520 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.3300
+  step 200/1250 loss 0.5420
+  step 312: tune[:500] accuracy 0.6440
+  step 400/1250 loss 0.3595
+  step 600/1250 loss 0.2707
+  step 625: tune[:500] accuracy 0.7860
+  step 800/1250 loss 0.2737
+  step 937: tune[:500] accuracy 0.8120
+  step 1000/1250 loss 0.2410
+  step 1200/1250 loss 0.2430
+smollm2-360m_r8-attention_lr0.0002_n20000_answer fold 0: trained in 3.6 min, peak memory 12.1 GB, final tune[:500] accuracy 0.8260
+smollm2-360m | smollm2-360m_r8-attention_lr0.0002_n20000_answer | tune: accuracy 0.7920 | 2s | 961 prompts/s
+smollm2-360m | smollm2-360m_r8-attention_lr0.0002_n20000_answer | cv0: accuracy 0.7940 | 2s | 999 prompts/s
+smollm2-360m_r8-attention_lr0.0002_n20000_answer: tune 0.7920, cv0 0.7940

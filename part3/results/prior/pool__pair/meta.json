@@ -1,0 +1,11 @@
+{
+  "system": "pool/pair",
+  "source": "project 2 results",
+  "final_accuracy": {
+    "test matched": 0.6014260768335273,
+    "dev mismatched": 0.6028275020341741,
+    "devtest": 0.6031260618416582,
+    "devtest shuffled hypothesis": 0.6031260618416582,
+    "hans": 0.5001333333333333
+  }
+}

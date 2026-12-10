@@ -1,0 +1,17 @@
+#!/bin/bash
+# After prompting, paraphrasing and the final LoRA runs: every compared system on the paraphrase sets, and our
+# project 1/2 models on the sets project 2 never saw (SNLI, distractors, paraphrases). Inference only.
+#SBATCH --job-name=p3-eval-extra
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=01:00:00
+#SBATCH --output=part3/results/slurm/%x-%A.out
+source part3/snellius/common.sh
+PARA_SETS=$(find part3/data/eval -name 'devtest_para_*.parquet' -exec basename {} .parquet \; | sort)
+if [ -z "$PARA_SETS" ]; then echo "no paraphrase sets: did paraphrase.job fail?"; fi
+for model in qwen2.5-0.5b smollm2-360m qwen2.5-1.5b; do
+    [ -n "$PARA_SETS" ] && python -m part3.run_prompting --model "$model" --extra-sets $PARA_SETS --device cuda || true
+done
+[ -n "$PARA_SETS" ] && python -m part3.finetune --final --sets $PARA_SETS --device cuda || true
+python -m part3.prior_eval --device cuda

@@ -1,0 +1,15 @@
+#!/bin/bash
+# 0-shot / few-shot prompting, one LLM per array task (part3/run_prompting.py):
+#     0 = qwen2.5-0.5b (main model: all stages), 1 = smollm2-360m, 2 = qwen2.5-1.5b
+# Each task: framing x instruction sweep -> few-shot sweep -> decoding (main) -> the selected prompts on all eval sets.
+# Finished (run, set) files are skipped: resubmit the same index if a task hits the time limit.
+#SBATCH --job-name=p3-prompt
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=02:30:00
+#SBATCH --array=0-2
+#SBATCH --output=part3/results/slurm/%x-%A_%a.out
+source part3/snellius/common.sh
+MODELS=(qwen2.5-0.5b smollm2-360m qwen2.5-1.5b)
+python -m part3.run_prompting --model "${MODELS[$SLURM_ARRAY_TASK_ID]}" --device cuda

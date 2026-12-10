@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "definitions",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_definitions_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are an expert in natural language inference. Read the premise and decide whether the hypothesis follows from it: Yes if it must be true given the premise, No if it cannot be true given the premise, Maybe if it might or might not be true. Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.6012122631073,
+      -0.599306583404541,
+      -0.9765077233314514
+    ],
+    [
+      -0.6583828330039978,
+      -1.1570158004760742,
+      -1.7844517230987549
+    ],
+    [
+      -1.055596113204956,
+      -0.6793455481529236,
+      -1.9305639266967773
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.5732152462005615,
+    "peak_memory_gb": 2.891794944,
+    "prompts": 1500,
+    "prompt_tokens": 181662,
+    "mean_prompt_tokens": 121.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.35933333333333334
+}

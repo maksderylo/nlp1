@@ -1,0 +1,14 @@
+2026-11-19 13:08:58 | LokyProcess-2 | pool/hypothesis only fold 0 | start: 314,164 training pairs, 78,538 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "hypothesis", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 13:09:01 | LokyProcess-2 | pool/hypothesis only fold 0 | training on 282,604 pairs, early stopping on 31,560 held-out pairs, 38,915 trainable parameters, device mps, seed 0
+2026-11-19 13:09:10 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  1 | train loss 1.0279 acc 0.4711 | held-out loss 1.0086 acc 0.4902 | 8s
+2026-11-19 13:09:30 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  2 | train loss 1.0126 acc 0.4867 | held-out loss 1.0033 acc 0.4966 | 15s
+2026-11-19 13:09:36 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  3 | train loss 1.0063 acc 0.4945 | held-out loss 0.9977 acc 0.5003 | 7s
+2026-11-19 13:09:42 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  4 | train loss 1.0019 acc 0.4969 | held-out loss 0.9951 acc 0.5074 | 6s
+2026-11-19 13:09:48 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  5 | train loss 0.9979 acc 0.5011 | held-out loss 0.9935 acc 0.5057 | 6s
+2026-11-19 13:09:54 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  6 | train loss 0.9953 acc 0.5034 | held-out loss 0.9916 acc 0.5075 | 6s
+2026-11-19 13:10:00 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  7 | train loss 0.9926 acc 0.5046 | held-out loss 0.9925 acc 0.5071 | 6s
+2026-11-19 13:10:06 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  8 | train loss 0.9896 acc 0.5089 | held-out loss 0.9911 acc 0.5055 | 6s
+2026-11-19 13:10:12 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch  9 | train loss 0.9874 acc 0.5097 | held-out loss 0.9912 acc 0.5066 | 6s
+2026-11-19 13:10:17 | LokyProcess-2 | pool/hypothesis only fold 0 | epoch 10 | train loss 0.9859 acc 0.5106 | held-out loss 0.9927 acc 0.5019 | 5s
+2026-11-19 13:10:17 | LokyProcess-2 | pool/hypothesis only fold 0 | stopped after 10 epochs, keeping epoch 8 (held-out loss 0.9911)
+2026-11-19 13:10:19 | LokyProcess-2 | pool/hypothesis only fold 0 | done: accuracy 0.5057, best epoch 8, devtest 0.4920, devtest shuffled hypothesis 0.4920, hans 0.5338, 1.3 min

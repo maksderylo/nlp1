@@ -1,0 +1,20 @@
+2026-11-19 15:09:30 | LokyProcess-3 | pool/pair fasttext-crawl-300d fold 2 | start: 314,231 training pairs, 78,471 validation pairs, config {"kind": "neural", "embeddings": "fasttext-crawl-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 15:09:37 | LokyProcess-3 | pool/pair fasttext-crawl-300d fold 2 | training on 282,795 pairs, early stopping on 31,436 held-out pairs, 154,115 trainable parameters, device mps, seed 0
+2026-11-19 15:12:30 | LokyProcess-3 | pool/pair fasttext-crawl-300d fold 2 | epoch  1 | train loss 0.9524 acc 0.5420 | held-out loss 0.9150 acc 0.5713 | 173s
+2026-11-19 15:23:35 | LokyProcess-3 | pool/pair fasttext-crawl-300d fold 2 | epoch  2 | train loss 0.9187 acc 0.5675 | held-out loss 0.8976 acc 0.5841 | 663s
+2026-11-19 15:38:21 | LokyProcess-3 | pool/pair fasttext-crawl-300d fold 2 | epoch  3 | train loss 0.9026 acc 0.5786 | held-out loss 0.8823 acc 0.5944 | 886s
+2026-11-19 15:52:26 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | start: 314,231 training pairs, 78,471 validation pairs, config {"kind": "neural", "embeddings": "fasttext-crawl-300d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 15:52:28 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | training on 282,795 pairs, early stopping on 31,436 held-out pairs, 154,115 trainable parameters, device cuda, seed 0
+2026-11-19 15:52:32 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  1 | train loss 0.9536 acc 0.5427 | held-out loss 0.9165 acc 0.5718 | 4s
+2026-11-19 15:52:35 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  2 | train loss 0.9190 acc 0.5664 | held-out loss 0.8983 acc 0.5843 | 4s
+2026-11-19 15:52:39 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  3 | train loss 0.9027 acc 0.5789 | held-out loss 0.8823 acc 0.5932 | 4s
+2026-11-19 15:52:43 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  4 | train loss 0.8898 acc 0.5880 | held-out loss 0.8770 acc 0.5957 | 4s
+2026-11-19 15:52:47 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  5 | train loss 0.8796 acc 0.5947 | held-out loss 0.8738 acc 0.6019 | 4s
+2026-11-19 15:52:51 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  6 | train loss 0.8698 acc 0.6006 | held-out loss 0.8670 acc 0.6037 | 4s
+2026-11-19 15:52:56 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  7 | train loss 0.8622 acc 0.6050 | held-out loss 0.8630 acc 0.6066 | 4s
+2026-11-19 15:53:00 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  8 | train loss 0.8554 acc 0.6093 | held-out loss 0.8600 acc 0.6073 | 4s
+2026-11-19 15:53:04 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch  9 | train loss 0.8493 acc 0.6131 | held-out loss 0.8523 acc 0.6119 | 4s
+2026-11-19 15:53:08 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch 10 | train loss 0.8440 acc 0.6165 | held-out loss 0.8561 acc 0.6076 | 4s
+2026-11-19 15:53:11 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | epoch 11 | train loss 0.8395 acc 0.6195 | held-out loss 0.8523 acc 0.6132 | 3s
+2026-11-19 15:53:11 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | stopped after 11 epochs, keeping epoch 9 (held-out loss 0.8523)
+2026-11-19 15:53:11 | LokyProcess-5 | pool/pair fasttext-crawl-300d fold 2 | done: accuracy 0.6115, best epoch 9, devtest 0.6256, devtest shuffled hypothesis 0.6256, hans 0.5085, 0.8 min

@@ -1,0 +1,13 @@
+2026-11-19 11:52:56 | LokyProcess-5 | gru/pair fold 4 | start: 314,120 training pairs, 78,582 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "gru", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:52:58 | LokyProcess-5 | gru/pair fold 4 | training on 282,742 pairs, early stopping on 31,378 held-out pairs, 1,119,747 trainable parameters, device cuda, seed 0
+2026-11-19 11:55:10 | LokyProcess-5 | gru/pair fold 4 | epoch  1 | train loss 0.8670 acc 0.6020 | held-out loss 0.7619 acc 0.6658 | 132s
+2026-11-19 11:57:21 | LokyProcess-5 | gru/pair fold 4 | epoch  2 | train loss 0.7996 acc 0.6451 | held-out loss 0.7329 acc 0.6806 | 131s
+2026-11-19 11:59:32 | LokyProcess-5 | gru/pair fold 4 | epoch  3 | train loss 0.7689 acc 0.6611 | held-out loss 0.7317 acc 0.6826 | 131s
+2026-11-19 12:01:44 | LokyProcess-5 | gru/pair fold 4 | epoch  4 | train loss 0.7440 acc 0.6753 | held-out loss 0.7132 acc 0.6927 | 131s
+2026-11-19 12:03:55 | LokyProcess-5 | gru/pair fold 4 | epoch  5 | train loss 0.7209 acc 0.6887 | held-out loss 0.7044 acc 0.6990 | 131s
+2026-11-19 12:06:01 | LokyProcess-5 | gru/pair fold 4 | epoch  6 | train loss 0.7017 acc 0.6985 | held-out loss 0.7025 acc 0.7017 | 125s
+2026-11-19 12:07:20 | LokyProcess-5 | gru/pair fold 4 | epoch  7 | train loss 0.6831 acc 0.7077 | held-out loss 0.7016 acc 0.7014 | 80s
+2026-11-19 12:08:17 | LokyProcess-5 | gru/pair fold 4 | epoch  8 | train loss 0.6637 acc 0.7172 | held-out loss 0.7292 acc 0.6950 | 56s
+2026-11-19 12:08:46 | LokyProcess-5 | gru/pair fold 4 | epoch  9 | train loss 0.6447 acc 0.7258 | held-out loss 0.7199 acc 0.7010 | 30s
+2026-11-19 12:08:46 | LokyProcess-5 | gru/pair fold 4 | stopped after 9 epochs, keeping epoch 7 (held-out loss 0.7016)
+2026-11-19 12:08:48 | LokyProcess-5 | gru/pair fold 4 | done: accuracy 0.7067, best epoch 7, devtest 0.7071, devtest shuffled hypothesis 0.6531, hans 0.5050, 15.9 min

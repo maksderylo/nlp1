@@ -1,0 +1,12 @@
+2026-11-19 14:05:37 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | start: 314,072 training pairs, 78,630 validation pairs, config {"kind": "neural", "embeddings": "glove-6b-50d", "mode": "pair", "encoder": "pool", "pooling": "mean", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": null, "seed": 0}
+2026-11-19 14:05:43 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | training on 282,654 pairs, early stopping on 31,418 held-out pairs, 26,115 trainable parameters, device mps, seed 0
+2026-11-19 14:07:29 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  1 | train loss 1.0400 acc 0.4613 | held-out loss 1.0230 acc 0.4769 | 107s
+2026-11-19 14:08:48 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  2 | train loss 1.0257 acc 0.4751 | held-out loss 1.0107 acc 0.4880 | 78s
+2026-11-19 14:09:58 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  3 | train loss 1.0208 acc 0.4799 | held-out loss 1.0103 acc 0.4912 | 70s
+2026-11-19 14:11:09 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  4 | train loss 1.0174 acc 0.4835 | held-out loss 1.0061 acc 0.4953 | 71s
+2026-11-19 14:11:36 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  5 | train loss 1.0147 acc 0.4863 | held-out loss 1.0030 acc 0.4954 | 27s
+2026-11-19 14:11:56 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  6 | train loss 1.0123 acc 0.4883 | held-out loss 0.9999 acc 0.4996 | 20s
+2026-11-19 14:13:23 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  7 | train loss 1.0104 acc 0.4903 | held-out loss 1.0009 acc 0.4982 | 86s
+2026-11-19 14:15:39 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | epoch  8 | train loss 1.0091 acc 0.4914 | held-out loss 1.0006 acc 0.4990 | 135s
+2026-11-19 14:15:39 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.9999)
+2026-11-19 14:16:00 | LokyProcess-1 | pool/pair glove-6b-50d fold 3 | done: accuracy 0.5052, best epoch 6, devtest 0.4992, devtest shuffled hypothesis 0.4992, hans 0.5038, 10.4 min

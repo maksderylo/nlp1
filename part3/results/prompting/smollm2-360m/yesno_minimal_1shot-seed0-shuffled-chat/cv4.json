@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "cv4",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 1,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_1shot-seed0-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: Either random public gunplay or regular bathing.\nHypothesis: Public gun play is not allowed in some neighborhoods. \nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: I cannot hope to settle this large issue here.\nHypothesis: I can solve this larger issue now with a simple solution.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: There are several clearly defined paths, with the highest point being Bukit Takum 740 m (2,428 ft) on the western side of the river in the park's northern corner.\nHypothesis: There are a number of easily identified paths.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: The famous tenements (or lands ) began to be built.\nHypothesis: The land remained deserted.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.6148523092269897,
+      -2.234520435333252,
+      -0.3652306795120239
+    ],
+    [
+      -0.14703886210918427,
+      -3.387949228286743,
+      -2.2733988761901855
+    ],
+    [
+      -0.3090311288833618,
+      -1.9239706993103027,
+      -2.1217973232269287
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.814800977706909,
+    "peak_memory_gb": 2.8813184,
+    "prompts": 2000,
+    "prompt_tokens": 480072,
+    "mean_prompt_tokens": 240.036,
+    "second_passes": 0
+  },
+  "accuracy": 0.3935
+}

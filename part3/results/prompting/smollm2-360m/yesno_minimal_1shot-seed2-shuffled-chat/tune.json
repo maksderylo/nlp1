@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 1,
+    "demo_seed": 2,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_1shot-seed2-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: To the extent the Republicans have held their fire, they have left Clinton alone in the arena to absorb the media's scrutiny, mockery, and incredulity.\nHypothesis: Clinton has been left alone to absorb the media's mockery and close eye. \nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: i i think it you know what i see is fascinating and i kind of enjoy it uh i've always had that hobby ever since i was a child\nHypothesis: I've flown kites since I was little.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: Because of the location and the restaurant's popularity, you must reserve a table.\nHypothesis: The restaurant does not take reservations, but is never too busy. \nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.4397187232971191,
+      -2.554258346557617,
+      -0.37796327471733093
+    ],
+    [
+      -0.33496248722076416,
+      -2.26173734664917,
+      -1.7122138738632202
+    ],
+    [
+      -0.5670549869537354,
+      -1.182891845703125,
+      -2.068183660507202
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 3.26478910446167,
+    "peak_memory_gb": 2.878531072,
+    "prompts": 1500,
+    "prompt_tokens": 400662,
+    "mean_prompt_tokens": 267.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.3526666666666667
+}

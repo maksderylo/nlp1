@@ -1,0 +1,95 @@
+job 29972986 task 0 on gcn26.local.snellius.surf.nl at 2026-12-01 22:58:06
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 216/290 [00:00<00:00, 2148.37it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2147.08it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  7.21it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  7.21it/s]
+Fetching 21 files:   0%|          | 0/21 [00:00<?, ?it/s]Fetching 21 files:  62%|██████▏   | 13/21 [00:00<00:00, 112.26it/s]Fetching 21 files: 100%|██████████| 21/21 [00:00<00:00, 96.47it/s] 
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer fold 0: 20,000 pairs, 1,081,344 of 495,114,112 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.6400
+/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  step 200/1250 loss 0.2733
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files:  29%|██▊       | 2/7 [00:00<00:00, 15.72it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  8.04it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00,  8.39it/s]
+  step 312: tune[:500] accuracy 0.8160
+  step 400/1250 loss 0.2676
+  step 600/1250 loss 0.2397
+  step 625: tune[:500] accuracy 0.8320
+  step 800/1250 loss 0.2420
+  step 937: tune[:500] accuracy 0.8500
+  step 1000/1250 loss 0.2186
+  step 1200/1250 loss 0.2136
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer fold 0: trained in 2.7 min, peak memory 19.8 GB, final tune[:500] accuracy 0.8520
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer | tune: accuracy 0.8353 | 1s | 1051 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer | cv0: accuracy 0.8125 | 2s | 1088 prompts/s
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_answer: tune 0.8353, cv0 0.8125
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11431.09it/s]
+qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer fold 0: 20,000 pairs, 540,672 of 494,573,440 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.6400
+  step 200/1250 loss 0.2732
+  step 312: tune[:500] accuracy 0.8200
+  step 400/1250 loss 0.2702
+  step 600/1250 loss 0.2421
+  step 625: tune[:500] accuracy 0.8340
+  step 800/1250 loss 0.2494
+  step 937: tune[:500] accuracy 0.8460
+  step 1000/1250 loss 0.2213
+  step 1200/1250 loss 0.2273
+qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer fold 0: trained in 2.1 min, peak memory 19.0 GB, final tune[:500] accuracy 0.8440
+qwen2.5-0.5b | qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer | tune: accuracy 0.8247 | 1s | 1108 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer | cv0: accuracy 0.8065 | 2s | 1147 prompts/s
+qwen2.5-0.5b_r8-qv_lr0.0002_n20000_answer: tune 0.8247, cv0 0.8065
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11530.35it/s]
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence fold 0: 20,000 pairs, 1,081,344 of 495,114,112 parameters trainable, 1250 steps; before training: tune[:500] accuracy 0.6400
+  step 200/1250 loss 0.8115
+  step 312: tune[:500] accuracy 0.7900
+  step 400/1250 loss 0.8057
+  step 600/1250 loss 0.7954
+  step 625: tune[:500] accuracy 0.7980
+  step 800/1250 loss 0.7874
+  step 937: tune[:500] accuracy 0.8260
+  step 1000/1250 loss 0.7911
+  step 1200/1250 loss 0.7821
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence fold 0: trained in 2.7 min, peak memory 19.8 GB, final tune[:500] accuracy 0.8320
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence | tune: accuracy 0.8193 | 1s | 1049 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence | cv0: accuracy 0.7925 | 2s | 1087 prompts/s
+qwen2.5-0.5b_r8-attention_lr0.0002_n20000_sequence: tune 0.8193, cv0 0.7925
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 11407.29it/s]
+qwen2.5-0.5b_r8-attention_lr0.0002_n100000_answer fold 0: 100,000 pairs, 1,081,344 of 495,114,112 parameters trainable, 6250 steps; before training: tune[:500] accuracy 0.6400
+  step 200/6250 loss 0.2864
+  step 400/6250 loss 0.2721
+  step 600/6250 loss 0.2445
+  step 800/6250 loss 0.2450
+  step 1000/6250 loss 0.2723
+  step 1200/6250 loss 0.2168
+  step 1400/6250 loss 0.2252
+  step 1562: tune[:500] accuracy 0.8580
+  step 1600/6250 loss 0.2435
+  step 1800/6250 loss 0.2151
+  step 2000/6250 loss 0.2030
+  step 2200/6250 loss 0.2164
+  step 2400/6250 loss 0.2283
+  step 2600/6250 loss 0.2325
+  step 2800/6250 loss 0.2042
+  step 3000/6250 loss 0.2306
+  step 3125: tune[:500] accuracy 0.8480
+  step 3200/6250 loss 0.2069
+  step 3400/6250 loss 0.2051
+  step 3600/6250 loss 0.2172
+  step 3800/6250 loss 0.2295
+  step 4000/6250 loss 0.2176
+  step 4200/6250 loss 0.2214
+  step 4400/6250 loss 0.1787
+  step 4600/6250 loss 0.2077
+  step 4687: tune[:500] accuracy 0.8800
+  step 4800/6250 loss 0.1877
+  step 5000/6250 loss 0.2015
+  step 5200/6250 loss 0.1896
+  step 5400/6250 loss 0.2008
+  step 5600/6250 loss 0.1942
+  step 5800/6250 loss 0.2091
+  step 6000/6250 loss 0.2028
+  step 6200/6250 loss 0.1992
+qwen2.5-0.5b_r8-attention_lr0.0002_n100000_answer fold 0: trained in 13.6 min, peak memory 19.8 GB, final tune[:500] accuracy 0.8760
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n100000_answer | tune: accuracy 0.8527 | 1s | 1050 prompts/s
+qwen2.5-0.5b | qwen2.5-0.5b_r8-attention_lr0.0002_n100000_answer | cv0: accuracy 0.8415 | 2s | 1087 prompts/s
+qwen2.5-0.5b_r8-attention_lr0.0002_n100000_answer: tune 0.8527, cv0 0.8415

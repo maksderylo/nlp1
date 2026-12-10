@@ -1,0 +1,71 @@
+2026-11-19 11:45:35 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0, 1, 2], premises 128,107, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114535-29457475.log
+2026-11-19 11:45:35 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:45:41 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:46:13 | MainProcess  | === p1/mlp overlap: 392,702 pairs, folds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (0 already done), n_jobs 6
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  0 | accuracy 0.6444 | best epoch 5 | 23.8 min | devtest 0.6425, devtest shuffled hypothesis 0.6425, hans 0.5005
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  1 | accuracy 0.6472 | best epoch 5 | 16.0 min | devtest 0.6487, devtest shuffled hypothesis 0.6487, hans 0.5005
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  2 | accuracy 0.6439 | best epoch 4 | 20.4 min | devtest 0.6391, devtest shuffled hypothesis 0.6391, hans 0.5000
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  3 | accuracy 0.6471 | best epoch 4 | 13.8 min | devtest 0.6466, devtest shuffled hypothesis 0.6466, hans 0.5001
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  4 | accuracy 0.6501 | best epoch 5 | 23.8 min | devtest 0.6412, devtest shuffled hypothesis 0.6412, hans 0.5006
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  5 | accuracy 0.6460 | best epoch 4 | 20.4 min | devtest 0.6429, devtest shuffled hypothesis 0.6429, hans 0.5001
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  6 | accuracy 0.6460 | best epoch 5 | 18.2 min | devtest 0.6442, devtest shuffled hypothesis 0.6442, hans 0.5000
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  7 | accuracy 0.6466 | best epoch 5 | 15.6 min | devtest 0.6412, devtest shuffled hypothesis 0.6412, hans 0.5002
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  8 | accuracy 0.6468 | best epoch 4 | 18.5 min | devtest 0.6381, devtest shuffled hypothesis 0.6381, hans 0.5001
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold  9 | accuracy 0.6439 | best epoch 4 | 21.1 min | devtest 0.6391, devtest shuffled hypothesis 0.6391, hans 0.5000
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold 10 | accuracy 0.6475 | best epoch 4 | 19.2 min | devtest 0.6371, devtest shuffled hypothesis 0.6371, hans 0.5001
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold 11 | accuracy 0.6472 | best epoch 4 | 18.5 min | devtest 0.6371, devtest shuffled hypothesis 0.6371, hans 0.5003
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold 12 | accuracy 0.6474 | best epoch 5 | 14.0 min | devtest 0.6412, devtest shuffled hypothesis 0.6412, hans 0.5007
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold 13 | accuracy 0.6433 | best epoch 4 | 12.8 min | devtest 0.6388, devtest shuffled hypothesis 0.6388, hans 0.4999
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | fold 14 | accuracy 0.6492 | best epoch 4 | 9.1 min | devtest 0.6415, devtest shuffled hypothesis 0.6415, hans 0.5000
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap | mean accuracy 0.6464 (std 0.0019) over 15 folds
+2026-11-19 12:34:17 | MainProcess  | p1/mlp overlap: finished in 48.6 min
+2026-11-19 12:34:17 | MainProcess  | run finished in 48.6 min
+2026-11-19 12:34:17 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0], premises 4,000, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-123417-29457475.log
+2026-11-19 12:34:17 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 12:34:23 | MainProcess  | data: 12,263 training pairs from 4,000 premises
+2026-11-19 12:34:26 | MainProcess  | === p1/mlp overlap: 12,263 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 6
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  0 | accuracy 0.5935 | best epoch 9 | 0.7 min | devtest 0.5756, devtest shuffled hypothesis 0.5756, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  1 | accuracy 0.5909 | best epoch 10 | 0.9 min | devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5000
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  2 | accuracy 0.6163 | best epoch 12 | 0.9 min | devtest 0.5787, devtest shuffled hypothesis 0.5787, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  3 | accuracy 0.5883 | best epoch 11 | 0.9 min | devtest 0.5824, devtest shuffled hypothesis 0.5824, hans 0.5002
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | fold  4 | accuracy 0.6045 | best epoch 9 | 0.8 min | devtest 0.5865, devtest shuffled hypothesis 0.5865, hans 0.5001
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap | mean accuracy 0.5987 (std 0.0104) over 5 folds
+2026-11-19 12:35:32 | MainProcess  | p1/mlp overlap: finished in 1.1 min
+2026-11-19 12:35:32 | MainProcess  | run finished in 1.2 min
+2026-11-19 12:35:32 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0], premises 17,000, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-123532-29457475.log
+2026-11-19 12:35:32 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 12:35:37 | MainProcess  | data: 52,088 training pairs from 17,000 premises
+2026-11-19 12:35:44 | MainProcess  | === p1/mlp overlap: 52,088 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 6
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | fold  0 | accuracy 0.6173 | best epoch 5 | 2.0 min | devtest 0.6028, devtest shuffled hypothesis 0.6028, hans 0.5000
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | fold  1 | accuracy 0.6239 | best epoch 5 | 2.3 min | devtest 0.6045, devtest shuffled hypothesis 0.6045, hans 0.5002
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | fold  2 | accuracy 0.6164 | best epoch 5 | 2.3 min | devtest 0.6092, devtest shuffled hypothesis 0.6092, hans 0.5000
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | fold  3 | accuracy 0.6216 | best epoch 5 | 1.8 min | devtest 0.6123, devtest shuffled hypothesis 0.6123, hans 0.5000
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | fold  4 | accuracy 0.6154 | best epoch 5 | 2.0 min | devtest 0.6079, devtest shuffled hypothesis 0.6079, hans 0.5000
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap | mean accuracy 0.6189 (std 0.0033) over 5 folds
+2026-11-19 12:38:01 | MainProcess  | p1/mlp overlap: finished in 2.4 min
+2026-11-19 12:38:01 | MainProcess  | run finished in 2.4 min
+2026-11-19 12:38:01 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0], premises 50,000, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-123801-29457475.log
+2026-11-19 12:38:01 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 12:38:07 | MainProcess  | data: 153,143 training pairs from 50,000 premises
+2026-11-19 12:38:23 | MainProcess  | === p1/mlp overlap: 153,143 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 6
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | fold  0 | accuracy 0.6319 | best epoch 4 | 4.5 min | devtest 0.6171, devtest shuffled hypothesis 0.6171, hans 0.5000
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | fold  1 | accuracy 0.6318 | best epoch 3 | 3.9 min | devtest 0.6232, devtest shuffled hypothesis 0.6232, hans 0.5000
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | fold  2 | accuracy 0.6347 | best epoch 3 | 4.9 min | devtest 0.6211, devtest shuffled hypothesis 0.6211, hans 0.5000
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | fold  3 | accuracy 0.6356 | best epoch 3 | 4.8 min | devtest 0.6194, devtest shuffled hypothesis 0.6194, hans 0.5000
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | fold  4 | accuracy 0.6285 | best epoch 3 | 4.1 min | devtest 0.6164, devtest shuffled hypothesis 0.6164, hans 0.5000
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap | mean accuracy 0.6325 (std 0.0025) over 5 folds
+2026-11-19 12:43:14 | MainProcess  | p1/mlp overlap: finished in 5.1 min
+2026-11-19 12:43:14 | MainProcess  | run finished in 5.1 min
+2026-11-19 12:43:14 | MainProcess  | run: systems ['p1/mlp overlap'], seeds [0], premises 128,107, device cpu, n_jobs 6, final True, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-124314-29457475.log
+2026-11-19 12:43:14 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+2026-11-19 12:43:14 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 12:43:50 | MainProcess  | p1/mlp overlap final | training NeuralClassifier (project 1 code) on 392,702 pairs x 20,007 sparse features
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  1 | train {"loss": 0.874558746011937, "accuracy": 0.6057585950340746} | held out {"loss": 0.8135101901719715, "accuracy": 0.6399153342003927}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  2 | train {"loss": 0.7971761088690721, "accuracy": 0.6499381876097984} | held out {"loss": 0.7959636588470301, "accuracy": 0.6487644403641649}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  3 | train {"loss": 0.7693737807164506, "accuracy": 0.6636472422055566} | held out {"loss": 0.7891395819204493, "accuracy": 0.6507025731262591}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  4 | train {"loss": 0.7472945289102603, "accuracy": 0.674467946668779} | held out {"loss": 0.7864424323636182, "accuracy": 0.6520031622166118}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  5 | train {"loss": 0.7269294854827348, "accuracy": 0.6852066118040449} | held out {"loss": 0.7877596445347251, "accuracy": 0.6531762425726162}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final | epoch  6 | train {"loss": 0.7061881849628988, "accuracy": 0.6965676442548424} | held out {"loss": 0.7887835865894705, "accuracy": 0.6545533369035779}
+2026-11-19 12:50:58 | MainProcess  | p1/mlp overlap final: test matched 0.6425, dev mismatched 0.6478, devtest 0.6456, devtest shuffled hypothesis 0.6456, hans 0.5003
+2026-11-19 12:50:58 | MainProcess  | run finished in 7.7 min

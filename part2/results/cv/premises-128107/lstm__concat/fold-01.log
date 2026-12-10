@@ -1,0 +1,13 @@
+2026-11-19 11:49:45 | LokyProcess-5 | lstm/concat fold 1 | start: 314,221 training pairs, 78,481 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "concat", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:49:47 | LokyProcess-5 | lstm/concat fold 1 | training on 282,826 pairs, early stopping on 31,395 held-out pairs, 1,208,835 trainable parameters, device cuda, seed 0
+2026-11-19 11:51:24 | LokyProcess-5 | lstm/concat fold 1 | epoch  1 | train loss 0.9579 acc 0.5256 | held-out loss 0.8519 acc 0.6067 | 97s
+2026-11-19 11:53:30 | LokyProcess-5 | lstm/concat fold 1 | epoch  2 | train loss 0.8808 acc 0.5890 | held-out loss 0.7999 acc 0.6387 | 126s
+2026-11-19 11:55:36 | LokyProcess-5 | lstm/concat fold 1 | epoch  3 | train loss 0.8414 acc 0.6147 | held-out loss 0.7868 acc 0.6517 | 127s
+2026-11-19 11:57:43 | LokyProcess-5 | lstm/concat fold 1 | epoch  4 | train loss 0.8132 acc 0.6311 | held-out loss 0.7791 acc 0.6568 | 127s
+2026-11-19 11:59:50 | LokyProcess-5 | lstm/concat fold 1 | epoch  5 | train loss 0.7877 acc 0.6473 | held-out loss 0.7709 acc 0.6618 | 126s
+2026-11-19 12:01:56 | LokyProcess-5 | lstm/concat fold 1 | epoch  6 | train loss 0.7649 acc 0.6582 | held-out loss 0.7713 acc 0.6621 | 127s
+2026-11-19 12:03:51 | LokyProcess-5 | lstm/concat fold 1 | epoch  7 | train loss 0.7404 acc 0.6734 | held-out loss 0.7636 acc 0.6647 | 115s
+2026-11-19 12:05:32 | LokyProcess-5 | lstm/concat fold 1 | epoch  8 | train loss 0.7172 acc 0.6847 | held-out loss 0.7742 acc 0.6621 | 101s
+2026-11-19 12:06:27 | LokyProcess-5 | lstm/concat fold 1 | epoch  9 | train loss 0.6957 acc 0.6960 | held-out loss 0.7816 acc 0.6613 | 55s
+2026-11-19 12:06:27 | LokyProcess-5 | lstm/concat fold 1 | stopped after 9 epochs, keeping epoch 7 (held-out loss 0.7636)
+2026-11-19 12:06:28 | LokyProcess-5 | lstm/concat fold 1 | done: accuracy 0.6584, best epoch 7, devtest 0.6639, devtest shuffled hypothesis 0.6079, hans 0.5038, 16.7 min

@@ -1,0 +1,12 @@
+job 29972649 task none on gcn17.local.snellius.surf.nl at 2026-12-01 22:50:38
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+no paraphrase sets: did paraphrase.job fail?
+/gpfs/home5/scur0071/nlp_project2/part1/smlp.py:68: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:249.)
+  indices = torch.tensor([x.row, x.col], dtype=torch.long)
+/gpfs/home5/scur0071/nlp_project2/part1/smlp.py:71: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(indices, values, size=x.shape).coalesce()
+p1/mlp overlap | snli: accuracy 0.5697
+p1/mlp overlap | devtest_overlap_distractor: accuracy 0.5576
+[2026-12-01T22:51:23.035] error: *** JOB 29972649 ON gcn17 CANCELLED AT 2026-12-01T22:51:23 DUE to SIGNAL Terminated ***

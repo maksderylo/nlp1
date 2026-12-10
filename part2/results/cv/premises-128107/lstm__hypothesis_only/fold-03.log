@@ -1,0 +1,11 @@
+2026-11-19 11:49:39 | LokyProcess-5 | lstm/hypothesis only fold 3 | start: 314,072 training pairs, 78,630 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "hypothesis", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.1}
+2026-11-19 11:49:41 | LokyProcess-5 | lstm/hypothesis only fold 3 | training on 282,654 pairs, early stopping on 31,418 held-out pairs, 1,208,835 trainable parameters, device cuda, seed 0
+2026-11-19 11:50:09 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  1 | train loss 0.9849 acc 0.5083 | held-out loss 0.9455 acc 0.5428 | 28s
+2026-11-19 11:50:39 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  2 | train loss 0.9484 acc 0.5390 | held-out loss 0.9321 acc 0.5529 | 30s
+2026-11-19 11:51:09 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  3 | train loss 0.9268 acc 0.5534 | held-out loss 0.9221 acc 0.5588 | 30s
+2026-11-19 11:51:39 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  4 | train loss 0.9066 acc 0.5671 | held-out loss 0.9251 acc 0.5587 | 30s
+2026-11-19 11:52:01 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  5 | train loss 0.8850 acc 0.5812 | held-out loss 0.9170 acc 0.5652 | 21s
+2026-11-19 11:52:15 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  6 | train loss 0.8609 acc 0.5970 | held-out loss 0.9234 acc 0.5646 | 14s
+2026-11-19 11:52:26 | LokyProcess-5 | lstm/hypothesis only fold 3 | epoch  7 | train loss 0.8366 acc 0.6084 | held-out loss 0.9417 acc 0.5610 | 11s
+2026-11-19 11:52:26 | LokyProcess-5 | lstm/hypothesis only fold 3 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.9170)
+2026-11-19 11:52:27 | LokyProcess-5 | lstm/hypothesis only fold 3 | done: accuracy 0.5666, best epoch 5, devtest 0.5532, devtest shuffled hypothesis 0.5097, hans 0.5090, 2.8 min

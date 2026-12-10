@@ -1,0 +1,54 @@
+job 29972985 task 1 on gcn23.local.snellius.surf.nl at 2026-12-01 22:58:06
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  43%|████▎     | 125/290 [00:00<00:00, 1222.21it/s]Loading weights:  86%|████████▌ | 248/290 [00:00<00:00, 983.72it/s] Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1036.26it/s]
+smollm2-360m | mc_minimal_0shot | tune: accuracy 0.3427 | 3s | 460 prompts/s
+smollm2-360m | mc_definitions_0shot | tune: accuracy 0.3427 | 4s | 400 prompts/s
+smollm2-360m | mc_guidelines_0shot | tune: accuracy 0.3567 | 3s | 520 prompts/s
+smollm2-360m | mc_tutorial_0shot | tune: accuracy 0.3220 | 3s | 509 prompts/s
+smollm2-360m | words_minimal_0shot | tune: accuracy 0.3307 | 1s | 1222 prompts/s
+smollm2-360m | words_definitions_0shot | tune: accuracy 0.3340 | 2s | 842 prompts/s
+smollm2-360m | words_guidelines_0shot | tune: accuracy 0.4040 | 2s | 927 prompts/s
+smollm2-360m | words_tutorial_0shot | tune: accuracy 0.3933 | 1s | 1133 prompts/s
+smollm2-360m | yesno_minimal_0shot | tune: accuracy 0.4187 | 1s | 1341 prompts/s
+smollm2-360m | yesno_definitions_0shot | tune: accuracy 0.3593 | 2s | 953 prompts/s
+smollm2-360m | yesno_guidelines_0shot | tune: accuracy 0.3793 | 1s | 1031 prompts/s
+smollm2-360m | yesno_tutorial_0shot | tune: accuracy 0.3367 | 1s | 1169 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | tune: accuracy 0.3940 | 3s | 512 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed1-shuffled-chat | tune: accuracy 0.3713 | 3s | 477 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed2-shuffled-chat | tune: accuracy 0.3527 | 3s | 459 prompts/s
+smollm2-360m | yesno_minimal_2shot-seed0-shuffled-chat | tune: accuracy 0.3380 | 5s | 309 prompts/s
+smollm2-360m | yesno_minimal_2shot-seed1-shuffled-chat | tune: accuracy 0.3807 | 5s | 320 prompts/s
+smollm2-360m | yesno_minimal_2shot-seed2-shuffled-chat | tune: accuracy 0.3633 | 4s | 340 prompts/s
+smollm2-360m | yesno_minimal_4shot-seed0-shuffled-chat | tune: accuracy 0.3287 | 9s | 169 prompts/s
+smollm2-360m | yesno_minimal_4shot-seed1-shuffled-chat | tune: accuracy 0.3540 | 9s | 164 prompts/s
+smollm2-360m | yesno_minimal_4shot-seed2-shuffled-chat | tune: accuracy 0.3733 | 10s | 154 prompts/s
+selected: 0-shot yesno_minimal_0shot, few-shot yesno_minimal_1shot-seed0-shuffled-chat
+smollm2-360m | yesno_minimal_0shot | cv0: accuracy 0.3960 | 1s | 1421 prompts/s
+smollm2-360m | yesno_minimal_0shot | cv1: accuracy 0.4165 | 1s | 1411 prompts/s
+smollm2-360m | yesno_minimal_0shot | cv2: accuracy 0.3950 | 1s | 1444 prompts/s
+smollm2-360m | yesno_minimal_0shot | cv3: accuracy 0.4090 | 1s | 1406 prompts/s
+smollm2-360m | yesno_minimal_0shot | cv4: accuracy 0.4175 | 1s | 1448 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest: accuracy 0.4179 | 2s | 1564 prompts/s
+smollm2-360m | yesno_minimal_0shot | test_matched: accuracy 0.4163 | 4s | 1600 prompts/s
+smollm2-360m | yesno_minimal_0shot | mismatched: accuracy 0.4359 | 6s | 1591 prompts/s
+smollm2-360m | yesno_minimal_0shot | snli: accuracy 0.3893 | 5s | 1955 prompts/s
+smollm2-360m | yesno_minimal_0shot | hans: accuracy 0.4982 | 3s | 2323 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_shuffled: accuracy 0.4054 | 2s | 1561 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_overlap_distractor: accuracy 0.3850 | 2s | 1496 prompts/s
+smollm2-360m | yesno_minimal_0shot | devtest_negation_distractor: accuracy 0.3547 | 2s | 1482 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | cv0: accuracy 0.3895 | 4s | 520 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | cv1: accuracy 0.3945 | 4s | 517 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | cv2: accuracy 0.3745 | 4s | 524 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | cv3: accuracy 0.3985 | 4s | 518 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | cv4: accuracy 0.3935 | 4s | 524 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest: accuracy 0.4111 | 6s | 535 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | test_matched: accuracy 0.4117 | 13s | 541 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | mismatched: accuracy 0.4106 | 18s | 545 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | snli: accuracy 0.3649 | 16s | 600 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | hans: accuracy 0.5052 | 9s | 636 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_shuffled: accuracy 0.3901 | 6s | 534 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_overlap_distractor: accuracy 0.3785 | 6s | 525 prompts/s
+smollm2-360m | yesno_minimal_1shot-seed0-shuffled-chat | devtest_negation_distractor: accuracy 0.3891 | 6s | 523 prompts/s

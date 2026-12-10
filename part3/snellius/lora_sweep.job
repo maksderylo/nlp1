@@ -1,0 +1,13 @@
+#!/bin/bash
+# LoRA sweep (part3/finetune.py SWEEP, list with `python -m part3.finetune --list`): 16 runs on fold 0, each scored
+# on the tuning set and cv0. Array task t trains runs t, t+4, t+8, t+12 (4 GPUs, ~4 runs each).
+#SBATCH --job-name=p3-lora-sweep
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=01:30:00
+#SBATCH --array=0-3
+#SBATCH --output=part3/results/slurm/%x-%A_%a.out
+source part3/snellius/common.sh
+t=$SLURM_ARRAY_TASK_ID
+python -m part3.finetune --sweep $t $((t + 4)) $((t + 8)) $((t + 12)) --device cuda

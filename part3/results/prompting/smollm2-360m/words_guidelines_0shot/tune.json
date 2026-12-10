@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "guidelines",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_guidelines_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nRead the premise, a short text about a situation or event. Assume the premise is true. If the hypothesis is definitely true, answer entailment; if it might be true, answer neutral; if it is definitely false, answer contradiction. Options: entailment, neutral, contradiction. Answer with one word only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.7405412197113037,
+      -0.2435547411441803,
+      -1.8863246440887451
+    ],
+    [
+      -0.13327324390411377,
+      -2.3425278663635254,
+      -3.551218032836914
+    ],
+    [
+      -0.36448734998703003,
+      -1.4218943119049072,
+      -2.7458951473236084
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "\u0120Ent",
+      "Ent",
+      "\u0120entail"
+    ],
+    [
+      "Ne",
+      "\u0120neutral",
+      "neutral",
+      "\u0120Neutral"
+    ],
+    [
+      "\u0120Cont",
+      "cont",
+      "Cont",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.6172895431518555,
+    "peak_memory_gb": 2.895012352,
+    "prompts": 1500,
+    "prompt_tokens": 187662,
+    "mean_prompt_tokens": 125.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.404
+}

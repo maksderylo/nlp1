@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "yesno",
+    "instruction": "minimal",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 2,
+    "demo_seed": 2,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "yesno_minimal_2shot-seed2-shuffled-chat",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nDoes the premise imply the hypothesis? Answer Yes, Maybe or No only.<|im_end|>\n<|im_start|>user\nPremise: Ca'daan met them at the mouth of the lowest mine.\nHypothesis: They met at the lowest mine to address the concerns about flooding.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: She looked him up and down.\nHypothesis: She examined him closely.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: For some people it's become a little too gentrified, but the port below still has something of a salty, working atmosphere.\nHypothesis: The working atmosphere is not very comfortable.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: well that's good though\nHypothesis: That is not half bad.\nAnswer:<|im_end|>\n<|im_start|>assistant\nMaybe<|im_end|>\n<|im_start|>user\nPremise: This one was tall and broad with a wide-bladed sword on his back.\nHypothesis: This had a wide-bladed sword on his back and was tall and broad.\nAnswer:<|im_end|>\n<|im_start|>assistant\nYes<|im_end|>\n<|im_start|>user\nPremise: and he'll be over there until July first setting up some kind of computers for them\nHypothesis: They can set up their own computers.\nAnswer:<|im_end|>\n<|im_start|>assistant\nNo<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -1.4546585083007812,
+      -1.5759557485580444,
+      -0.580336332321167
+    ],
+    [
+      -0.47966140508651733,
+      -1.787315845489502,
+      -1.543658971786499
+    ],
+    [
+      -0.8838792443275452,
+      -0.8801781535148621,
+      -1.7595984935760498
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "\u0120Yes",
+      "\u0120yes",
+      "yes",
+      "Yes"
+    ],
+    [
+      "\u0120maybe",
+      "\u0120Maybe",
+      "Maybe",
+      "maybe"
+    ],
+    [
+      "\u0120no",
+      "\u0120No",
+      "no",
+      "No"
+    ]
+  ],
+  "stats": {
+    "seconds": 4.409522771835327,
+    "peak_memory_gb": 2.875393536,
+    "prompts": 1500,
+    "prompt_tokens": 537162,
+    "mean_prompt_tokens": 358.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.36333333333333334
+}

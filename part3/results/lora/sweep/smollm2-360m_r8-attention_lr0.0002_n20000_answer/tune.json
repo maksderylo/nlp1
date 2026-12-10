@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "mc",
+    "instruction": "definitions",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "mc_definitions_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are an expert in natural language inference. Given a premise and a hypothesis, decide whether the hypothesis is entailed by the premise (it must be true if the premise is true), contradicts it (it cannot be true if the premise is true), or is neutral (it might or might not be true). Options: (A) entailment (B) neutral (C) contradiction. Answer with the letter only.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.0334455966949463,
+      -4.158160209655762,
+      -0.15843330323696136
+    ],
+    [
+      -0.4368278980255127,
+      -1.561811923980713,
+      -1.9368197917938232
+    ],
+    [
+      -0.2644084095954895,
+      -1.6392838954925537,
+      -3.2643673419952393
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "A",
+      "a",
+      "\u0120a",
+      "\u0120A"
+    ],
+    [
+      "B",
+      "b",
+      "\u0120b",
+      "\u0120B"
+    ],
+    [
+      "C",
+      "c",
+      "\u0120c",
+      "\u0120C"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.5611083507537842,
+    "peak_memory_gb": 2.886099968,
+    "prompts": 1500,
+    "prompt_tokens": 219162,
+    "mean_prompt_tokens": 146.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.792
+}

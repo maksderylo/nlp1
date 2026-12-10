@@ -1,0 +1,23 @@
+2026-11-19 11:45:35 | MainProcess  | run: systems ['p1/interaction mlp'], seeds [0, 1, 2], premises 128,107, device cpu, n_jobs 6, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-114535-29457476.log
+2026-11-19 11:45:35 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": null, "mps": false, "torch_threads": 16, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:45:41 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:46:13 | MainProcess  | === p1/interaction mlp: 392,702 pairs, folds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] (0 already done), n_jobs 6
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  0 | accuracy 0.6278 | best epoch 3 | 9.6 min | devtest 0.6334, devtest shuffled hypothesis 0.6334, hans 0.5054
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  1 | accuracy 0.6308 | best epoch 3 | 9.4 min | devtest 0.6385, devtest shuffled hypothesis 0.6385, hans 0.5024
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  2 | accuracy 0.6291 | best epoch 3 | 9.6 min | devtest 0.6388, devtest shuffled hypothesis 0.6388, hans 0.5029
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  3 | accuracy 0.6311 | best epoch 3 | 7.8 min | devtest 0.6266, devtest shuffled hypothesis 0.6266, hans 0.5044
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  4 | accuracy 0.6324 | best epoch 3 | 9.7 min | devtest 0.6323, devtest shuffled hypothesis 0.6323, hans 0.5045
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  5 | accuracy 0.6309 | best epoch 3 | 7.8 min | devtest 0.6290, devtest shuffled hypothesis 0.6290, hans 0.5050
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  6 | accuracy 0.6288 | best epoch 3 | 7.1 min | devtest 0.6361, devtest shuffled hypothesis 0.6361, hans 0.5041
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  7 | accuracy 0.6322 | best epoch 3 | 9.2 min | devtest 0.6259, devtest shuffled hypothesis 0.6259, hans 0.5051
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  8 | accuracy 0.6301 | best epoch 3 | 9.2 min | devtest 0.6405, devtest shuffled hypothesis 0.6405, hans 0.5064
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold  9 | accuracy 0.6296 | best epoch 3 | 9.6 min | devtest 0.6330, devtest shuffled hypothesis 0.6330, hans 0.5031
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold 10 | accuracy 0.6302 | best epoch 3 | 7.2 min | devtest 0.6412, devtest shuffled hypothesis 0.6412, hans 0.5035
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold 11 | accuracy 0.6306 | best epoch 3 | 9.5 min | devtest 0.6439, devtest shuffled hypothesis 0.6439, hans 0.5043
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold 12 | accuracy 0.6316 | best epoch 3 | 6.2 min | devtest 0.6361, devtest shuffled hypothesis 0.6361, hans 0.5063
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold 13 | accuracy 0.6264 | best epoch 3 | 5.7 min | devtest 0.6340, devtest shuffled hypothesis 0.6340, hans 0.5037
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | fold 14 | accuracy 0.6324 | best epoch 3 | 5.6 min | devtest 0.6330, devtest shuffled hypothesis 0.6330, hans 0.5030
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp | mean accuracy 0.6303 (std 0.0017) over 15 folds
+2026-11-19 12:09:03 | MainProcess  | p1/interaction mlp: finished in 23.4 min
+2026-11-19 12:09:03 | MainProcess  | run finished in 23.4 min

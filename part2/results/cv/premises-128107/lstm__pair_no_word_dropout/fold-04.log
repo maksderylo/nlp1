@@ -1,0 +1,11 @@
+2026-11-19 11:54:56 | LokyProcess-3 | lstm/pair no word dropout fold 4 | start: 314,120 training pairs, 78,582 validation pairs, config {"kind": "neural", "embeddings": "glove-840b-300d", "mode": "pair", "encoder": "lstm", "pooling": "max", "freeze": true, "random_init": false, "statistics": false, "hidden_sizes": [128], "dropout": 0.1, "learning_rate": 0.002, "weight_decay": 0.0001, "batch_size": 256, "max_epochs": 20, "patience": 2, "max_len": 128, "seed": 0, "bidirectional": true, "hidden_size": 256, "num_layers": 1, "word_dropout": 0.0}
+2026-11-19 11:54:58 | LokyProcess-3 | lstm/pair no word dropout fold 4 | training on 282,742 pairs, early stopping on 31,378 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:57:01 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  1 | train loss 0.8084 acc 0.6388 | held-out loss 0.7399 acc 0.6828 | 123s
+2026-11-19 11:59:03 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  2 | train loss 0.7173 acc 0.6920 | held-out loss 0.7119 acc 0.6953 | 122s
+2026-11-19 12:01:05 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  3 | train loss 0.6694 acc 0.7161 | held-out loss 0.6995 acc 0.7040 | 122s
+2026-11-19 12:03:07 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  4 | train loss 0.6285 acc 0.7361 | held-out loss 0.6852 acc 0.7082 | 122s
+2026-11-19 12:04:43 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  5 | train loss 0.5861 acc 0.7564 | held-out loss 0.6847 acc 0.7166 | 96s
+2026-11-19 12:05:41 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  6 | train loss 0.5440 acc 0.7761 | held-out loss 0.6889 acc 0.7126 | 57s
+2026-11-19 12:06:11 | LokyProcess-3 | lstm/pair no word dropout fold 4 | epoch  7 | train loss 0.5062 acc 0.7915 | held-out loss 0.7150 acc 0.7118 | 30s
+2026-11-19 12:06:11 | LokyProcess-3 | lstm/pair no word dropout fold 4 | stopped after 7 epochs, keeping epoch 5 (held-out loss 0.6847)
+2026-11-19 12:06:12 | LokyProcess-3 | lstm/pair no word dropout fold 4 | done: accuracy 0.7164, best epoch 5, devtest 0.7200, devtest shuffled hypothesis 0.6701, hans 0.5052, 11.3 min

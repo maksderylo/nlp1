@@ -1,0 +1,82 @@
+{
+  "model": "smollm2-360m",
+  "model_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "set": "tune",
+  "prompt": {
+    "framing": "words",
+    "instruction": "tutorial",
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "k": 0,
+    "demo_seed": 0,
+    "demo_order": "shuffled",
+    "demo_format": "chat"
+  },
+  "prompt_name": "words_tutorial_0shot",
+  "decoding": {
+    "mode": "score",
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "cot": false,
+    "max_new_tokens": 8
+  },
+  "example_prompt": "<|im_start|>system\nYou are a bot that predicts the relation between a premise and a hypothesis. The options are: entailment, neutral, contradiction. Just respond with the name of the relation.<|im_end|>\n<|im_start|>user\nPremise: exactly so they got rid of that tax in a hurry\nHypothesis: They got rid of that tax fast.\nAnswer:<|im_end|>\n<|im_start|>assistant\n",
+  "environment": {
+    "python": "3.14.10",
+    "torch": "2.15.0+cu132",
+    "transformers": "5.25.0",
+    "cuda": "NVIDIA A100-SXM4-40GB",
+    "peft": "0.22.0"
+  },
+  "content_free_logprobs": [
+    [
+      -2.852761745452881,
+      -0.43746426701545715,
+      -1.2152239084243774
+    ],
+    [
+      -0.41793155670166016,
+      -1.8624967336654663,
+      -1.680353045463562
+    ],
+    [
+      -0.4000849723815918,
+      -1.8860641717910767,
+      -1.725582480430603
+    ]
+  ],
+  "answer_tokens": [
+    [
+      "ent",
+      "\u0120Ent",
+      "Ent",
+      "\u0120entail"
+    ],
+    [
+      "Ne",
+      "\u0120neutral",
+      "neutral",
+      "\u0120Neutral"
+    ],
+    [
+      "\u0120Cont",
+      "cont",
+      "Cont",
+      "\u0120contradiction"
+    ]
+  ],
+  "stats": {
+    "seconds": 1.3234124183654785,
+    "peak_memory_gb": 2.867270144,
+    "prompts": 1500,
+    "prompt_tokens": 145662,
+    "mean_prompt_tokens": 97.108,
+    "second_passes": 0
+  },
+  "accuracy": 0.3933333333333333
+}

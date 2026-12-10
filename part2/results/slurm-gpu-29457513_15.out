@@ -1,0 +1,15 @@
+NVIDIA A100-SXM4-40GB, 40960 MiB
+2026-11-19 11:54:30 | MainProcess  | run: systems ['lstm/pair + statistics'], seeds [0], premises 128,107, device cuda, n_jobs 5, final False, log /gpfs/home5/scur0071/nlp_project2/part2/results/logs/run-20261119-115430-29457513.log
+2026-11-19 11:54:30 | MainProcess  | environment: {"python": "3.14.10", "torch": "2.15.0+cu132", "numpy": "2.5.5", "sklearn": "1.9.1", "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.34", "processor": "x86_64", "cuda": "NVIDIA A100-SXM4-40GB", "mps": false, "torch_threads": 18, "git_commit": "c620289", "git_dirty": true}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 11:54:36 | MainProcess  | data: 392,702 training pairs from 128,107 premises
+2026-11-19 11:54:47 | MainProcess  | lstm/pair + statistics: device cuda, embeddings glove-840b-300d
+2026-11-19 11:54:47 | MainProcess  | === lstm/pair + statistics: 392,702 pairs, folds [0, 1, 2, 3, 4] (0 already done), n_jobs 5
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | fold  0 | accuracy 0.7108 | best epoch 6 | 15.4 min | devtest 0.7173, devtest shuffled hypothesis 0.6735, hans 0.5038
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | fold  1 | accuracy 0.7116 | best epoch 7 | 16.5 min | devtest 0.7183, devtest shuffled hypothesis 0.6701, hans 0.5053
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | fold  2 | accuracy 0.7071 | best epoch 6 | 15.7 min | devtest 0.7088, devtest shuffled hypothesis 0.6809, hans 0.5058
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | fold  3 | accuracy 0.7089 | best epoch 5 | 14.4 min | devtest 0.7221, devtest shuffled hypothesis 0.6888, hans 0.5030
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | fold  4 | accuracy 0.7130 | best epoch 6 | 15.6 min | devtest 0.7132, devtest shuffled hypothesis 0.6779, hans 0.5013
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics | mean accuracy 0.7103 (std 0.0021) over 5 folds
+2026-11-19 12:11:52 | MainProcess  | lstm/pair + statistics: finished in 17.3 min
+2026-11-19 12:11:52 | MainProcess  | run finished in 17.3 min

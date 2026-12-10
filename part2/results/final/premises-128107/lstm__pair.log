@@ -1,0 +1,12 @@
+2026-11-19 11:57:09 | MainProcess  | lstm/pair: device cuda, embeddings glove-840b-300d
+2026-11-19 11:57:11 | MainProcess  | lstm/pair final | training on 353,489 pairs, early stopping on 39,213 held-out pairs, 1,405,443 trainable parameters, device cuda, seed 0
+2026-11-19 11:57:48 | MainProcess  | lstm/pair final | epoch  1 | train loss 0.8556 acc 0.6095 | held-out loss 0.7436 acc 0.6777 | 37s
+2026-11-19 11:58:24 | MainProcess  | lstm/pair final | epoch  2 | train loss 0.7847 acc 0.6548 | held-out loss 0.6993 acc 0.7034 | 36s
+2026-11-19 11:59:00 | MainProcess  | lstm/pair final | epoch  3 | train loss 0.7513 acc 0.6732 | held-out loss 0.6810 acc 0.7096 | 36s
+2026-11-19 11:59:36 | MainProcess  | lstm/pair final | epoch  4 | train loss 0.7280 acc 0.6851 | held-out loss 0.6763 acc 0.7157 | 36s
+2026-11-19 12:00:12 | MainProcess  | lstm/pair final | epoch  5 | train loss 0.7059 acc 0.6959 | held-out loss 0.6716 acc 0.7184 | 36s
+2026-11-19 12:00:49 | MainProcess  | lstm/pair final | epoch  6 | train loss 0.6845 acc 0.7075 | held-out loss 0.6687 acc 0.7214 | 36s
+2026-11-19 12:01:25 | MainProcess  | lstm/pair final | epoch  7 | train loss 0.6673 acc 0.7170 | held-out loss 0.6707 acc 0.7190 | 36s
+2026-11-19 12:02:01 | MainProcess  | lstm/pair final | epoch  8 | train loss 0.6483 acc 0.7253 | held-out loss 0.6757 acc 0.7175 | 36s
+2026-11-19 12:02:01 | MainProcess  | lstm/pair final | stopped after 8 epochs, keeping epoch 6 (held-out loss 0.6687)
+2026-11-19 12:02:02 | MainProcess  | lstm/pair final: test matched 0.7087, dev mismatched 0.7174, devtest 0.7214, devtest shuffled hypothesis 0.6779, hans 0.5049

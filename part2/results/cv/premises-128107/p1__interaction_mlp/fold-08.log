@@ -1,0 +1,8 @@
+2026-11-19 11:55:46 | LokyProcess-3 | p1/interaction mlp fold 8 | start: 314,167 training pairs, 78,535 validation pairs, config {"kind": "project1", "model": "interaction", "representation": "bag-of-words"}
+2026-11-19 11:55:46 | LokyProcess-3 | p1/interaction mlp fold 8 | training NeuralClassifier (project 1 code) on 314,167 pairs x 20,000 sparse features
+2026-11-19 12:04:57 | LokyProcess-3 | p1/interaction mlp fold 8 | epoch  1 | train {"loss": 0.9542370466357062, "accuracy": 0.5424953769018347} | held out {"loss": 0.8772137253750217, "accuracy": 0.6003891795329845}
+2026-11-19 12:04:57 | LokyProcess-3 | p1/interaction mlp fold 8 | epoch  2 | train {"loss": 0.8171227545960167, "accuracy": 0.6380335125999314} | held out {"loss": 0.8441630377671511, "accuracy": 0.615988260814087}
+2026-11-19 12:04:57 | LokyProcess-3 | p1/interaction mlp fold 8 | epoch  3 | train {"loss": 0.7179544022155895, "accuracy": 0.6943628256941718} | held out {"loss": 0.8405437588585234, "accuracy": 0.6239313512823784}
+2026-11-19 12:04:57 | LokyProcess-3 | p1/interaction mlp fold 8 | epoch  4 | train {"loss": 0.6275018993998589, "accuracy": 0.7436558364183453} | held out {"loss": 0.8634924621352039, "accuracy": 0.6271851473778232}
+2026-11-19 12:04:57 | LokyProcess-3 | p1/interaction mlp fold 8 | epoch  5 | train {"loss": 0.5423924208555254, "accuracy": 0.7847315774399881} | held out {"loss": 0.9156109392985224, "accuracy": 0.6238994513206584}
+2026-11-19 12:04:59 | LokyProcess-3 | p1/interaction mlp fold 8 | done: accuracy 0.6301, best epoch 3, devtest 0.6405, devtest shuffled hypothesis 0.6405, hans 0.5064, 9.2 min

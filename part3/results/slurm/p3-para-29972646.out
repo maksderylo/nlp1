@@ -1,0 +1,21 @@
+job 29972646 task none on gcn25.local.snellius.surf.nl at 2026-12-01 22:49:32
+NVIDIA A100-SXM4-40GB, 40960 MiB
+fatal: not a git repository (or any parent up to mount point /gpfs)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/gpfs/home5/scur0071/nlp_3/part3/paraphrase.py", line 179, in <module>
+    main()
+    ~~~~^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/paraphrase.py", line 175, in main
+    run(args.methods, args.sides, args.device or llm.default_device())
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/home5/scur0071/nlp_3/part3/paraphrase.py", line 147, in run
+    paraphrases, pivot = backtranslate(items, device)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/scur0071/envs/nlp1-2026/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in inference_mode
+    return func(*args, **kwargs)
+  File "/gpfs/home5/scur0071/nlp_3/part3/paraphrase.py", line 51, in backtranslate
+    from transformers import MarianMTModel, MarianTokenizer
+ModuleNotFoundError: No module named 'transformers'
