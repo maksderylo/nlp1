@@ -1,0 +1,48 @@
+#!/bin/bash
+# basal on every evaluation set, one model per array task (part4/run_basal.py):
+#     0 = basal-3.0-mini (4.5B), 1 = basal-3.0-max (11B)
+#     optional: 2 = basal-omni-pico, 3 = basal-2.0-mini, both already run on the laptop (engine 2.8.1); here they are
+#     re-run with engine 3.0.3 into <model>-a100/, so the laptop answers are not reused: sbatch --array=2-3 ...
+# The task starts its own basal-serve on the node's GPU, waits until it is ready, scores the sets and stops the server.
+# Finished pairs are kept (raw/*.jsonl): resubmit the same index if a task hits the time limit.
+# Submit from the repository root, after part4/snellius/setup.sh:   sbatch part4/snellius/basal.job
+#SBATCH --job-name=p4-basal
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=03:00:00
+#SBATCH --array=0-1
+#SBATCH --output=part4/results/slurm/%x-%A_%a.out
+set -euo pipefail
+BASAL_VENV="${BASAL_VENV:-$HOME/envs/basal}"
+source "$BASAL_VENV/bin/activate"
+export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}" HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+echo "job ${SLURM_JOB_ID:-local} task ${SLURM_ARRAY_TASK_ID:-0} on $(hostname) at $(date '+%F %T')"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader || true
+
+TASK=${SLURM_ARRAY_TASK_ID:-0}
+MODELS=(basal-3.0-mini basal-3.0-max basal-omni-pico basal-2.0-mini)
+MODEL=${MODELS[$TASK]}
+NAME=$MODEL
+[ "$TASK" -ge 2 ] && NAME="$MODEL-a100"
+# basal-3.0 reads its prompt two-way and needs the LlamaGraph engine (its model card's serving line)
+case $MODEL in
+  basal-3.0-*) SERVE_ARGS=(--mode fast --llama-graph on --template-prefix off) ;;
+  *)           SERVE_ARGS=(--mode fast) ;;
+esac
+PORT=$((8000 + TASK))
+mkdir -p part4/logs
+basal-serve --model "Remek/$MODEL" "${SERVE_ARGS[@]}" --deterministic --port "$PORT" > "part4/logs/serve-$NAME-${SLURM_JOB_ID:-local}.log" 2>&1 &
+SERVER=$!
+trap 'kill $SERVER 2>/dev/null || true' EXIT
+until curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; do
+  kill -0 $SERVER 2>/dev/null || { echo "server died:"; tail -30 "part4/logs/serve-$NAME-${SLURM_JOB_ID:-local}.log"; exit 1; }
+  sleep 5
+done
+echo "server ready at $(date '+%T')"
+URL="http://127.0.0.1:$PORT/v1/systemone"
+# 1. tune, 2. every set with the three instruction variants, 3. the option orders of the tune winner
+python -m part4.run_basal --name "$NAME" --sets tune --url "$URL" --concurrency 32       # chooses the wording
+python -m part4.run_basal --name "$NAME" --sets all --url "$URL" --concurrency 32
+python -m part4.run_basal --name "$NAME" --sets devtest test_matched --orders --url "$URL" --concurrency 32
+echo "done at $(date '+%F %T')"

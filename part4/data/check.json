@@ -1,0 +1,54 @@
+{
+  "cv0": {
+    "pairs": 2000,
+    "matches part 3": true
+  },
+  "cv1": {
+    "pairs": 2000,
+    "matches part 3": true
+  },
+  "cv2": {
+    "pairs": 2000,
+    "matches part 3": true
+  },
+  "cv3": {
+    "pairs": 2000,
+    "matches part 3": true
+  },
+  "cv4": {
+    "pairs": 2000,
+    "matches part 3": true
+  },
+  "tune": {
+    "pairs": 1500,
+    "matches part 3": true
+  },
+  "devtest": {
+    "pairs": 2943,
+    "matches part 3": true
+  },
+  "test_matched": {
+    "pairs": 6872,
+    "matches part 3": true
+  },
+  "mismatched": {
+    "pairs": 9832,
+    "matches part 3": true
+  },
+  "snli": {
+    "pairs": 9824,
+    "matches part 3": true
+  },
+  "hans": {
+    "pairs": 6000,
+    "matches part 3": true
+  },
+  "devtest_overlap_distractor": {
+    "pairs": 2943,
+    "matches part 3": true
+  },
+  "devtest_negation_distractor": {
+    "pairs": 2943,
+    "matches part 3": true
+  }
+}

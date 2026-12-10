@@ -1,0 +1,5 @@
+tune: 1500 pairs, 3 questions each
+  500/1500  4.7 pairs/s  ~3.5 min left
+  1000/1500  4.8 pairs/s  ~1.8 min left
+  1500/1500  4.8 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.7373, 'definitions': 0.7567, 'guidelines': 0.586}

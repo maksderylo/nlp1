@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "name": "basal-omni-pico",
+      "release_date": "2026-11-15",
+      "description": "basal typed-decision model (choice / noul / score / act / multi / tool), Polish and English",
+      "mode": "eager",
+      "early_exit": [],
+      "temperature_per_prim": {
+        "choice": 1.1063695328888332,
+        "noul": 1.564642798407774,
+        "score": 1.7562521603732995
+      },
+      "temperature_per_bucket": {
+        "choice": {
+          "2-10": 1.1063695328888332,
+          "11-26": 1.1224620483093728,
+          "27-255": 0.9715319411536057
+        }
+      },
+      "prompt_format": 2,
+      "orders": 1,
+      "certified": {
+        "0.01": {
+          "choice": 0.9636020579279273
+        },
+        "0.05": {
+          "choice": 0.7677525998950201,
+          "noul": 0.9310446322342242
+        }
+      },
+      "context": {
+        "limit": 262144,
+        "overflow": "truncate",
+        "truncate_head": 0.3333333333333333
+      },
+      "revision": "f598459767ba6c7a1a911ba839011fe49f10957f",
+      "model_files": "87f016c1b20acd20"
+    }
+  ]
+}

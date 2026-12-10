@@ -1,0 +1,8 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files:  10%|█         | 1/10 [00:00<00:03,  2.57it/s]Fetching 10 files:  90%|█████████ | 9/10 [00:00<00:00, 13.18it/s]Fetching 10 files: 100%|██████████| 10/10 [00:01<00:00,  5.33it/s]
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  85%|████████▍ | 11/13 [00:00<00:00, 30.50it/s]Fetching 13 files:  92%|█████████▏| 12/13 [00:18<00:00, 30.50it/s]Fetching 13 files: 100%|██████████| 13/13 [00:55<00:00,  5.70s/it]Fetching 13 files: 100%|██████████| 13/13 [00:55<00:00,  4.26s/it]
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8004.06it/s]
+basal: model Remek/basal-omni-pico mode eager ready in 60s on port 8000
+/home/mderylo/Documents/School/nlp1/part4/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.

@@ -1,0 +1,71 @@
+#!/bin/bash
+# Fine-tune a basal model on MNLI with LoRA (basal-finetune), matched to part 3's recipe, one fold per array task:
+#   train on ~50,000 pairs of fold k's training part (part4/finetune_data.py; ~5,600 more held out by premise),
+#   recalibrate on the held-out pairs (basal-calibrate), then score cv{k} and every evaluation set (part4/run_basal.py).
+# The adapter: LoRA rank 32 (alpha 64), 1 epoch, batch 16, lr 2e-4, as part 3's final LoRA; basal-finetune puts it on
+# every linear layer of the decoder (part 3: attention only) and shows each pair in one of two option orders.
+#
+# Submit from the repository root, after part4/snellius/setup.sh and `python -m part4.finetune_data`:
+#     sbatch --array=0 --time=00:30:00 --export=ALL,SMOKE=1 part4/snellius/finetune.job   # first: 600 pairs, 200 scored
+#     sbatch part4/snellius/finetune.job                                   # basal-omni-pico, folds 0-4
+#     sbatch --export=ALL,BASE=basal-2.0-mini part4/snellius/finetune.job
+#     sbatch --export=ALL,BASE=basal-3.0-mini --time=04:00:00 part4/snellius/finetune.job   # 4.5B
+#SBATCH --job-name=p4-ft
+#SBATCH --partition=gpu_a100
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=18
+#SBATCH --time=02:00:00
+#SBATCH --array=0-4
+#SBATCH --output=part4/results/slurm/%x-%A_%a.out
+set -euo pipefail
+BASAL_VENV="${BASAL_VENV:-$HOME/envs/basal}"
+source "$BASAL_VENV/bin/activate"
+export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}" HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false PYTHONUNBUFFERED=1
+echo "job ${SLURM_JOB_ID:-local} task ${SLURM_ARRAY_TASK_ID:-0} on $(hostname) at $(date '+%F %T')"
+nvidia-smi --query-gpu=name,memory.total --format=csv,noheader || true
+
+FOLD=${SLURM_ARRAY_TASK_ID:-0}
+BASE=${BASE:-basal-omni-pico}
+VARIANT=${VARIANT:-definitions}
+NAME="$BASE-lora/fold-$FOLD"
+MODEL_DIR="part4/models/$BASE-lora/fold-$FOLD"
+EXTRA=()
+case $BASE in basal-3.0-*|basal-2.0-4.5B|basal-2.0-max) EXTRA=(--grad-checkpointing) ;; esac
+TRAIN="part4/data/finetune/fold-$FOLD.jsonl"
+test -f "$TRAIN" || python -m part4.finetune_data --variant "$VARIANT" --folds "$FOLD"
+SETS=("cv$FOLD" devtest test_matched mismatched snli hans devtest_overlap_distractor devtest_negation_distractor)
+LIMIT=()
+if [ "${SMOKE:-0}" = 1 ]; then   # does the whole chain run for this base model? ~10 minutes
+  head -n 600 "$TRAIN" > "part4/data/finetune/smoke-$FOLD.jsonl"
+  TRAIN="part4/data/finetune/smoke-$FOLD.jsonl"
+  NAME="$BASE-lora-smoke/fold-$FOLD"; MODEL_DIR="part4/models/$BASE-lora-smoke/fold-$FOLD"
+  SETS=(devtest); LIMIT=(--limit 200)
+fi
+
+# 1. train (skipped when the merged model is already there)
+if [ ! -f "$MODEL_DIR/finetune.json" ]; then
+  basal-finetune "$TRAIN" --model "Remek/$BASE" --out "$MODEL_DIR" --holdout 0.1 \
+      --epochs 1 --batch 16 --lr 2e-4 --rank 32 --alpha 64 --seed 0 --device cuda "${EXTRA[@]}"
+fi
+# 2. recalibrate on the held-out premises (the shipped calibration no longer applies after training)
+test -f "$MODEL_DIR/CALIBRATION.json.done" || {
+  basal-calibrate "$MODEL_DIR/heldout.jsonl" --model "$MODEL_DIR" --mode eager --out "$MODEL_DIR/CALIBRATION.json"
+  touch "$MODEL_DIR/CALIBRATION.json.done"; }
+# 3. serve the adapted model and score the sets (as basal.job)
+case $BASE in
+  basal-3.0-*) SERVE_ARGS=(--mode fast --llama-graph on --template-prefix off) ;;
+  *)           SERVE_ARGS=(--mode fast) ;;
+esac
+PORT=$((8100 + FOLD))
+mkdir -p part4/logs
+basal-serve --model "$MODEL_DIR" "${SERVE_ARGS[@]}" --calibration "$MODEL_DIR/CALIBRATION.json" --deterministic \
+    --port "$PORT" > "part4/logs/serve-$BASE-lora-$FOLD.log" 2>&1 &
+SERVER=$!
+trap 'kill $SERVER 2>/dev/null || true' EXIT
+until curl -sf "http://127.0.0.1:$PORT/v1/models" >/dev/null; do
+  kill -0 $SERVER 2>/dev/null || { echo "server died:"; tail -30 "part4/logs/serve-$BASE-lora-$FOLD.log"; exit 1; }
+  sleep 5
+done
+python -m part4.run_basal --name "$NAME" --variants "$VARIANT" --url "http://127.0.0.1:$PORT/v1/systemone" \
+    --concurrency 32 --sets "${SETS[@]}" "${LIMIT[@]}"
+echo "done at $(date '+%F %T')"

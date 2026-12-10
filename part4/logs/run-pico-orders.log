@@ -1,0 +1,8 @@
+option orders of: definitions
+devtest: 2943 pairs, 6 questions each
+  500/2943  3.1 pairs/s  ~13.0 min left
+  1000/2943  3.1 pairs/s  ~10.3 min left
+  1500/2943  3.1 pairs/s  ~7.7 min left
+  2000/2943  3.1 pairs/s  ~5.0 min left
+  2500/2943  3.1 pairs/s  ~2.3 min left
+  accuracy: {'definitions': 0.8012, 'definitions_order-ECN': 0.8005, 'definitions_order-NEC': 0.7975, 'definitions_order-NCE': 0.8012, 'definitions_order-CEN': 0.7951, 'definitions_order-CNE': 0.8019}
