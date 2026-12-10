@@ -59,10 +59,10 @@ def _p1_bars(probs, is_correct):
         out.append(f'<line x1="{bar_x}" y1="{y+11}" x2="{bar_x+w:.1f}" y2="{y+11}" stroke="{col}" stroke-width="7"/>')
 
     if is_correct:
-        verdict = f'Non-entailment ({non_ent*100:.1f}%) — correct'
+        verdict = f'Non-entailment ({non_ent*100:.1f}%): correct'
         vcol = RIGHT
     else:
-        verdict = f'Entailment ({ent*100:.1f}%) — wrong'
+        verdict = f'Entailment ({ent*100:.1f}%): wrong'
         vcol = WRONG
     out.append(f'<text x="575" y="218" class="verdict" fill="{vcol}">{verdict}</text>')
     return "\n  ".join(out)
@@ -203,7 +203,7 @@ def build_p1_svgs(probs, out_dir):
 
     # Stage 4: System One (basal)
     s4 = f"""
-  <text x="18" y="36" class="sec-head" fill="{RIGHT}">4. System One decision model — basal-omni-pico (0.8B, 0-shot)</text>
+  <text x="18" y="36" class="sec-head" fill="{RIGHT}">4. System One decision model: basal-omni-pico (0.8B, 0-shot)</text>
   <rect x="18" y="56" width="212" height="128" fill="none" stroke="{RIGHT}" stroke-width="1.1"/>
   <text x="28" y="75" class="mono">state: &#123;</text>
   <text x="40" y="91" class="mono-m">premise: "The managers..."</text>
@@ -225,7 +225,7 @@ def build_p1_svgs(probs, out_dir):
   <text x="479" y="115" text-anchor="middle" class="mono" fill="{RIGHT}">calibrated</text>
   <text x="479" y="133" text-anchor="middle" class="mono" fill="{RIGHT}">choice probs</text>
 
-  <text x="18" y="218" class="note" fill="{RIGHT}">No MNLI fine-tuning, no text generation — rejects the substring trap zero-shot.</text>
+  <text x="18" y="218" class="note" fill="{RIGHT}">No MNLI fine-tuning, no text generation; rejects the substring trap zero-shot.</text>
   {_p1_bars(probs['p4'], True)}"""
 
     paths = []

@@ -137,7 +137,7 @@ def plot_hook_progression(by_label, basal_systems, out_path):
     ax.set_xlim(42, 92)
     ax.set_ylim(-0.65, n - 0.25)
     ax.set_xlabel("Accuracy (%)")
-    ax.set_title("In-domain accuracy climbs, shortcuts persist — until basal closes the gap",
+    ax.set_title("In-domain accuracy climbs, shortcuts persist, until basal closes the gap",
                  loc="left", pad=28, fontsize=11)
 
     handles = [
@@ -187,7 +187,7 @@ def plot_all_benchmarks(previous, basal_systems, out_path):
 
     ax.axvline(50.0, color="#94A3B8", lw=0.9, ls=":", zorder=1)
     ax.set_xlim(32, 92)
-    ax.set_xlabel("Accuracy (%)  —  dotted line: chance on HANS (50%)")
+    ax.set_xlabel("Accuracy (%) (dotted line: chance on HANS, 50%)")
     ax.set_title("Decision models (basal) vs. Projects 1–3 on the exact same pairs", loc="left", pad=10)
 
     handles = [Line2D([], [], marker=markers[c], color=colors[c], ls="", ms=6.8, label=c) for c in cols]
@@ -420,14 +420,12 @@ def main():
     p1 = args.out / "hook_progression.png"
     p2 = args.out / "results_all_benchmarks.png"
     p3 = args.out / "calibration_and_coverage.png"
-    p4 = args.out / "architecture_evolution.png"
 
     plot_hook_progression(by_label, basal_systems, p1)
     plot_all_benchmarks(previous, basal_systems, p2)
     plot_calibration(by_label, basal_systems, p3)
-    plot_architecture_evolution(by_label, basal_systems, p4)
     print("Written:")
-    for p in (p1, p2, p3, p4):
+    for p in (p1, p2, p3):
         print(" ", p)
 
 
