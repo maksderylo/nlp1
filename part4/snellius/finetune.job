@@ -4,17 +4,19 @@
 #   recalibrate on the held-out pairs (basal-calibrate), then score cv{k} and every evaluation set (part4/run_basal.py).
 # The adapter: LoRA rank 32 (alpha 64), 1 epoch, batch 16, lr 2e-4, as part 3's final LoRA; basal-finetune puts it on
 # every linear layer of the decoder (part 3: attention only) and shows each pair in one of two option orders.
+# basal-finetune runs one example at a time (gradients accumulated to the batch): pico took 3.6 s per step of 16 on an
+# A100 in the smoke test, so ~3.1 h for 50,000 pairs. No checkpoints: a fold that hits the time limit starts over.
 #
 # Submit from the repository root, after part4/snellius/setup.sh and `python -m part4.finetune_data`:
 #     sbatch --array=0 --time=00:30:00 --export=ALL,SMOKE=1 part4/snellius/finetune.job   # first: 600 pairs, 200 scored
 #     sbatch part4/snellius/finetune.job                                   # basal-omni-pico, folds 0-4
 #     sbatch --export=ALL,BASE=basal-2.0-mini part4/snellius/finetune.job
-#     sbatch --export=ALL,BASE=basal-3.0-mini --time=04:00:00 part4/snellius/finetune.job   # 4.5B
+#     sbatch --export=ALL,BASE=basal-3.0-mini --time=12:00:00 part4/snellius/finetune.job   # 4.5B
 #SBATCH --job-name=p4-ft
 #SBATCH --partition=gpu_a100
 #SBATCH --gpus=1
 #SBATCH --cpus-per-task=18
-#SBATCH --time=02:00:00
+#SBATCH --time=04:30:00
 #SBATCH --array=0-4
 #SBATCH --output=part4/results/slurm/%x-%A_%a.out
 set -euo pipefail
