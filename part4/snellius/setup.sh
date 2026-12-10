@@ -7,10 +7,17 @@
 set -euo pipefail
 BASAL_VENV="${BASAL_VENV:-$HOME/envs/basal}"
 export HF_HOME="${HF_HOME:-$HOME/.cache/huggingface}"
+# uv's own Python, not the system one: Triton (--mode fast, basal-omni-pico's kernels, LoRA training) compiles a C
+# launcher against Python.h at first start, and Snellius has no headers for /usr/bin/python3.12 (python3.12-devel)
 if [ ! -x "$BASAL_VENV/bin/python" ]; then
-  if command -v uv >/dev/null; then uv venv --python 3.12 "$BASAL_VENV"; else python3 -m venv "$BASAL_VENV"; fi
+  if command -v uv >/dev/null; then uv venv --python 3.12 --python-preference only-managed "$BASAL_VENV"
+  else python3 -m venv "$BASAL_VENV"; fi
 fi
 PY="$BASAL_VENV/bin/python"
+"$PY" -c "import os, sysconfig; raise SystemExit(not os.path.exists(os.path.join(sysconfig.get_paths()['include'], 'Python.h')))" || {
+  echo "ERROR: $BASAL_VENV uses a Python without its C headers (Python.h), which Triton needs."
+  echo "Remove it and run this script again: rm -rf $BASAL_VENV && bash part4/snellius/setup.sh"
+  exit 1; }
 # docs/INSTALL.md of v3.0.3: torch 2.11 for CUDA 12.8 first, then the engine. From 3.0 the package is basal-engine
 # (import and commands stay `basal`); the PyPI project called "basal" is someone else's, never install it.
 # finetune: peft for basal-finetune; flash-linear-attention: basal-omni-pico's Gated DeltaNet layers in --mode fast
