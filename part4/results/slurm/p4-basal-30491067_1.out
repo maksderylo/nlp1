@@ -1,0 +1,156 @@
+job 30491067 task 1 on gcn27.local.snellius.surf.nl at 2026-12-10 20:34:17
+NVIDIA A100-SXM4-40GB, 40960 MiB
+server ready at 20:37:57
+tune: 1500 pairs, 3 questions each
+  500/1500  12.2 pairs/s  ~1.4 min left
+  1000/1500  12.2 pairs/s  ~0.7 min left
+  1500/1500  12.2 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.78, 'definitions': 0.842, 'guidelines': 0.838}
+cv0: 2000 pairs, 3 questions each
+  500/2000  12.3 pairs/s  ~2.0 min left
+  1000/2000  12.2 pairs/s  ~1.4 min left
+  1500/2000  12.2 pairs/s  ~0.7 min left
+  2000/2000  12.2 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.78, 'definitions': 0.8395, 'guidelines': 0.833}
+cv1: 2000 pairs, 3 questions each
+  500/2000  12.1 pairs/s  ~2.1 min left
+  1000/2000  12.1 pairs/s  ~1.4 min left
+  1500/2000  12.1 pairs/s  ~0.7 min left
+  2000/2000  12.1 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.797, 'definitions': 0.839, 'guidelines': 0.8295}
+cv2: 2000 pairs, 3 questions each
+  500/2000  12.2 pairs/s  ~2.1 min left
+  1000/2000  12.2 pairs/s  ~1.4 min left
+  1500/2000  12.1 pairs/s  ~0.7 min left
+  2000/2000  12.1 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.789, 'definitions': 0.8405, 'guidelines': 0.835}
+cv3: 2000 pairs, 3 questions each
+  500/2000  12.2 pairs/s  ~2.0 min left
+  1000/2000  12.2 pairs/s  ~1.4 min left
+  1500/2000  12.2 pairs/s  ~0.7 min left
+  2000/2000  12.2 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.7965, 'definitions': 0.848, 'guidelines': 0.8365}
+cv4: 2000 pairs, 3 questions each
+  500/2000  12.2 pairs/s  ~2.1 min left
+  1000/2000  12.2 pairs/s  ~1.4 min left
+  1500/2000  12.2 pairs/s  ~0.7 min left
+  2000/2000  12.2 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.7905, 'definitions': 0.8455, 'guidelines': 0.836}
+tune: 1500 pairs, 3 questions each
+  accuracy: {'minimal': 0.78, 'definitions': 0.842, 'guidelines': 0.838}
+devtest: 2943 pairs, 3 questions each
+  500/2943  12.2 pairs/s  ~3.3 min left
+  1000/2943  12.2 pairs/s  ~2.6 min left
+  1500/2943  12.3 pairs/s  ~2.0 min left
+  2000/2943  12.3 pairs/s  ~1.3 min left
+  2500/2943  12.3 pairs/s  ~0.6 min left
+  accuracy: {'minimal': 0.8199, 'definitions': 0.8658, 'guidelines': 0.8444}
+test_matched: 6872 pairs, 3 questions each
+  500/6872  12.2 pairs/s  ~8.7 min left
+  1000/6872  12.3 pairs/s  ~8.0 min left
+  1500/6872  12.2 pairs/s  ~7.3 min left
+  2000/6872  12.3 pairs/s  ~6.6 min left
+  2500/6872  12.2 pairs/s  ~6.0 min left
+  3000/6872  12.2 pairs/s  ~5.3 min left
+  3500/6872  12.2 pairs/s  ~4.6 min left
+  4000/6872  12.2 pairs/s  ~3.9 min left
+  4500/6872  12.2 pairs/s  ~3.2 min left
+  5000/6872  12.2 pairs/s  ~2.6 min left
+  5500/6872  12.2 pairs/s  ~1.9 min left
+  6000/6872  12.2 pairs/s  ~1.2 min left
+  6500/6872  12.2 pairs/s  ~0.5 min left
+  accuracy: {'minimal': 0.8175, 'definitions': 0.873, 'guidelines': 0.8577}
+mismatched: 9832 pairs, 3 questions each
+  500/9832  12.1 pairs/s  ~12.9 min left
+  1000/9832  12.1 pairs/s  ~12.1 min left
+  1500/9832  12.2 pairs/s  ~11.4 min left
+  2000/9832  12.1 pairs/s  ~10.8 min left
+  2500/9832  12.1 pairs/s  ~10.1 min left
+  3000/9832  12.1 pairs/s  ~9.4 min left
+  3500/9832  12.1 pairs/s  ~8.7 min left
+  4000/9832  12.1 pairs/s  ~8.0 min left
+  4500/9832  12.1 pairs/s  ~7.3 min left
+  5000/9832  12.1 pairs/s  ~6.6 min left
+  5500/9832  12.1 pairs/s  ~6.0 min left
+  6000/9832  12.1 pairs/s  ~5.3 min left
+  6500/9832  12.1 pairs/s  ~4.6 min left
+  7000/9832  12.1 pairs/s  ~3.9 min left
+  7500/9832  12.1 pairs/s  ~3.2 min left
+  8000/9832  12.1 pairs/s  ~2.5 min left
+  8500/9832  12.1 pairs/s  ~1.8 min left
+  9000/9832  12.1 pairs/s  ~1.1 min left
+  9500/9832  12.1 pairs/s  ~0.5 min left
+  accuracy: {'minimal': 0.8137, 'definitions': 0.8733, 'guidelines': 0.851}
+snli: 9824 pairs, 3 questions each
+  500/9824  13.1 pairs/s  ~11.8 min left
+  1000/9824  13.1 pairs/s  ~11.2 min left
+  1500/9824  13.1 pairs/s  ~10.6 min left
+  2000/9824  13.1 pairs/s  ~9.9 min left
+  2500/9824  13.1 pairs/s  ~9.3 min left
+  3000/9824  13.1 pairs/s  ~8.7 min left
+  3500/9824  13.1 pairs/s  ~8.0 min left
+  4000/9824  13.1 pairs/s  ~7.4 min left
+  4500/9824  13.1 pairs/s  ~6.8 min left
+  5000/9824  13.1 pairs/s  ~6.1 min left
+  5500/9824  13.1 pairs/s  ~5.5 min left
+  6000/9824  13.1 pairs/s  ~4.9 min left
+  6500/9824  13.1 pairs/s  ~4.2 min left
+  7000/9824  13.1 pairs/s  ~3.6 min left
+  7500/9824  13.1 pairs/s  ~2.9 min left
+  8000/9824  13.1 pairs/s  ~2.3 min left
+  8500/9824  13.1 pairs/s  ~1.7 min left
+  9000/9824  13.1 pairs/s  ~1.0 min left
+  9500/9824  13.1 pairs/s  ~0.4 min left
+  accuracy: {'minimal': 0.8951, 'definitions': 0.9127, 'guidelines': 0.9118}
+hans: 6000 pairs, 3 questions each
+  500/6000  13.7 pairs/s  ~6.7 min left
+  1000/6000  13.7 pairs/s  ~6.1 min left
+  1500/6000  13.7 pairs/s  ~5.5 min left
+  2000/6000  13.7 pairs/s  ~4.9 min left
+  2500/6000  13.7 pairs/s  ~4.3 min left
+  3000/6000  13.7 pairs/s  ~3.6 min left
+  3500/6000  13.7 pairs/s  ~3.0 min left
+  4000/6000  13.7 pairs/s  ~2.4 min left
+  4500/6000  13.7 pairs/s  ~1.8 min left
+  5000/6000  13.7 pairs/s  ~1.2 min left
+  5500/6000  13.7 pairs/s  ~0.6 min left
+  6000/6000  13.7 pairs/s  ~0.0 min left
+  accuracy: {'minimal': 0.8367, 'definitions': 0.8888, 'guidelines': 0.8767}
+devtest_overlap_distractor: 2943 pairs, 3 questions each
+  500/2943  12.0 pairs/s  ~3.4 min left
+  1000/2943  12.0 pairs/s  ~2.7 min left
+  1500/2943  12.0 pairs/s  ~2.0 min left
+  2000/2943  12.1 pairs/s  ~1.3 min left
+  2500/2943  12.1 pairs/s  ~0.6 min left
+  accuracy: {'minimal': 0.7825, 'definitions': 0.7751, 'guidelines': 0.7893}
+devtest_negation_distractor: 2943 pairs, 3 questions each
+  500/2943  12.0 pairs/s  ~3.4 min left
+  1000/2943  12.0 pairs/s  ~2.7 min left
+  1500/2943  12.0 pairs/s  ~2.0 min left
+  2000/2943  12.0 pairs/s  ~1.3 min left
+  2500/2943  12.0 pairs/s  ~0.6 min left
+  accuracy: {'minimal': 0.683, 'definitions': 0.7706, 'guidelines': 0.685}
+option orders of: definitions
+devtest: 2943 pairs, 6 questions each
+  500/2943  5.8 pairs/s  ~7.0 min left
+  1000/2943  5.8 pairs/s  ~5.6 min left
+  1500/2943  5.8 pairs/s  ~4.1 min left
+  2000/2943  5.9 pairs/s  ~2.7 min left
+  2500/2943  5.9 pairs/s  ~1.3 min left
+  accuracy: {'definitions': 0.8651, 'definitions_order-ECN': 0.8712, 'definitions_order-NEC': 0.8641, 'definitions_order-NCE': 0.862, 'definitions_order-CEN': 0.8682, 'definitions_order-CNE': 0.8617}
+test_matched: 6872 pairs, 6 questions each
+  500/6872  5.8 pairs/s  ~18.3 min left
+  1000/6872  5.8 pairs/s  ~16.8 min left
+  1500/6872  5.8 pairs/s  ~15.4 min left
+  2000/6872  5.8 pairs/s  ~14.0 min left
+  2500/6872  5.8 pairs/s  ~12.5 min left
+  3000/6872  5.8 pairs/s  ~11.1 min left
+  3500/6872  5.8 pairs/s  ~9.7 min left
+  4000/6872  5.8 pairs/s  ~8.2 min left
+  4500/6872  5.8 pairs/s  ~6.8 min left
+  5000/6872  5.8 pairs/s  ~5.4 min left
+  5500/6872  5.8 pairs/s  ~3.9 min left
+  6000/6872  5.8 pairs/s  ~2.5 min left
+  6500/6872  5.8 pairs/s  ~1.1 min left
+  accuracy: {'definitions': 0.8737, 'definitions_order-ECN': 0.8749, 'definitions_order-NEC': 0.8717, 'definitions_order-NCE': 0.8671, 'definitions_order-CEN': 0.8746, 'definitions_order-CNE': 0.869}
+done at 2026-12-10 22:16:46

@@ -1,0 +1,11 @@
+job 30491066 task 0 on gcn16.local.snellius.surf.nl at 2026-12-10 20:32:10
+NVIDIA A100-SXM4-40GB, 40960 MiB
+basal-finetune: 49916 training decisions, 200 held-out scored, 5640 held-out lines; Remek/basal-omni-pico format 2 on cuda bfloat16
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 215/320 [00:00<00:00, 2105.16it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 2233.42it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+basal-finetune: LoRA rank 32 on the decoder's linear layers, 21.6M parameters
+basal-finetune: step 312/3120 loss 0.5440 (1159s)
+basal-finetune: step 624/3120 loss 0.5118 (2319s)
+basal-finetune: step 936/3120 loss 0.5371 (3483s)
+basal-finetune: step 1248/3120 loss 0.5116 (4648s)
+basal-finetune: step 1560/3120 loss 0.4779 (5800s)
